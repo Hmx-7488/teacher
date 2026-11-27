@@ -1,0 +1,1442 @@
+{
+  "version": "v28",
+  "kind": "root-reviewed-shot-specific-video-prompt-refinement",
+  "pass": true,
+  "scope": "52 existing shots; prose only; no upstream,asset,duration,dialogue or generation changes",
+  "sourceFile": "E:/develop/AIGC/亡师课堂/03_assets/firstframes-completion-v25/video-prompts-reviewed-completion-v25.json",
+  "sourceSHA256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164",
+  "sourceNativeReadSHA256": "D3C911C76FE467C3D8BDE052C7AA691346E83525C91EC0BD34AF4E5A63D3C5E9",
+  "user01_01AmendmentPreserved": true,
+  "rootReadAll52Prompts": true,
+  "rootCorrections": [
+    {
+      "shotId": "01-03",
+      "from": "小胖持机在腰部，小美起初看小胖，男主看手机，三人没有牵手。",
+      "to": "小胖右手手机处于首帧低位，人物起始眼线沿首帧，三人没有牵手。",
+      "reason": "实际首帧男主视线偏低、小美已朝向两位同伴；不新增一次起幅转眼或重置手机高度。"
+    },
+    {
+      "shotId": "01-03",
+      "from": "把手机从腰部平稳举到胸前",
+      "to": "把手机从首帧低位平稳举到胸前",
+      "reason": "不把裁切画面中未显示的腰部设为新起点。"
+    },
+    {
+      "shotId": "05-03",
+      "from": "女老师直立在讲台边，准备沿前排过道走到学生桌旁，目光落在作业上；",
+      "to": "女老师直立在首帧的前排过道，手持教本，面前课桌与身后讲台、黑板保持原位置，准备短距离走近学生桌旁，目光落在作业上；",
+      "reason": "首帧老师已贴近前排课桌；保持走近检查动作，避免将她重设到远处讲台。"
+    },
+    {
+      "shotId": "05-03",
+      "from": "从讲台到前排的一小段距离",
+      "to": "在前排过道走近课桌的一小段距离",
+      "reason": "轻跟随仍保留，只与现有首帧起点对齐。"
+    },
+    {
+      "shotId": "05-03",
+      "from": "从讲台边走到前排学生旁",
+      "to": "沿首帧前排过道短距离走近学生桌旁",
+      "reason": "保留原0至1.6秒走近与台词，起幅不后退复位。"
+    },
+    {
+      "shotId": "06-02",
+      "reason": "沿用v25已审定的一掌撑地措辞与既有照片姿态，不重新指定支撑掌左右；男主拍肩和缩回的右手保持。"
+    },
+    {
+      "shotId": "06-03",
+      "reason": "沿用v25已审定的一掌撑地措辞与既有照片姿态，不重新指定支撑掌左右；男主拍肩和缩回的右手保持。"
+    },
+    {
+      "shotId": "06-04",
+      "reason": "沿用v25已审定的一掌撑地措辞与既有照片姿态，不重新指定支撑掌左右；男主拍肩和缩回的右手保持。"
+    },
+    {
+      "shotId": "11-04",
+      "from": "头的高度与两人间距稳定，嘴部尚未微笑或说话。",
+      "to": "头的高度与两人间距稳定；头从后脑经侧脸连续转到尾帧本人面孔朝男主的状态，肩颈接合位置连续，颈部不拉长，嘴部尚未微笑或说话。",
+      "reason": "补首尾帧之间的连续转动与肩颈连接，保留既有180度/时序/身体固定，不编转动左右方向。"
+    },
+    {
+      "shotId": "11-04",
+      "from": "听到你字时",
+      "to": "听到“你”时",
+      "reason": "明确已确认ACTING中的台词触发字。"
+    },
+    {
+      "shotId": "11-04",
+      "from": "牵手到镜尾。",
+      "to": "牵手到镜尾，人物位置与头部朝向落在所选尾帧状态。",
+      "reason": "明确尾帧承接，保留握手与末段凝视。"
+    }
+  ],
+  "shotChecks": [
+    {
+      "shotId": "01-01",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 379,
+      "newCharacters": 331
+    },
+    {
+      "shotId": "01-02",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          0.7
+        ],
+        [
+          0.7,
+          3
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "这一步，先做什么？",
+        "昨晚录的。她都去世了。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 503,
+      "newCharacters": 384
+    },
+    {
+      "shotId": "01-03",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "speechPreserved": [
+        "上去拍一段？",
+        "你去？"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 408,
+      "newCharacters": 351
+    },
+    {
+      "shotId": "01-04",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1.4
+        ],
+        [
+          1.4,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "speechPreserved": [
+        "去。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 403,
+      "newCharacters": 348
+    },
+    {
+      "shotId": "02-01",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          0.6
+        ],
+        [
+          0.6,
+          3
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "天黑了，四楼不该有人。听见什么也别进去。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 452,
+      "newCharacters": 363
+    },
+    {
+      "shotId": "02-02",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          2.4
+        ],
+        [
+          2.4,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 587,
+      "newCharacters": 400
+    },
+    {
+      "shotId": "03-01",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2.5
+        ],
+        [
+          2.5,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 456,
+      "newCharacters": 361
+    },
+    {
+      "shotId": "03-02",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.3
+        ],
+        [
+          1.3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 401,
+      "newCharacters": 359
+    },
+    {
+      "shotId": "03-03",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2.2
+        ],
+        [
+          2.2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "speechPreserved": [
+        "这样……"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 450,
+      "newCharacters": 407
+    },
+    {
+      "shotId": "03-04",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1.3
+        ],
+        [
+          1.3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "speechPreserved": [
+        "不容易走散。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 427,
+      "newCharacters": 341
+    },
+    {
+      "shotId": "03-05",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2.6
+        ],
+        [
+          2.6,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 410,
+      "newCharacters": 356
+    },
+    {
+      "shotId": "03-06",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          0.8
+        ],
+        [
+          0.8,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 399,
+      "newCharacters": 337
+    },
+    {
+      "shotId": "04-01",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 421,
+      "newCharacters": 358
+    },
+    {
+      "shotId": "04-02",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2.7
+        ],
+        [
+          2.7,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 431,
+      "newCharacters": 381
+    },
+    {
+      "shotId": "04-03",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          1.8
+        ],
+        [
+          1.8,
+          4.5
+        ],
+        [
+          4.5,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "走吧。",
+        "最后一排，就一会儿。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 459,
+      "newCharacters": 382
+    },
+    {
+      "shotId": "04-04",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          3.2
+        ],
+        [
+          3.2,
+          5
+        ]
+      ],
+      "speechPreserved": [
+        "一起进去，一起出来。",
+        "有动静就走。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 501,
+      "newCharacters": 405
+    },
+    {
+      "shotId": "05-01",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1.7
+        ],
+        [
+          1.7,
+          3.3
+        ],
+        [
+          3.3,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 422,
+      "newCharacters": 437
+    },
+    {
+      "shotId": "05-02",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          3.8
+        ],
+        [
+          3.8,
+          5
+        ]
+      ],
+      "speechPreserved": [
+        "这一步，先做什么？",
+        "移项。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 458,
+      "newCharacters": 435
+    },
+    {
+      "shotId": "05-03",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          1.6
+        ],
+        [
+          1.6,
+          4.3
+        ],
+        [
+          4.3,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "对，先移项。移过去，符号要变。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 431,
+      "newCharacters": 470
+    },
+    {
+      "shotId": "05-04",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          1.2
+        ],
+        [
+          1.2,
+          3.8
+        ],
+        [
+          3.8,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "这一步，先做什么？"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 427,
+      "newCharacters": 398
+    },
+    {
+      "shotId": "05-05",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.4
+        ],
+        [
+          1.4,
+          2.6
+        ],
+        [
+          2.6,
+          3.7
+        ],
+        [
+          3.7,
+          5
+        ]
+      ],
+      "speechPreserved": [
+        "先移项。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 447,
+      "newCharacters": 409
+    },
+    {
+      "shotId": "05-06",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          1.2
+        ],
+        [
+          1.2,
+          3.2
+        ],
+        [
+          3.2,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "小胖，走了。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 415,
+      "newCharacters": 388
+    },
+    {
+      "shotId": "05-07",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.3
+        ],
+        [
+          1.3,
+          2.5
+        ],
+        [
+          2.5,
+          3.7
+        ],
+        [
+          3.7,
+          5
+        ]
+      ],
+      "speechPreserved": [
+        "先移项。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 423,
+      "newCharacters": 411
+    },
+    {
+      "shotId": "05-08",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          3.5
+        ],
+        [
+          3.5,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "小胖。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 414,
+      "newCharacters": 400
+    },
+    {
+      "shotId": "05-09",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3.5
+        ],
+        [
+          3.5,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "等一下"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 426,
+      "newCharacters": 401
+    },
+    {
+      "shotId": "05-10",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 424,
+      "newCharacters": 425
+    },
+    {
+      "shotId": "06-01",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2.2
+        ],
+        [
+          2.2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 463,
+      "newCharacters": 471
+    },
+    {
+      "shotId": "06-02",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.2
+        ],
+        [
+          1.2,
+          2.8
+        ],
+        [
+          2.8,
+          5
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 416,
+      "newCharacters": 420
+    },
+    {
+      "shotId": "06-03",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2.6
+        ],
+        [
+          2.6,
+          4.2
+        ],
+        [
+          4.2,
+          6
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 510,
+      "newCharacters": 599
+    },
+    {
+      "shotId": "06-04",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.7
+        ],
+        [
+          1.7,
+          2.5
+        ],
+        [
+          2.5,
+          5
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 414,
+      "newCharacters": 491
+    },
+    {
+      "shotId": "07-01",
+      "pass": true,
+      "duration": 7,
+      "timeIntervals": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3.8
+        ],
+        [
+          3.8,
+          7
+        ]
+      ],
+      "speechPreserved": [
+        "等我们！",
+        "快跟上！"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 442,
+      "newCharacters": 409
+    },
+    {
+      "shotId": "07-02",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          2.7
+        ],
+        [
+          2.7,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": true,
+      "changed": true,
+      "oldCharacters": 378,
+      "newCharacters": 347
+    },
+    {
+      "shotId": "08-01",
+      "pass": true,
+      "duration": 8,
+      "timeIntervals": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4.5
+        ],
+        [
+          4.5,
+          5.8
+        ],
+        [
+          5.8,
+          8
+        ]
+      ],
+      "speechPreserved": [
+        "小美！小胖！",
+        "快点！"
+      ],
+      "requiresK11": true,
+      "changed": true,
+      "oldCharacters": 435,
+      "newCharacters": 432
+    },
+    {
+      "shotId": "08-02",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          2.5
+        ],
+        [
+          2.5,
+          3.5
+        ],
+        [
+          3.5,
+          4.3
+        ],
+        [
+          4.3,
+          6
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": true,
+      "changed": true,
+      "oldCharacters": 444,
+      "newCharacters": 440
+    },
+    {
+      "shotId": "08-03",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          1.2
+        ],
+        [
+          1.2,
+          2.5
+        ],
+        [
+          2.5,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": true,
+      "changed": true,
+      "oldCharacters": 400,
+      "newCharacters": 363
+    },
+    {
+      "shotId": "08-04",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": true,
+      "changed": true,
+      "oldCharacters": 359,
+      "newCharacters": 263
+    },
+    {
+      "shotId": "08-05",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          0.8
+        ],
+        [
+          0.8,
+          2.8
+        ],
+        [
+          2.8,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 397,
+      "newCharacters": 390
+    },
+    {
+      "shotId": "09-01",
+      "pass": true,
+      "duration": 7,
+      "timeIntervals": [
+        [
+          0,
+          2.7
+        ],
+        [
+          2.7,
+          4.5
+        ],
+        [
+          4.5,
+          7
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 405,
+      "newCharacters": 311
+    },
+    {
+      "shotId": "09-02",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3.2
+        ],
+        [
+          3.2,
+          5
+        ]
+      ],
+      "speechPreserved": [
+        "反水了，反水了。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 416,
+      "newCharacters": 302
+    },
+    {
+      "shotId": "09-03",
+      "pass": true,
+      "duration": 7,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          5.5
+        ],
+        [
+          5.5,
+          7
+        ]
+      ],
+      "speechPreserved": [
+        "上回四楼出事，蚂蚁也这么往外爬。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 428,
+      "newCharacters": 316
+    },
+    {
+      "shotId": "09-04",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.8
+        ],
+        [
+          1.8,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 406,
+      "newCharacters": 279
+    },
+    {
+      "shotId": "10-01",
+      "pass": true,
+      "duration": 8,
+      "timeIntervals": [
+        [
+          0,
+          2.5
+        ],
+        [
+          2.5,
+          4
+        ],
+        [
+          4,
+          6.8
+        ],
+        [
+          6.8,
+          8
+        ]
+      ],
+      "speechPreserved": [
+        "你……跑得也太快了。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 468,
+      "newCharacters": 402
+    },
+    {
+      "shotId": "10-02",
+      "pass": true,
+      "duration": 7,
+      "timeIntervals": [
+        [
+          0,
+          2.8
+        ],
+        [
+          2.8,
+          5.7
+        ],
+        [
+          5.7,
+          7
+        ]
+      ],
+      "speechPreserved": [
+        "幸亏你拍我那一下。",
+        "没事吧？你们没事吧？"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 435,
+      "newCharacters": 343
+    },
+    {
+      "shotId": "10-03",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.8
+        ],
+        [
+          1.8,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 393,
+      "newCharacters": 311
+    },
+    {
+      "shotId": "10-04",
+      "pass": true,
+      "duration": 9,
+      "timeIntervals": [
+        [
+          0,
+          1.8
+        ],
+        [
+          1.8,
+          4.5
+        ],
+        [
+          4.5,
+          7.5
+        ],
+        [
+          7.5,
+          9
+        ]
+      ],
+      "speechPreserved": [
+        "手机落教室了，还录着呢。陪我们到门口，我进去拿。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 476,
+      "newCharacters": 354
+    },
+    {
+      "shotId": "10-05",
+      "pass": true,
+      "duration": 7,
+      "timeIntervals": [
+        [
+          0,
+          2.5
+        ],
+        [
+          2.5,
+          5.5
+        ],
+        [
+          5.5,
+          7
+        ]
+      ],
+      "speechPreserved": [
+        "不回去。明天再说。",
+        "别再让我们俩回去了。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 446,
+      "newCharacters": 354
+    },
+    {
+      "shotId": "10-06",
+      "pass": true,
+      "duration": 8,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          3.8
+        ],
+        [
+          3.8,
+          5.5
+        ],
+        [
+          5.5,
+          8
+        ]
+      ],
+      "speechPreserved": [
+        "……就到门口。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 483,
+      "newCharacters": 396
+    },
+    {
+      "shotId": "11-01",
+      "pass": true,
+      "duration": 8,
+      "timeIntervals": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4.5
+        ],
+        [
+          4.5,
+          8
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 459,
+      "newCharacters": 377
+    },
+    {
+      "shotId": "11-02",
+      "pass": true,
+      "duration": 6,
+      "timeIntervals": [
+        [
+          0,
+          2.8
+        ],
+        [
+          2.8,
+          4.8
+        ],
+        [
+          4.8,
+          6
+        ]
+      ],
+      "speechPreserved": [
+        "你们刚才怎么出来的？",
+        "跟着你出来的。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 460,
+      "newCharacters": 364
+    },
+    {
+      "shotId": "11-03",
+      "pass": true,
+      "duration": 5,
+      "timeIntervals": [
+        [
+          0,
+          1.5
+        ],
+        [
+          1.5,
+          3.8
+        ],
+        [
+          3.8,
+          5
+        ]
+      ],
+      "speechPreserved": [
+        "怎么没进电梯？"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 449,
+      "newCharacters": 356
+    },
+    {
+      "shotId": "11-04",
+      "pass": true,
+      "duration": 7,
+      "timeIntervals": [
+        [
+          0,
+          0.8
+        ],
+        [
+          0.8,
+          3.8
+        ],
+        [
+          3.8,
+          4.4
+        ],
+        [
+          4.4,
+          6.2
+        ],
+        [
+          6.2,
+          7
+        ]
+      ],
+      "speechPreserved": [
+        "还差你一个。"
+      ],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 641,
+      "newCharacters": 654
+    },
+    {
+      "shotId": "12-01",
+      "pass": true,
+      "duration": 4,
+      "timeIntervals": [
+        [
+          0,
+          4
+        ]
+      ],
+      "speechPreserved": [],
+      "requiresK11": false,
+      "changed": true,
+      "oldCharacters": 347,
+      "newCharacters": 195
+    }
+  ],
+  "totalShots": 52,
+  "requestedSeconds": 283,
+  "K11Confirmed": false,
+  "pendingK11ShotIds": [
+    "07-02",
+    "08-01",
+    "08-02",
+    "08-03",
+    "08-04"
+  ],
+  "newGenerationRequests": 0,
+  "canvasApplied": false,
+  "staticReviewOnly": true,
+  "limits": [
+    "动作、口型、群体同步和180度转头仍需真实试片验收；本记录不冒充动态通过。",
+    "K11关联五镜仅完成文字精修，不提升图像确认或首帧就绪状态。"
+  ]
+}

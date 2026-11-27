@@ -1,0 +1,9 @@
+{
+  "phase": "prompt-fill-v26",
+  "status": 200,
+  "observedAt": "2026-10-14T09:05:47.384Z",
+  "startOffset": 750460,
+  "endOffset": 752896,
+  "line": " PATCH /api/canvas/projects/canvas-WDJgOmkLjskTb1IL1TzNW 200 in 194ms (next.js: 60ms, proxy.ts: 7ms, application-code: 127ms)",
+  "notice": "Actual HTTP save acknowledgement observed after apply; hard reopen and native graph proof still required."
+}

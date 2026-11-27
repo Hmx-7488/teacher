@@ -1,0 +1,49 @@
+{
+  "version": "fixed-background-composite-v01",
+  "name": "K04-fixed-background-v08-draft2",
+  "backgroundSHA256": "600e62fe3e9504aa872006a1dffd71b50af01344d26cabeea05fbbd407780790",
+  "originalSHA256": "b93cb2eafbddd74178831f8602d21efb21cd15ffacf64909be642122cffdab4a",
+  "cutoutSHA256": "6a38b0b080485828137297bda800fe352ef33f209a2a48c98ecd1665462b648a",
+  "outputSHA256": "7073092138880201e8eeeacef3f4dfc8812f71db51519cb2044aa9f660927007",
+  "width": 1672,
+  "height": 941,
+  "bodyPixels": 700022,
+  "repairPixels": 0,
+  "facePixels": 8750,
+  "facePixelDifferences": 0,
+  "outsideSubjectPixelDifferences": 0,
+  "maskSHA256": "75d1c78646cf8a9f51eaf38976959fd2192c984612f34f96aa655bddf34f9a66",
+  "pass": true,
+  "configuration": {
+    "background": "E:/develop/AIGC/亡师课堂/03_assets/images/ENV04_折返楼梯_用户背景_v01.png",
+    "erode": 1,
+    "name": "K04-fixed-background-v08-draft2",
+    "original": "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v03.png",
+    "cutout": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-e0866aa5-c33c-4ad1-a216-8bdc00d49204.png",
+    "faceRectangles": [
+      [
+        500,
+        300,
+        540,
+        350
+      ],
+      [
+        770,
+        305,
+        820,
+        350
+      ],
+      [
+        1135,
+        235,
+        1210,
+        295
+      ]
+    ],
+    "output": "E:/develop/AIGC/VOZEB/.tmp-film-dogleg/K04_plate_draft2.png",
+    "maskOutput": "E:/develop/AIGC/VOZEB/.tmp-film-dogleg/K04_plate_draft2-mask.png",
+    "report": "E:/develop/AIGC/VOZEB/.tmp-film-dogleg/K04_plate_draft2-verification.json",
+    "opaqueThreshold": 252,
+    "allowMatteResize": true
+  }
+}

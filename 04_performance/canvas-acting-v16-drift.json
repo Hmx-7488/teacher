@@ -1,0 +1,186 @@
+{
+  "pass": true,
+  "evidenceKind": "real-callback-retained-drift",
+  "authorization": "Retain actual changes; no restore/delete/status reset/retry",
+  "originalFile": "E:/develop/AIGC/亡师课堂/03_assets/canvas-twist-v15-snapshot.json",
+  "currentFile": "E:/develop/AIGC/VOZEB/.tmp-film-acting-v16/designated-current-live-v16.json",
+  "originalSHA256": "dca33d16ce2cd2f8cfbee18fd1a0f40d2ff61b56ab8cdde604e2b2c70bf5520f",
+  "currentSHA256": "7e0386017ee697a5c4ae65e46d2cb29b35d4a9b38c7a7c54e46e3db013aae9d0",
+  "originalCounts": {
+    "nodes": 78,
+    "connections": 86,
+    "images": 28,
+    "configs": 19,
+    "texts": 31,
+    "videos": 0,
+    "successImages": 27,
+    "reviewImages": 1,
+    "errorImages": 0,
+    "idleConfigs": 19,
+    "errorConfigs": 0
+  },
+  "currentCounts": {
+    "nodes": 79,
+    "connections": 87,
+    "images": 29,
+    "configs": 19,
+    "texts": 31,
+    "videos": 0,
+    "successImages": 27,
+    "reviewImages": 1,
+    "errorImages": 1,
+    "idleConfigs": 18,
+    "errorConfigs": 1
+  },
+  "unchangedOriginalNodes": 76,
+  "unchangedOriginalEdges": 86,
+  "changedNodes": [
+    {
+      "id": "text-JfR_MPGNV1HXLmApnTtUa",
+      "oldSHA256": "4f43628395f05d2652da8917284b21eaf5df3f99f0884ea85e7c1fd6daa1a11e",
+      "currentSHA256": "a69013af3e7a32815430510bd714d999257bf217e12f20e38920d93776e1bed0",
+      "changedFields": [
+        "position"
+      ],
+      "before": {
+        "id": "text-JfR_MPGNV1HXLmApnTtUa",
+        "type": "text",
+        "title": "Note",
+        "width": 3008.571428571429,
+        "height": 348.57142857142856,
+        "metadata": {
+          "status": "idle",
+          "content": "上排：CHR01 男主｜CHR02 小美｜CHR03 小胖｜CHR04 女老师\n下排：ENV01 四楼走廊｜ENV02 亡师教室｜ENV03 校门小卖部｜PRP01 手机\n图像资产 v01 · 写实校园恐怖 · 人物外貌与场景视觉已确认",
+          "fontSize": 32
+        },
+        "position": {
+          "x": -1484.2857142857144,
+          "y": 1508.5714285714287
+        }
+      },
+      "after": {
+        "id": "text-JfR_MPGNV1HXLmApnTtUa",
+        "type": "text",
+        "title": "Note",
+        "width": 3008.571428571429,
+        "height": 348.57142857142856,
+        "metadata": {
+          "status": "idle",
+          "content": "上排：CHR01 男主｜CHR02 小美｜CHR03 小胖｜CHR04 女老师\n下排：ENV01 四楼走廊｜ENV02 亡师教室｜ENV03 校门小卖部｜PRP01 手机\n图像资产 v01 · 写实校园恐怖 · 人物外貌与场景视觉已确认",
+          "fontSize": 32
+        },
+        "position": {
+          "x": -1466.6859625217473,
+          "y": 1504.1542191215922
+        }
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K03-image",
+      "oldSHA256": "3eb5a29923b15b438efc7a610cc37183a1e6b9dea79d0a40c0c523b503d9e651",
+      "currentSHA256": "a1fd10fe7aa03cb47d3b0520dc404b8fc6a1eef93c8bc18dfb9c3fa79a6f7a1b",
+      "changedFields": [
+        "metadata.errorDetails",
+        "metadata.prompt",
+        "metadata.sourcePrompt",
+        "metadata.status"
+      ],
+      "before": {
+        "id": "config-film-workflow-v01-K03-image",
+        "type": "config",
+        "title": "K03｜关键帧图片",
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "size": "1600x900",
+          "count": 1,
+          "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+          "status": "idle",
+          "content": "",
+          "sizeLocked": true,
+          "generationMode": "image",
+          "composerContent": "",
+          "configDetailsOpen": true
+        },
+        "position": {
+          "x": -800,
+          "y": 3450
+        }
+      },
+      "after": {
+        "id": "config-film-workflow-v01-K03-image",
+        "type": "config",
+        "title": "K03｜关键帧图片",
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "size": "1600x900",
+          "count": 1,
+          "prompt": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+          "status": "error",
+          "content": "",
+          "sizeLocked": true,
+          "errorDetails": "全部图片生成失败",
+          "sourcePrompt": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+          "generationMode": "image",
+          "composerContent": "",
+          "configDetailsOpen": true
+        },
+        "position": {
+          "x": -800,
+          "y": 3450
+        }
+      }
+    }
+  ],
+  "addedNodes": [
+    {
+      "id": "Oeb36q1B730lfDAmAcwBr",
+      "SHA256": "9549f7465f2cdd0b3d9df41bd468bd536fc5a527ce0dc73d731db05223c7afa5",
+      "object": {
+        "id": "Oeb36q1B730lfDAmAcwBr",
+        "type": "image",
+        "title": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据",
+        "width": 340,
+        "height": 240,
+        "metadata": {
+          "size": "1600x900",
+          "count": 1,
+          "model": "tt-image-2",
+          "prompt": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+          "status": "error",
+          "quality": "auto",
+          "references": [
+            "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+            "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+            "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png"
+          ],
+          "isBatchRoot": false,
+          "errorDetails": "全部图片生成失败",
+          "sourcePrompt": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+          "generationType": "edit",
+          "batchUsesReferenceImages": true
+        },
+        "position": {
+          "x": -364,
+          "y": 3420
+        }
+      }
+    }
+  ],
+  "addedEdges": [
+    {
+      "id": "3ogP3mjIgQW8WlXfu1D_v",
+      "SHA256": "2afc7dde7de844ae75bbafccda063ec2878d202c0ac06cb9420b8203f00c07c8",
+      "object": {
+        "id": "3ogP3mjIgQW8WlXfu1D_v",
+        "toNodeId": "Oeb36q1B730lfDAmAcwBr",
+        "fromNodeId": "config-film-workflow-v01-K03-image"
+      }
+    }
+  ],
+  "originalPendingUnchanged": true,
+  "K03FailedNoMedia": true,
+  "noHelperGeneration": true,
+  "noHelperRestoreOrDelete": true
+}

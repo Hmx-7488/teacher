@@ -1,0 +1,11 @@
+{
+  "shotId": "03-05",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-96d3981a-8155-4362-b6ae-40e228595ccb.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_03-05_v03.png",
+  "prompt": "只修正图中左侧小美的注视对象和嘴角。她明确望向画面最右侧、身材瘦高、没有眼镜的男主脸部；头部轻轻朝右上方转几度，双眼的瞳孔视线越过居中戴眼镜小胖的头顶，落到更远男主的脸上。小美嘴唇自然闭合、嘴角仅有极轻微含蓄笑意；她不是看居中的小胖。必须精确保留女孩真实同一面孔身份、发型，所有人身形、衣服、头的位置和距离；男主望楼上、小胖低头的表情完全不动。手部一律不改：小美左手已经握小胖右手，男主右手与小胖左手之间仍有清晰空隙未握住，手机在兜内。楼梯栏杆窗壁灯背景、原光影、机位、画幅其他像素尽量完整保留，一张照片级真实剧照，三分法构图。",
+  "refs": [
+    "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_03-05_v02.png"
+  ],
+  "reviewStatus": "reviewed_candidate",
+  "supersedes": "FF_03-05_v02.png"
+}

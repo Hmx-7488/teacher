@@ -1,0 +1,17 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "text-return-keyframe-v14",
+        "patch": {
+          "title": "返走背面关键帧 v14 · 已确认",
+          "metadata": {
+            "content": "返走背面关键帧 v14 · 已确认\n用户确认：2026-10-13「确认，继续下一步」。确认范围仅K16正常返走背面静态母图。\nK16静态背面已确认，握紧及同步动作后续制作；K15已确认，K11继续待确认。\n现有16项母图任务：15项已确认，仅K11待确认；K17尚未制作，当前关键帧PNG17张。\n原19个配置保持idle，VOZEB未决编辑仍needs_review，任务元数据与历史保留；无视频输出。"
+          }
+        }
+      }
+    ]
+  }
+}

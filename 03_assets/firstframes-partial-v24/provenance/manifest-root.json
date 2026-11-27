@@ -1,0 +1,35 @@
+[
+  {
+    "shotId": "01-01",
+    "sourcePath": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-17c60a44-1be6-4190-8f6b-bc33d18145a5.png",
+    "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-01_v01.png",
+    "prompt": "以所附教学楼图片为唯一场景底图，制作同一部写实恐怖电影开场镜头的起始画面。精确保留四层楼的外观、树木、湿地砖、入口、机位和夜间真实冷光；四楼原有那一扇暖窗保持亮着。仅在一二三楼各保留少量仍亮着的普通教室窗，灯光克制自然，体现刚放学尚未完全熄灯。入口前分散有几名穿相同藏蓝白色校服的放学学生正走离教学楼，体量与原图人物一致。宽幅单张摄影剧照，三分法构图，真实建筑透视和人物比例、无美颜、自然材质；这是灯陆续熄灭之前的瞬间。输出横幅16:9，尽可能高清。",
+    "refs": [
+      "E:/develop/AIGC/亡师课堂/03_assets/images/K01_教学楼入口_master_v01.png"
+    ],
+    "reviewStatus": "reviewed_candidate",
+    "visualChecks": [
+      "四层楼与原四楼暖窗保持",
+      "开场多窗仍亮、学生尚在散场",
+      "机位及环境保留"
+    ]
+  },
+  {
+    "shotId": "01-02",
+    "sourcePath": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-f5f64b50-62f2-4544-84e9-1050dc830805.png",
+    "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-02_v01.png",
+    "prompt": "制作同一校园恐怖电影01-02的单张起始帧。图片一为黑色手机外形依据，图片二仅为屏幕讣告照片中的同一位女老师面孔，图片三仅为小胖衣袖、体型与手的依据。夜晚教学楼入口，小胖本人左手稳稳拿着黑色手机，右手食指悬在录音播放三角按钮上方尚未点击；只拍手机与自然的双手，背景为虚化的校门冷光和地砖。手机屏幕是简洁清楚的班级群聊：上方标题“同学群”，消息卡片含同一女老师的黑白证件肖像与文字“讣告”“去世：前日”，下方语音卡片文字“讲课录音”“录制：昨晚”并有一个播放三角形。以上短字逐字正确，日期先后关系一目了然，无其他小字。完整手机轮廓真实，五指自然不粘连，屏幕不强烈反光。三分法构图，真人实拍质感，横幅16:9尽可能高清，不生成双面手机设定图或拼图。",
+    "refs": [
+      "E:/develop/AIGC/亡师课堂/03_assets/images/PRP01_手机_master_v01.png",
+      "E:/develop/AIGC/亡师课堂/03_assets/images/CHR04_女老师_master_v01.png",
+      "E:/develop/AIGC/亡师课堂/03_assets/images/CHR03_小胖_master_v01.png"
+    ],
+    "reviewStatus": "reviewed_candidate",
+    "visualChecks": [
+      "手机形状/女老师身份一致",
+      "去世前日与录制昨晚清楚可读",
+      "右手指尚未点击、左右手形态自然"
+    ],
+    "textTreatment": "相对日期措辞表达已确认剧情的先后关系；未另编具体日历日期"
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "nativeExport": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-video-test-v20\\canvas-video-test-v20.zip",
+  "images": [
+    {
+      "assetKey": "K02",
+      "nodeId": "image-UveBHtZUAlonTR9P5spVV",
+      "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A",
+      "bytes": 1978124,
+      "storedNaturalWidth": 1600,
+      "storedNaturalHeight": 900,
+      "source": "native VOZEB ZIP original PNG IHDR; matches confirmed local mother bytes"
+    },
+    {
+      "assetKey": "K03",
+      "nodeId": "image-U2wvrmmTpiqkeXHmwadZb",
+      "storageKey": "permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4315F1B691531CF6B4F4D5B5003ED2159C377CFE310E0F2A7EBA0DBB18E582D3",
+      "bytes": 3276268,
+      "storedNaturalWidth": 1672,
+      "storedNaturalHeight": 941,
+      "source": "native VOZEB ZIP original PNG IHDR; matches confirmed local mother bytes"
+    },
+    {
+      "assetKey": "K04",
+      "nodeId": "image-PIxsEiaPNbxJllhuyMM72",
+      "storageKey": "permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "7073092138880201E8EEEACEF3F4DFC8812F71DB51519CB2044AA9F660927007",
+      "bytes": 3141545,
+      "storedNaturalWidth": 1672,
+      "storedNaturalHeight": 941,
+      "source": "native VOZEB ZIP original PNG IHDR; matches confirmed local mother bytes"
+    },
+    {
+      "assetKey": "K05",
+      "nodeId": "image-6Q-o_9eq9iFot_1XaGEhR",
+      "storageKey": "permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2C467C88C7689BFF45E1ADDC5B813C1C752ABE3E59234EF7F91EF08C9073B620",
+      "bytes": 1949250,
+      "storedNaturalWidth": 1672,
+      "storedNaturalHeight": 941,
+      "source": "native VOZEB ZIP original PNG IHDR; matches confirmed local mother bytes"
+    },
+    {
+      "assetKey": "K06",
+      "nodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "storageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE",
+      "bytes": 2038021,
+      "storedNaturalWidth": 1600,
+      "storedNaturalHeight": 900,
+      "source": "native VOZEB ZIP original PNG IHDR; matches confirmed local mother bytes"
+    },
+    {
+      "assetKey": "K01",
+      "nodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "storageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935",
+      "bytes": 2175020,
+      "storedNaturalWidth": 1600,
+      "storedNaturalHeight": 900,
+      "source": "native VOZEB ZIP original PNG IHDR; matches confirmed local mother bytes"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "phase": "completion-v25",
+  "status": 200,
+  "observedAt": "2026-10-14T08:30:13.843Z",
+  "startOffset": 637414,
+  "endOffset": 645370,
+  "line": " PATCH /api/canvas/projects/canvas-WDJgOmkLjskTb1IL1TzNW 200 in 2.8s (next.js: 2.4s, proxy.ts: 366ms, application-code: 124ms)",
+  "notice": "HTTP save acknowledgment only; final remote reload/graph proof is still required."
+}

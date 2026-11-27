@@ -1,0 +1,130 @@
+{
+  "nonceCopied": false,
+  "copies": [
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\02-02_楼梯试片_v01.mp4",
+      "sha256": "0501A06D2BB1F65BF7B9FF45CB7FF73A5E26AD4F3536CB99AEAC5DA8623C5667",
+      "bytes": 8154509
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\02-02_楼梯试片_原始_v01.mp4",
+      "sha256": "726AE489D441B5056EBD9747B60C0BC58B4C4905E79774DA64C39DD2302FA7BE",
+      "bytes": 8155148
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\video-result-v22.json",
+      "sha256": "98240A8BD6763E97DE6FA73027E59C4B680B8E5573138573DE81DD3D4A26FD38",
+      "bytes": 2215
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\canvas-workflow-v22.zip",
+      "sha256": "556EED09147379A64ABC9F607C2A3CCB44B4BF24F48C8F47A7B40C71E8FDDAE1",
+      "bytes": 78801023
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\h3-model-rule-fix-v21.json",
+      "sha256": "291D6D6F84C11C39A026A9A4DCF0CA2585848BB067F185ED041367310DD902EC",
+      "bytes": 1397
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\canvas-k02-preflight-v21-verification.json",
+      "sha256": "D0499488ECF2916B6E43C163C1BE86D78E06BD3C11B9D8A4468A041380E72E7E",
+      "bytes": 24202
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\final-canvas-v22-verification.json",
+      "sha256": "B12FD8AFD092213A8464641C869736B3A3802879B50CC14FEF6E26E071B24603",
+      "bytes": 20929
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\final-canvas-v22-project.json",
+      "sha256": "DB2AD11FA8A935B6D1024302A20EDDA52233969A29876E6B248984387ACA47F0",
+      "bytes": 293419
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\final-canvas-v22-snapshot.json",
+      "sha256": "C3C79173E90AFF8AB424314A77BE3725A0D9263C0641E6E9DBF1DE82B609C829",
+      "bytes": 293274
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\canvas-quality-sync-v22-audit.json",
+      "sha256": "1AE16B5AEABB16B171F8E9ED19DCE5009EE0D7624C3C2EC9EC85FA3E275854FB",
+      "bytes": 2266
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\canvas-quality-sync-v22-snapshot.json",
+      "sha256": "6A7EEE056B9D64941F219204EAC67B7F80F2E840860725B516786032AB14BB64",
+      "bytes": 293221
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\canvas-video-terminal-v22-media-verification.json",
+      "sha256": "3AC802844DB15FC375946BB7E63A0EEEC2A753B59976CAF48F150F22DF8D75E2",
+      "bytes": 12933
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\quality-sync-v22-ops.json",
+      "sha256": "56D8929CFCE4059FBEA3449BA2445EC9D7ABA10005603B046FC3217DFAEAE706",
+      "bytes": 8276
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\baseline-live-v22.json",
+      "sha256": "D6014BC15EAE71D74006A39B7FA3A46FC1BB4B9A47CAE7FAF5BBD959D4E0CE74",
+      "bytes": 293377
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v22\\baseline-audit-v22.json",
+      "sha256": "A990446AD68707B36005F3AD8413C43C698772EE310659A826D2B81AF7074626",
+      "bytes": 696
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\raw-ffprobe.json",
+      "sha256": "564EFF3484FF63457BBECB358E06D0225E1504D75AD8AF29EEEBEF6B9C75D6BA",
+      "bytes": 4973
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\16x9-ffprobe.json",
+      "sha256": "E9983101E4FF4D8F59997956D28C56A7F2313309DF608C5BC1E0B1158F9C27D5",
+      "bytes": 4512
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\raw.framemd5",
+      "sha256": "D37DCB51D4FCE8A36C3E4B027043054421934B82B9E4605C612CDE64FFA113B2",
+      "bytes": 20011
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\16x9.framemd5",
+      "sha256": "9BA6BF92EF7E5D44C32FD6BF9524A4ED54E6C7F8EA90A2DF6A58189920BD13DD",
+      "bytes": 20009
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\K02_QA_01.png",
+      "sha256": "6C8111BA900B3334E78963422A185DCA78436C8E62869499159AE6DE86DFDFBE",
+      "bytes": 704532
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\K02_QA_02.png",
+      "sha256": "74D06F08AE871E4E07C8FD1B4A7F3EEF69E16E60DF6E0E46CCFF4C62FE23D386",
+      "bytes": 798375
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\K02_QA_03.png",
+      "sha256": "3F289796C65D7F71FD3D5DC6CABD72498C258A9844779D7C25A977831717AB45",
+      "bytes": 808184
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\K02_QA_04.png",
+      "sha256": "7C06417EBE41A51B63DBB284CE6EEF4FB727CA959E547A93108B8F55DBAD4D1A",
+      "bytes": 805207
+    },
+    {
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\qa\\K02_v01\\K02_QA_05.png",
+      "sha256": "4CF1F4C80B6D8D7797C3F691ECCA5EFC718C672AB1CAEEE673824E0BB3591BAB",
+      "bytes": 805790
+    }
+  ],
+  "correctedCopies": 1,
+  "userApprovalPending": true,
+  "version": "v22",
+  "actualChargeAmount": null,
+  "videoGenerated": 1
+}

@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "batchComplete": false,
+  "kind": "uncertain-attempt-evidence-archive",
+  "localTaskId": "fef3bff1-e32d-4308-9cd7-bf46fcb9873b",
+  "providerBilling": "unknown",
+  "outputImage": null,
+  "files": [
+    {
+      "path": "03_assets/06-04-tt-attempt-v01/native-node-before-recover.json",
+      "bytes": 3760,
+      "sha256": "a6776f620fd1ba365de1ca241d6919d4f46a1cf052df162748b337d536712dc5"
+    },
+    {
+      "path": "03_assets/06-04-tt-attempt-v01/submission-uncertain.jpg",
+      "bytes": 99366,
+      "sha256": "f7babf4be4ca244dfe85788c7c3c08c056034cf32279767dd2cede324ea4538a"
+    },
+    {
+      "path": "03_assets/06-04-tt-attempt-v01/recovery-unavailable.jpg",
+      "bytes": 82703,
+      "sha256": "d7bfe8a53449c5423ab42f55a09b9ca2e31ad870624877c6f46139a264096724"
+    },
+    {
+      "path": "03_assets/06-04-tt-attempt-v01/recovery-visible.txt",
+      "bytes": 140,
+      "sha256": "deb7ff6c72360586be4187b19463df78fc86c245461dcb5cb00243c2dbb92e8e"
+    },
+    {
+      "path": "03_assets/06-04-tt-attempt-v01/attempt-record.json",
+      "bytes": 1599,
+      "sha256": "974a556c0be9c5f531f9ca998803216fe596fbc4e572b8fb56704ac263505dff"
+    },
+    {
+      "path": "00_project/project-status-06-04-tt-pending-v01.json",
+      "bytes": 499,
+      "sha256": "7509ddea54624e440a37250805ded33e1fabbc6d144ebd50faeb695932b8fd5a"
+    }
+  ]
+}

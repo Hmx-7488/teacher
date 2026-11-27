@@ -1,0 +1,49 @@
+{
+  "id": "K08-phone-only-v09",
+  "original": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-09bcc0cb-60d0-4e45-84ae-b02e67456f37.png",
+  "edited": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-aff38476-0038-41a4-9504-e7310bd092f6.png",
+  "output": "E:/develop/AIGC/VOZEB/.tmp-film-classroom/K08_phone_fixed.png",
+  "verification": "E:/develop/AIGC/VOZEB/.tmp-film-classroom/K08_phone_fixed-verification.json",
+  "maskOutput": "E:/develop/AIGC/VOZEB/.tmp-film-classroom/K08_phone_fixed-mask.png",
+  "roiPolygons": [
+    [
+      [
+        764,
+        459
+      ],
+      [
+        816,
+        459
+      ],
+      [
+        816,
+        552
+      ],
+      [
+        764,
+        552
+      ]
+    ],
+    [
+      [
+        730,
+        534
+      ],
+      [
+        803,
+        534
+      ],
+      [
+        803,
+        641
+      ],
+      [
+        730,
+        641
+      ]
+    ]
+  ],
+  "protectPolygons": [],
+  "unprotectPolygons": [],
+  "featherPx": 5
+}

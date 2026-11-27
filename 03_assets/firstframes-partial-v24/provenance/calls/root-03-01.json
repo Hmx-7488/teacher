@@ -1,0 +1,13 @@
+{
+  "shotId": "03-01",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-cb6c9505-592b-42e0-a1c4-c13c9e19b887.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_03-01_v01.png",
+  "prompt": "为03-01制作单张起始帧。图片一是唯一楼梯几何底图；图片二锁定同一楼梯上的三人身份和衣服，后两张只锁男主与小美的清晰面孔。相机在原平台右侧拍两人腰部以上侧面中近景，男主在近处右侧，小美紧邻其左侧；两人身体朝画面左侧上行梯段，男主略仰头凝视左上方四楼方向，脚步即将变慢。本人右手垂在小美本人左手近旁，留出清楚的空隙，完全未握住；小美此时看前方、表情平常还未低头笑。上行梯段从左下朝左上抬升，男主小美仍在该梯段底端平台，小胖在左上方较远台阶继续上楼，右手持原黑手机。保留原后窗、不锈钢栏杆、灰绿墙、冷白壁灯的同一位置和结构，真实侧面自然比例，皮肤和校服布料实拍质感，三分法构图，16:9横幅尽可能高清。",
+  "refs": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/ENV04_折返楼梯_用户背景_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K03_初次牵手_master_v04.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR02_小美_master_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate"
+}

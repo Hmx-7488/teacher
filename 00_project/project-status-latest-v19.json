@@ -1,0 +1,61 @@
+{
+  "stage": "07-acting",
+  "status": "11-04表演v01已确认",
+  "userText": "确认，下一步做什么",
+  "approvedActingShots": [
+    "11-04"
+  ],
+  "pendingMotherTasks": [
+    "K11"
+  ],
+  "K17Confirmed": true,
+  "nextSuggestedStage": "08-cinedance",
+  "nextScope": "11-04",
+  "nextStageExecuted": false,
+  "videoOutputs": 0,
+  "audioOutputs": 0,
+  "confirmationFile": "04_performance/acting-approval-v01-v17.json",
+  "canvasChangedThisTurn": true,
+  "lastAction": "TT单张参考图生成测试成功；原正式K03保留",
+  "lastActionUserText": "现在可以生成了吗？你可以直接产生费用尝试",
+  "imageParameterCorrection": {
+    "size": "1536x864",
+    "requestedAspectRatio": "16:9",
+    "changedConfigurations": 16,
+    "qualityUnchanged": true,
+    "allOtherNodeFieldsUnchanged": true,
+    "mediaByteIdenticalCount": 27,
+    "videoConfigurationCount": 3,
+    "generationSubmitted": false,
+    "applicationCodeChanged": false,
+    "verificationFile": "03_assets/canvas-size-correction-v18-verification.json",
+    "mediaVerificationFile": "03_assets/canvas-size-media-verification-v18.json",
+    "savedCanvas": "03_assets/canvas-size-correction-v18.zip",
+    "sourcePixelGuarantee": false,
+    "modelParameterSync": "部分按模型能力档案联动，精确自定义尺寸未完整联动TT校验"
+  },
+  "ttGenerationTest": {
+    "status": "success",
+    "model": "tt-image-2",
+    "requestedSize": "1536x864",
+    "actualDownloadedWidth": 1536,
+    "actualDownloadedHeight": 864,
+    "actualAspectRatio": "16:9",
+    "count": 1,
+    "outputNodeId": "zFgI2tY18gvPvjqQ7SCij",
+    "serverObservedTaskId": "052a2b7f-ed50-4949-ba20-93c8782cd3d2",
+    "explicitPaidAttemptAuthorized": true,
+    "uiEstimatedPoints": 0,
+    "actualChargeAmount": null,
+    "newImageAdopted": false,
+    "officialK03Unchanged": true,
+    "imageFile": "03_assets/K03_TT链路测试_v19.png",
+    "auditFile": "03_assets/tt-generation-test-v19.json",
+    "mediaVerificationFile": "03_assets/tt-test-media-verification-v19.json",
+    "canvasArchive": "03_assets/canvas-tt-test-v19.zip",
+    "sourceMediaByteIdenticalCount": 27,
+    "canvasNodes": 81,
+    "canvasConnections": 90,
+    "videoGenerationSubmitted": false
+  }
+}

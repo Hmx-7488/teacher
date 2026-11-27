@@ -1,0 +1,84 @@
+{
+  "id": "K03",
+  "original": "E:/develop/AIGC/亡师课堂/03_assets/images/K03_初次牵手_master_v02.png",
+  "edited": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-e93a6b0a-8042-42ba-b98a-32c57f396af1.png",
+  "output": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K03-local-restored-final.png",
+  "verification": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K03-local-restored-final-verification.json",
+  "roiPolygons": [
+    [
+      [
+        0,
+        115
+      ],
+      [
+        466,
+        110
+      ],
+      [
+        466,
+        480
+      ],
+      [
+        475,
+        630
+      ],
+      [
+        460,
+        941
+      ],
+      [
+        0,
+        941
+      ]
+    ]
+  ],
+  "protectPolygons": [
+    [
+      [
+        130,
+        0
+      ],
+      [
+        410,
+        0
+      ],
+      [
+        410,
+        115
+      ],
+      [
+        130,
+        115
+      ]
+    ],
+    [
+      [
+        343,
+        303
+      ],
+      [
+        386,
+        310
+      ],
+      [
+        408,
+        337
+      ],
+      [
+        402,
+        371
+      ],
+      [
+        378,
+        362
+      ],
+      [
+        350,
+        347
+      ]
+    ]
+  ],
+  "unprotectPolygons": [],
+  "featherPx": 8,
+  "notes": "精确保留ROI外和原人脸/手机关键区域；仅楼梯、扶手及其旧遮挡露出的必要区域使用局部编辑候选，避免粗略人体多边形导致旧栏杆残影。"
+}

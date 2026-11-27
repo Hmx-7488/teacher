@@ -1,0 +1,98 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-5zL_ArGI5IUVyua3fDBLK",
+        "patch": {
+          "position": {
+            "x": 3200,
+            "y": 6800
+          },
+          "width": 640,
+          "height": 360.1913875598086,
+          "metadata": {
+            "naturalWidth": 1672,
+            "naturalHeight": 941
+          }
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "image-eDM6j-3ZMixaquSfHXkYp",
+        "patch": {
+          "position": {
+            "x": 3900,
+            "y": 6800
+          },
+          "width": 640,
+          "height": 360.1913875598086,
+          "metadata": {
+            "naturalWidth": 1672,
+            "naturalHeight": 941
+          }
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "image-l6Ja16_CM_UouAoIDO09I",
+        "patch": {
+          "position": {
+            "x": 4600,
+            "y": 6800
+          },
+          "width": 640,
+          "height": 360.1913875598086,
+          "metadata": {
+            "naturalWidth": 1672,
+            "naturalHeight": 941
+          }
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "text-classroom-keyframes-v09",
+        "nodeType": "text",
+        "title": "教室异常关键帧 v09 · 待人工确认",
+        "position": {
+          "x": 3200,
+          "y": 6500
+        },
+        "width": 2040,
+        "height": 240,
+        "metadata": {
+          "content": "教室异常关键帧 v09 · 待人工确认\n从左到右：K07 同步停笔｜K08 小胖失神与老师逼近｜K09 倒椅后扶人\n沿用同一教室、最后一排和后门；手机始终留在原桌沿，学生尚未回头鬼笑。\n三张内置工具实际PNG已上传，连线关联对应制作配置。本批静态状态待确认；两轮同步与逃离动作后续制作。\n已清理9张旧图副本、4条旧说明及16个本地弃稿；已确认素材与合成人物源图保留。尚无视频输出。",
+          "status": "success",
+          "fontSize": 20
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-classroom-v09-K07-result",
+        "fromNodeId": "config-film-workflow-v01-K07-image",
+        "toNodeId": "image-5zL_ArGI5IUVyua3fDBLK"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-classroom-v09-K08-result",
+        "fromNodeId": "config-film-workflow-v01-K08-image",
+        "toNodeId": "image-eDM6j-3ZMixaquSfHXkYp"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-classroom-v09-K09-result",
+        "fromNodeId": "config-film-workflow-v01-K09-image",
+        "toNodeId": "image-l6Ja16_CM_UouAoIDO09I"
+      },
+      {
+        "type": "set_viewport",
+        "viewport": {
+          "x": -1255,
+          "y": -2530,
+          "k": 0.4
+        }
+      }
+    ]
+  }
+}

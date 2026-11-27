@@ -1,0 +1,58 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-o0Khtj98haC-kmxyBpnOX",
+        "patch": {
+          "title": "K10_全班回头同笑_master_v01.png",
+          "position": {
+            "x": 2500,
+            "y": 7700
+          },
+          "width": 640,
+          "height": 360.1913875598086,
+          "metadata": {
+            "naturalWidth": 1672,
+            "naturalHeight": 941
+          }
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "809SHrVFEDdZAwtDpJgQN",
+        "patch": {
+          "position": {
+            "x": 4600,
+            "y": 7700
+          }
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "text-classroom-escape-v10-partial",
+        "patch": {
+          "title": "逃离段关键帧 v10 · K10 已采用",
+          "metadata": {
+            "content": "逃离段关键帧 v10 · K10 已采用\n用户确认：2026-10-12「我决定不改了，就用这张回头的照片，继续下一步」。本次确认仅 K10。\nK10 全班回头同笑：采用内置首稿，已确认；K11 四楼电梯等待：已完成，仍待人工确认。K05 仍待确认。\n原 VOZEB 编辑节点仍 needs_review：上游提交结果不确定，未取得可查询任务 ID，原未决任务历史与元数据保留；不重试、不伪造新输出。\n继续制作 K12 一楼门厅逃出与 K13 蚂蚁涌出砖缝。原 19 个配置保持 idle，无视频输出。"
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-aftermath-v11-K10-accepted-result",
+        "fromNodeId": "config-film-workflow-v01-K10-image",
+        "toNodeId": "image-o0Khtj98haC-kmxyBpnOX"
+      },
+      {
+        "type": "set_viewport",
+        "viewport": {
+          "x": -1055,
+          "y": -3070,
+          "k": 0.4
+        }
+      }
+    ]
+  }
+}

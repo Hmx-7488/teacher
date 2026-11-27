@@ -1,0 +1,25 @@
+{
+  "sourceFile": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-quality-sync-v22\\source-baseline-v22.json",
+  "sourceCounts": {
+    "nodes": 204,
+    "connections": 152,
+    "images": 30,
+    "texts": 97,
+    "configs": 72,
+    "videos": 5
+  },
+  "actualCounts": {
+    "nodes": 204,
+    "connections": 152,
+    "images": 30,
+    "texts": 97,
+    "configs": 72,
+    "videos": 5
+  },
+  "actualSHA256": "9146527572fabdfd6705cc0177432f57ece23c9141850191d13c0b1eff228c83",
+  "sourceSHA256": "4a1c96080e52456f8239839d6258181e54d6442fb313e415c71044de98c25881",
+  "allActualNodesFrozen": true,
+  "allActualEdgesFrozen": true,
+  "skippedK02ConfigId": "workflow-v21-video-02-02",
+  "noGenerationRequested": true
+}

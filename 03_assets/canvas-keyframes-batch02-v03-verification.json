@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-12",
+  "version": "v03",
+  "reviewStatus": "待人工确认",
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "nodeCount": 57,
+  "connectionCount": 73,
+  "original53NodesUnchanged": true,
+  "original70EdgesUnchanged": true,
+  "exactMediaHashes": 14,
+  "newUploadedImages": 3,
+  "newResultEdges": 3,
+  "newLegendNodes": 1,
+  "all19ConfigsIdle": true,
+  "videoOutputs": 0,
+  "originalPNGDimensions": {
+    "width": 1672,
+    "height": 941
+  },
+  "viewport": {
+    "k": 0.36,
+    "x": -1084.2,
+    "y": -852.2
+  },
+  "archiveSHA256": "BADFD2015824F5A4927C1CD2417E3B55393E84E3A93C2510ADB79B3270B93BBE",
+  "errors": [],
+  "pass": true
+}

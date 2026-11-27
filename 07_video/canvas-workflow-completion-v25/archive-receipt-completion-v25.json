@@ -1,0 +1,402 @@
+{
+  "kind": "actual-completion-v25-production-archive",
+  "pass": true,
+  "allRequestedFrameFilesAvailable": true,
+  "missingFirstFrameShotIds": [],
+  "overallProjectComplete": false,
+  "assetBatchComplete": true,
+  "assetBatchScope": "47 dedicated PNG image files; not all52approved first frames or generated videos",
+  "selectionPending": 5,
+  "K11Confirmed": false,
+  "allShotsReady": false,
+  "newVideoOutputs": 0,
+  "productionWritesPerformed": true,
+  "evidenceReadAt": "2026-10-14T08:34:55.377Z",
+  "counts": {
+    "sourceNodes": 254,
+    "sourceConnections": 195,
+    "nodes": 254,
+    "connections": 196,
+    "mediaFiles": 78,
+    "dedicatedImages": 47,
+    "dedicatedFirstFrames": 46,
+    "tailFrames": 1,
+    "selectedVideoFirstFrames": 47,
+    "pendingK11FirstFrames": 5,
+    "selectionPending": 5,
+    "reviewedVideoPrompts": 52
+  },
+  "priorPartialReceiptSHA256": "1A2EFE1CAAA4037B690DCE77C85DE747DADBC1EF7A27A69D5876678BF07AA606",
+  "finalArchiveSHA256": "F98CEF948E684E19C3ECA6AE5147B86C36D47CC380123F7120168FB57ABA0B0B",
+  "entries": [
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\FF_06-04_TT_172945274.png",
+      "destination": "03_assets/firstframes-completion-v25/FF_06-04_TT_172945274.png",
+      "bytes": 4623407,
+      "sha256": "7C57F3A1B9C2FC83BA63A1FDD528FCCC431AFDECC7B32A621243E261581CCA80"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\provider-record.json",
+      "destination": "03_assets/firstframes-completion-v25/provider-record.json",
+      "bytes": 5869,
+      "sha256": "B42CE92C788DF217700FB032F52D961277839E47649AADEC90A095AA7E1C720E"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\root-visual-QA-v25.json",
+      "destination": "03_assets/firstframes-completion-v25/QA-06-04.json",
+      "bytes": 1400,
+      "sha256": "C83DA5696510B076FED0076933412626951736FCC87E998CA43549ED476F9CF6"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\classroom-visual-QA-v25.json",
+      "destination": "03_assets/firstframes-completion-v25/classroom-QA-06-04.json",
+      "bytes": 2444,
+      "sha256": "D9CC6D494015C95DF4DF74710F2C3ABE8AB08551F1BCE4C8B443EDC8BAF662C5"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\provider-task-172945274-ui.txt",
+      "destination": "03_assets/firstframes-completion-v25/provider-evidence/provider-task-172945274-ui.txt",
+      "bytes": 10400,
+      "sha256": "5632ED6627305D9CA1BD26FAB5DB4B85988A7C06A80B6D5CA13F34C2DFC38224"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\provider-task-172945274-user-screenshot.png",
+      "destination": "03_assets/firstframes-completion-v25/provider-evidence/user-provider-screenshot.png",
+      "bytes": 196192,
+      "sha256": "BE8ACD9E3A52F060C1C2B1C1B811B9259F9B6CEFE1A1413A04C0CFF2FC1CF5E5"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\06-04-task-node-native.json",
+      "destination": "03_assets/firstframes-completion-v25/provider-evidence/local-needs-review-node.json",
+      "bytes": 3760,
+      "sha256": "A6776F620FD1BA365DE1CA241D6919D4F46A1CF052DF162748B337D536712DC5"
+    },
+    {
+      "kind": "content",
+      "destination": "03_assets/firstframes-completion-v25/selected-assets-completion-v25.json",
+      "bytes": 191534,
+      "sha256": "319371468997631A1E94A56E68AC73D1411182FE1B3B51101A0D0C2B57F0AC2B"
+    },
+    {
+      "kind": "content",
+      "destination": "03_assets/firstframes-completion-v25/source-association-completion-v25.json",
+      "bytes": 3364,
+      "sha256": "5826AC5FFB3CFFC6E2971AC19764C8DB56BA94D1519ABDF29777A9649DC653DF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\post-upload-source-native-v25.zip",
+      "destination": "07_video/canvas-workflow-completion-v25/source-before-completion-v25.zip",
+      "bytes": 177823464,
+      "sha256": "3D3D67E06DE4490FC893DC08C74DE39FB610909057964D0393E161715D22C54E"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\final-native-completion-v25.zip",
+      "destination": "07_video/canvas-workflow-completion-v25/canvas-workflow-completion-v25.zip",
+      "bytes": 177824558,
+      "sha256": "F98CEF948E684E19C3ECA6AE5147B86C36D47CC380123F7120168FB57ABA0B0B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\native-sync\\results\\698abbe8-eecf-42df-9a79-c67a52b6437d.json",
+      "destination": "07_video/canvas-workflow-completion-v25/apply-result-completion-v25.json",
+      "bytes": 348617,
+      "sha256": "52C704455A21BBD601FFA905A19A7D455801AE468A8E3FC4BFFF01AE36BE8413"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\native-sync\\results\\5d36cd8c-84c2-45b7-af85-5d20964cf7e4.json",
+      "destination": "07_video/canvas-workflow-completion-v25/hard-reopened-readback-completion-v25.json",
+      "bytes": 347445,
+      "sha256": "8B1AEEA953192D45157796BF582CB5B56529CAE70A256D79B9BBC9120BD412EF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25-server-save-observed.json",
+      "destination": "07_video/canvas-workflow-completion-v25/server-save200-completion-v25.json",
+      "bytes": 378,
+      "sha256": "4390A86B9ADE857C4C59EB801C66CA3E7D2FF2DE32740AAEF5611A0349AFDBBD"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\hard-reopen-proof.json",
+      "destination": "07_video/canvas-workflow-completion-v25/actual-hard-reopen-proof-completion-v25.json",
+      "bytes": 1036,
+      "sha256": "3C953B94368D923CD13BE1F7401C99382A429531EE22E45F3AF4C94DDE4D9D8B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\final-workflow-completion-v25.jpg",
+      "destination": "07_video/canvas-workflow-completion-v25/canvas-completion-v25.jpg",
+      "bytes": 90715,
+      "sha256": "9A54D2E7ACCF0E905EAC2EAF85BF1B66029E09A95071226674C2E2B06691363A"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\native-sync\\policy.json",
+      "destination": "07_video/canvas-workflow-completion-v25/policy-completion-v25.json",
+      "bytes": 249807,
+      "sha256": "544B38210213A5CF4DEB88662F24500ECEDBE51A452E1D0AE09C8E9B89611C87"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\native-sync\\sync-ops-completion-v25.json",
+      "destination": "07_video/canvas-workflow-completion-v25/ops-completion-v25.json",
+      "bytes": 4506,
+      "sha256": "81E2283F6CCE259FB8BA297BA825EB8FAA3E33BF84DBCF356BD5A4805468335B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\native-sync\\registered-plan-v25.json",
+      "destination": "07_video/canvas-workflow-completion-v25/registered-plan-completion-v25.json",
+      "bytes": 10435,
+      "sha256": "F48D734B7D429CC6B04BBC4656237D1392DFFFF27178F5F38E1A674D1E7E26BF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\native-sync\\baseline-review.json",
+      "destination": "07_video/canvas-workflow-completion-v25/baseline-review-completion-v25.json",
+      "bytes": 11075,
+      "sha256": "E964884B278CC5F97D4007B0D8E6CCD5389F9FA6A1B77011FC8569B9A5CC1A67"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\native-sync\\results\\f38e2441-d067-43ac-9ef6-4e065da5c258.json",
+      "destination": "07_video/canvas-workflow-completion-v25/frozen-source-native-read-completion-v25.json",
+      "bytes": 346427,
+      "sha256": "4B61F8ADF4A697DF57934D1525CA0AE3DC0F28B6BA2B9B847E918A10BF8C4F55"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-workflow-completion-v25/final-project-completion-v25.json",
+      "bytes": 333254,
+      "sha256": "D308DBAC3BF1A7B597303B136D0172DFAFD93D75A703B7C32E45F2E8284B86AA"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-workflow-completion-v25/final-verification-completion-v25.json",
+      "bytes": 46222,
+      "sha256": "373B71B8FCCFA76A1E696AB7CA9CBE414C57F381A1A7924BD1150088608EE45D"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\video-prompts-completion-v25.json",
+      "destination": "03_assets/firstframes-completion-v25/video-prompts-reviewed-completion-v25.json",
+      "bytes": 111220,
+      "sha256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164"
+    },
+    {
+      "kind": "content",
+      "destination": "06_prompts/cinedance-completion-v25.md",
+      "bytes": 68971,
+      "sha256": "05703B4371097B520C8D909B775EC7E4B8C9366181842117332FE24AC313BD2A"
+    },
+    {
+      "kind": "content",
+      "destination": "03_assets/assets-completion-v25.md",
+      "bytes": 1231,
+      "sha256": "4150D724E8403BFA473A93FC0D88B3B8DA1E5F256369F6C84383B95860EBBD12"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/project-status-latest-completion-v25.json",
+      "bytes": 10210,
+      "sha256": "A4BF6F17D5E9DFB3D8775D4FF81A20D13ABD26C4BE0904DCE2C22F45154A21FC",
+      "commitDependent": true
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/project-status-before-completion-v25.md",
+      "bytes": 20097,
+      "sha256": "307531506370CE7A6E2E67676EA109D7EB5A6135BAD63D9446B8CFBB0C3FD5C7"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/project-status.md",
+      "bytes": 21552,
+      "sha256": "DAB8970EBC15A3AB5CF61A528B153854CEF84FF5FF77CE90A383827339DA9AE7",
+      "mutable": true,
+      "expectedBeforeSHA256": "307531506370CE7A6E2E67676EA109D7EB5A6135BAD63D9446B8CFBB0C3FD5C7"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/routing-before-completion-v25.md",
+      "bytes": 12526,
+      "sha256": "6CADDC26BA09C6C9CCEF91A4D6338C1A7F45139D53E0C4DC3D1BE5F72CE5CE9A"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/routing.md",
+      "bytes": 13981,
+      "sha256": "7ADFF064F6D2C8B6C5725043C9FD0336D5F21E4AE5671A30104C9C96271968CE",
+      "mutable": true,
+      "expectedBeforeSHA256": "6CADDC26BA09C6C9CCEF91A4D6338C1A7F45139D53E0C4DC3D1BE5F72CE5CE9A"
+    }
+  ],
+  "readback": [
+    {
+      "destination": "03_assets/firstframes-completion-v25/FF_06-04_TT_172945274.png",
+      "bytes": 4623407,
+      "sha256": "7C57F3A1B9C2FC83BA63A1FDD528FCCC431AFDECC7B32A621243E261581CCA80"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/provider-record.json",
+      "bytes": 5869,
+      "sha256": "B42CE92C788DF217700FB032F52D961277839E47649AADEC90A095AA7E1C720E"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/QA-06-04.json",
+      "bytes": 1400,
+      "sha256": "C83DA5696510B076FED0076933412626951736FCC87E998CA43549ED476F9CF6"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/classroom-QA-06-04.json",
+      "bytes": 2444,
+      "sha256": "D9CC6D494015C95DF4DF74710F2C3ABE8AB08551F1BCE4C8B443EDC8BAF662C5"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/provider-evidence/provider-task-172945274-ui.txt",
+      "bytes": 10400,
+      "sha256": "5632ED6627305D9CA1BD26FAB5DB4B85988A7C06A80B6D5CA13F34C2DFC38224"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/provider-evidence/user-provider-screenshot.png",
+      "bytes": 196192,
+      "sha256": "BE8ACD9E3A52F060C1C2B1C1B811B9259F9B6CEFE1A1413A04C0CFF2FC1CF5E5"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/provider-evidence/local-needs-review-node.json",
+      "bytes": 3760,
+      "sha256": "A6776F620FD1BA365DE1CA241D6919D4F46A1CF052DF162748B337D536712DC5"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/selected-assets-completion-v25.json",
+      "bytes": 191534,
+      "sha256": "319371468997631A1E94A56E68AC73D1411182FE1B3B51101A0D0C2B57F0AC2B"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/source-association-completion-v25.json",
+      "bytes": 3364,
+      "sha256": "5826AC5FFB3CFFC6E2971AC19764C8DB56BA94D1519ABDF29777A9649DC653DF"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/source-before-completion-v25.zip",
+      "bytes": 177823464,
+      "sha256": "3D3D67E06DE4490FC893DC08C74DE39FB610909057964D0393E161715D22C54E"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/canvas-workflow-completion-v25.zip",
+      "bytes": 177824558,
+      "sha256": "F98CEF948E684E19C3ECA6AE5147B86C36D47CC380123F7120168FB57ABA0B0B"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/apply-result-completion-v25.json",
+      "bytes": 348617,
+      "sha256": "52C704455A21BBD601FFA905A19A7D455801AE468A8E3FC4BFFF01AE36BE8413"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/hard-reopened-readback-completion-v25.json",
+      "bytes": 347445,
+      "sha256": "8B1AEEA953192D45157796BF582CB5B56529CAE70A256D79B9BBC9120BD412EF"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/server-save200-completion-v25.json",
+      "bytes": 378,
+      "sha256": "4390A86B9ADE857C4C59EB801C66CA3E7D2FF2DE32740AAEF5611A0349AFDBBD"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/actual-hard-reopen-proof-completion-v25.json",
+      "bytes": 1036,
+      "sha256": "3C953B94368D923CD13BE1F7401C99382A429531EE22E45F3AF4C94DDE4D9D8B"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/canvas-completion-v25.jpg",
+      "bytes": 90715,
+      "sha256": "9A54D2E7ACCF0E905EAC2EAF85BF1B66029E09A95071226674C2E2B06691363A"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/policy-completion-v25.json",
+      "bytes": 249807,
+      "sha256": "544B38210213A5CF4DEB88662F24500ECEDBE51A452E1D0AE09C8E9B89611C87"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/ops-completion-v25.json",
+      "bytes": 4506,
+      "sha256": "81E2283F6CCE259FB8BA297BA825EB8FAA3E33BF84DBCF356BD5A4805468335B"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/registered-plan-completion-v25.json",
+      "bytes": 10435,
+      "sha256": "F48D734B7D429CC6B04BBC4656237D1392DFFFF27178F5F38E1A674D1E7E26BF"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/baseline-review-completion-v25.json",
+      "bytes": 11075,
+      "sha256": "E964884B278CC5F97D4007B0D8E6CCD5389F9FA6A1B77011FC8569B9A5CC1A67"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/frozen-source-native-read-completion-v25.json",
+      "bytes": 346427,
+      "sha256": "4B61F8ADF4A697DF57934D1525CA0AE3DC0F28B6BA2B9B847E918A10BF8C4F55"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/final-project-completion-v25.json",
+      "bytes": 333254,
+      "sha256": "D308DBAC3BF1A7B597303B136D0172DFAFD93D75A703B7C32E45F2E8284B86AA"
+    },
+    {
+      "destination": "07_video/canvas-workflow-completion-v25/final-verification-completion-v25.json",
+      "bytes": 46222,
+      "sha256": "373B71B8FCCFA76A1E696AB7CA9CBE414C57F381A1A7924BD1150088608EE45D"
+    },
+    {
+      "destination": "03_assets/firstframes-completion-v25/video-prompts-reviewed-completion-v25.json",
+      "bytes": 111220,
+      "sha256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164"
+    },
+    {
+      "destination": "06_prompts/cinedance-completion-v25.md",
+      "bytes": 68971,
+      "sha256": "05703B4371097B520C8D909B775EC7E4B8C9366181842117332FE24AC313BD2A"
+    },
+    {
+      "destination": "03_assets/assets-completion-v25.md",
+      "bytes": 1231,
+      "sha256": "4150D724E8403BFA473A93FC0D88B3B8DA1E5F256369F6C84383B95860EBBD12"
+    },
+    {
+      "destination": "00_project/project-status-latest-completion-v25.json",
+      "bytes": 10210,
+      "sha256": "A4BF6F17D5E9DFB3D8775D4FF81A20D13ABD26C4BE0904DCE2C22F45154A21FC"
+    },
+    {
+      "destination": "00_project/history/project-status-before-completion-v25.md",
+      "bytes": 20097,
+      "sha256": "307531506370CE7A6E2E67676EA109D7EB5A6135BAD63D9446B8CFBB0C3FD5C7"
+    },
+    {
+      "destination": "00_project/project-status.md",
+      "bytes": 21552,
+      "sha256": "DAB8970EBC15A3AB5CF61A528B153854CEF84FF5FF77CE90A383827339DA9AE7"
+    },
+    {
+      "destination": "00_project/history/routing-before-completion-v25.md",
+      "bytes": 12526,
+      "sha256": "6CADDC26BA09C6C9CCEF91A4D6338C1A7F45139D53E0C4DC3D1BE5F72CE5CE9A"
+    },
+    {
+      "destination": "00_project/routing.md",
+      "bytes": 13981,
+      "sha256": "7ADFF064F6D2C8B6C5725043C9FD0336D5F21E4AE5671A30104C9C96271968CE"
+    }
+  ],
+  "noNewGenerationRequested": true
+}

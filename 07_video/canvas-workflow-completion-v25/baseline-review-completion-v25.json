@@ -1,0 +1,136 @@
+{
+  "pass": true,
+  "rootReviewed": true,
+  "sourceArchiveSHA256": "3D3D67E06DE4490FC893DC08C74DE39FB610909057964D0393E161715D22C54E",
+  "precedingProjectFileSHA256": "DBD1C64471C9B6453760725FB99373BF56451D87EA6E92A77544362212E09BA0",
+  "observedDiffSHA256": "9ad53391e00bdf28e6988a6f2e4865235d6f127d5904c3ac3f635b76ea5b3086",
+  "observedDiff": {
+    "nodes": {
+      "removed": [],
+      "added": [
+        {
+          "id": "eGcRaALMaGT8bzDcVjsjE",
+          "type": "image",
+          "title": "编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，",
+          "width": 340,
+          "height": 240,
+          "metadata": {
+            "size": "1920x1088",
+            "count": 1,
+            "model": "tt-image-2",
+            "prompt": "编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，只输出一张接近真人实拍的横向电影照片。\n保留K10同一机位、后门、全班各自面孔与已经回头的诡异微笑、老师位置、黑板3x＋2＝8、左侧夜窗、灯光、课桌椅和原手机；不重新设计背景，不改人物身份，不加人，不强化或提前其他剧情。在原座位中间偏远处的一名学生臀部刚离椅、仅半起身，尚未迈步；其余学生桌位不变。这只承接已确认06-03末段有人开始站起，不改群演脸或新增离座走动。\n仅把画面最右侧门边男主本人右前臂和右手，调整为刚拍过小胖肩膀后仍伸向室内、因看见回头的脸而僵停的瞬间；手掌与小胖肩膀之间留有空隙，尚未缩手，尚未转身逃跑。男主本人左手仍扶原门框。保持男主的头、肩膀和身体在原门边位置，手臂从他的右肩经右肘到右手连续、五指自然，不多手、不改成左手。\n小美仍弯腰扶住小胖的上臂，小胖仍在原倒椅旁以本人右掌撑地、尚未完全站起；两人留在室内，不能已到门口或走廊。桌沿黑手机原位录制，不拿走、不复制。\n这是男主缩回右手和冲出后门之前的起始帧。保持原人物真实表情、自然皮肤与衣料纹理，接触与透视合理；单张横幅，尽量清晰高清。无字幕、水印、拼图、黑边或新增道具。",
+            "status": "needs_review",
+            "quality": "high",
+            "imageTask": {
+              "id": "fef3bff1-e32d-4308-9cd7-bf46fcb9873b",
+              "kind": "edit",
+              "model": "tt-image-2"
+            },
+            "references": [
+              "permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png"
+            ],
+            "isBatchRoot": false,
+            "errorDetails": "原任务没有保存上游任务 ID，无法安全追回结果",
+            "sourcePrompt": "编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，只输出一张接近真人实拍的横向电影照片。\n保留K10同一机位、后门、全班各自面孔与已经回头的诡异微笑、老师位置、黑板3x＋2＝8、左侧夜窗、灯光、课桌椅和原手机；不重新设计背景，不改人物身份，不加人，不强化或提前其他剧情。在原座位中间偏远处的一名学生臀部刚离椅、仅半起身，尚未迈步；其余学生桌位不变。这只承接已确认06-03末段有人开始站起，不改群演脸或新增离座走动。\n仅把画面最右侧门边男主本人右前臂和右手，调整为刚拍过小胖肩膀后仍伸向室内、因看见回头的脸而僵停的瞬间；手掌与小胖肩膀之间留有空隙，尚未缩手，尚未转身逃跑。男主本人左手仍扶原门框。保持男主的头、肩膀和身体在原门边位置，手臂从他的右肩经右肘到右手连续、五指自然，不多手、不改成左手。\n小美仍弯腰扶住小胖的上臂，小胖仍在原倒椅旁以本人右掌撑地、尚未完全站起；两人留在室内，不能已到门口或走廊。桌沿黑手机原位录制，不拿走、不复制。\n这是男主缩回右手和冲出后门之前的起始帧。保持原人物真实表情、自然皮肤与衣料纹理，接触与透视合理；单张横幅，尽量清晰高清。无字幕、水印、拼图、黑边或新增道具。",
+            "generationType": "edit",
+            "batchUsesReferenceImages": true
+          },
+          "position": {
+            "x": 9716,
+            "y": 6010
+          }
+        },
+        {
+          "id": "image-4z5Fs7E1MkUOvayuLEUsv",
+          "type": "image",
+          "title": "FF_06-04_TT_172945274.png",
+          "width": 640,
+          "height": 362.8,
+          "metadata": {
+            "bytes": 4623407,
+            "status": "success",
+            "content": "/api/reference-assets/permanent/2026/10/14/images/20261014-160859-6e080022-31d4-4e48-b875-f9027f303fc7.png",
+            "mimeType": "image/png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/14/images/20261014-160859-6e080022-31d4-4e48-b875-f9027f303fc7.png",
+            "storageKey": "permanent/2026/10/14/images/20261014-160859-6e080022-31d4-4e48-b875-f9027f303fc7.png",
+            "naturalWidth": 1600,
+            "naturalHeight": 907
+          },
+          "position": {
+            "x": 9235.125674242276,
+            "y": 5792.564720194647
+          }
+        }
+      ],
+      "changed": [
+        {
+          "id": "config-workflow-partial-v24-06-04-image",
+          "before": {
+            "id": "config-workflow-partial-v24-06-04-image",
+            "type": "config",
+            "title": "06-04｜专用首帧补图 · 请手动生成",
+            "width": 340,
+            "height": 226,
+            "metadata": {
+              "size": "1920x1088",
+              "count": 1,
+              "model": "tt-image-2",
+              "prompt": "",
+              "status": "idle",
+              "content": "",
+              "quality": "high",
+              "sizeLocked": true,
+              "sourcePrompt": "",
+              "generationMode": "image",
+              "composerContent": "",
+              "configDetailsOpen": true
+            },
+            "position": {
+              "x": 9280,
+              "y": 6040
+            }
+          },
+          "after": {
+            "id": "config-workflow-partial-v24-06-04-image",
+            "type": "config",
+            "title": "06-04｜专用首帧补图 · 请手动生成",
+            "width": 340,
+            "height": 226,
+            "metadata": {
+              "size": "1920x1088",
+              "count": 1,
+              "model": "tt-image-2",
+              "prompt": "编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，只输出一张接近真人实拍的横向电影照片。\n保留K10同一机位、后门、全班各自面孔与已经回头的诡异微笑、老师位置、黑板3x＋2＝8、左侧夜窗、灯光、课桌椅和原手机；不重新设计背景，不改人物身份，不加人，不强化或提前其他剧情。在原座位中间偏远处的一名学生臀部刚离椅、仅半起身，尚未迈步；其余学生桌位不变。这只承接已确认06-03末段有人开始站起，不改群演脸或新增离座走动。\n仅把画面最右侧门边男主本人右前臂和右手，调整为刚拍过小胖肩膀后仍伸向室内、因看见回头的脸而僵停的瞬间；手掌与小胖肩膀之间留有空隙，尚未缩手，尚未转身逃跑。男主本人左手仍扶原门框。保持男主的头、肩膀和身体在原门边位置，手臂从他的右肩经右肘到右手连续、五指自然，不多手、不改成左手。\n小美仍弯腰扶住小胖的上臂，小胖仍在原倒椅旁以本人右掌撑地、尚未完全站起；两人留在室内，不能已到门口或走廊。桌沿黑手机原位录制，不拿走、不复制。\n这是男主缩回右手和冲出后门之前的起始帧。保持原人物真实表情、自然皮肤与衣料纹理，接触与透视合理；单张横幅，尽量清晰高清。无字幕、水印、拼图、黑边或新增道具。",
+              "status": "idle",
+              "content": "",
+              "quality": "high",
+              "sizeLocked": true,
+              "sourcePrompt": "编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，只输出一张接近真人实拍的横向电影照片。\n保留K10同一机位、后门、全班各自面孔与已经回头的诡异微笑、老师位置、黑板3x＋2＝8、左侧夜窗、灯光、课桌椅和原手机；不重新设计背景，不改人物身份，不加人，不强化或提前其他剧情。在原座位中间偏远处的一名学生臀部刚离椅、仅半起身，尚未迈步；其余学生桌位不变。这只承接已确认06-03末段有人开始站起，不改群演脸或新增离座走动。\n仅把画面最右侧门边男主本人右前臂和右手，调整为刚拍过小胖肩膀后仍伸向室内、因看见回头的脸而僵停的瞬间；手掌与小胖肩膀之间留有空隙，尚未缩手，尚未转身逃跑。男主本人左手仍扶原门框。保持男主的头、肩膀和身体在原门边位置，手臂从他的右肩经右肘到右手连续、五指自然，不多手、不改成左手。\n小美仍弯腰扶住小胖的上臂，小胖仍在原倒椅旁以本人右掌撑地、尚未完全站起；两人留在室内，不能已到门口或走廊。桌沿黑手机原位录制，不拿走、不复制。\n这是男主缩回右手和冲出后门之前的起始帧。保持原人物真实表情、自然皮肤与衣料纹理，接触与透视合理；单张横幅，尽量清晰高清。无字幕、水印、拼图、黑边或新增道具。",
+              "generationMode": "image",
+              "composerContent": "",
+              "configDetailsOpen": true
+            },
+            "position": {
+              "x": 9280,
+              "y": 6040
+            }
+          }
+        }
+      ]
+    },
+    "connections": {
+      "removed": [],
+      "added": [
+        {
+          "id": "L7ALuupuQnkx4cvxdNlax",
+          "toNodeId": "eGcRaALMaGT8bzDcVjsjE",
+          "fromNodeId": "config-workflow-partial-v24-06-04-image"
+        }
+      ],
+      "changed": []
+    }
+  },
+  "unresolved": [],
+  "decision": "Root instructed preserving the actual current graph after the human-submitted TT request and failed local recovery check. Actual diff is restricted to the one image source-config submission metadata change,the new unresolved local result node/edge,and the independently uploaded PNG. Preserve the local needs_review node and its entire task/prompt history; use the byte-identical provider172945274PNG solely as an independent uploaded asset. Protect all current nodes/edges except the explicit new-image geometry/annotations,06-04first-frame selection plus its root-authorized exact stale-title phrase correction to 首帧已接入,index text,and one once-authorized06-03palm wording correction. No generation, status rewrite, restoration or source-pixel editing.",
+  "batchComplete": false
+}

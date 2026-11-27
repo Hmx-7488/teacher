@@ -1,0 +1,18 @@
+{
+  "shotId": "01-04",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-2f0d8f56-d645-4381-83c5-ed0b5f95d6b2.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-04_v01.png",
+  "prompt": "同一校园电影01-04起始帧。以教学楼入口图锁定夜景建筑，以其余三图依次锁定男主、小美、小胖身份和藏蓝白校服。男主在右前景腰部以上中近景，身体仍松弛，仰头凝视四楼暖窗，神色犹豫而克制，尚未挺肩和迈步；小美站在他近旁稍后看他，小胖在左后景朝入口、右手持原黑手机，此刻尚未跨进入口。三人的手互相分开。背景入口与原四楼唯一暖窗位置符合同一栋楼的透视，原灯具冷光、轻微湿地反光。真实演员实景摄影，皮肤年龄相符，表情自然，三分法构图，横幅16:9尽量高清，输出一张剧照。",
+  "refs": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K01_教学楼入口_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR02_小美_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR03_小胖_master_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate",
+  "visualChecks": [
+    "男主仰看尚未迈步",
+    "小胖在入口之前，右手手机",
+    "三人正常表情/同一身份"
+  ]
+}

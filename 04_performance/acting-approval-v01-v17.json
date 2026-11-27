@@ -1,0 +1,24 @@
+{
+  "version": "v17-acting-confirmation",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "userText": "确认，下一步做什么",
+  "stage": "07-acting",
+  "scope": [
+    "11-04表演与动作设计v01"
+  ],
+  "durationSeconds": 7,
+  "selectedDocument": {
+    "file": "04_performance/acting-v01.md",
+    "bytes": 4979,
+    "sha256": "19664705A0D23EDBC9E8398DB4B9E3DAE56E03280EDD16BE1BE9D2AC128C3335"
+  },
+  "status": "已确认",
+  "notIncluded": [
+    "K11母图",
+    "其他镜头表演",
+    "完整视频提示词",
+    "平台提交或生成结果"
+  ],
+  "nextStep": "08-cinedance：将11-04已确认动作及K16/K17参考整理为视频提示词；本轮仅说明流程，未执行"
+}

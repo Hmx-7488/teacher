@@ -1,0 +1,36 @@
+{
+  "kind": "root-actual-visual-QA",
+  "pass": true,
+  "usableForFirstFrame": true,
+  "shotId": "06-04",
+  "imageFile": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\FF_06-04_TT_172945274.png",
+  "imageSHA256": "7c57f3a1b9c2fc83ba63a1fdd528fccc431afdecc7b32a621243e261581cca80",
+  "referenceFile": "E:/develop/AIGC/亡师课堂/03_assets/images/K10_全班回头同笑_master_v01.png",
+  "referenceSHA256": "b5c21a65e0f861fcd9400aec0a0547384e090141755cbdfeea0a528fce651852",
+  "checks": {
+    "samePrincipalCharacters": true,
+    "classroomGeometryPreserved": true,
+    "phoneSameDesk": true,
+    "fallenChairPreserved": true,
+    "maleLeftHandOnDoor": true,
+    "maleRightHandExtendedIntoRoom": true,
+    "maleArmContinuous": true,
+    "noObviousExtraHand": true,
+    "girlHelpingFatStudent": true,
+    "farStudentHalfRisen": true
+  },
+  "rightPalmVerified": false,
+  "limitations": [
+    "撑地掌沿被扶手臂更像小胖左掌；原K10也如此，不宣称右掌已验证。",
+    "群演相似面孔沿用用户已接受K10；不以此重新设计。",
+    "动态手掌接触与头部/表情仍需实际视频复核。"
+  ],
+  "promptCorrection": {
+    "shotId": "06-03",
+    "before": "以右掌撑地",
+    "after": "以一掌撑地",
+    "upstreamScreenplayChanged": false,
+    "priorTTActualPromptPreserved": true
+  },
+  "userApprovalForNewImageRecorded": false
+}

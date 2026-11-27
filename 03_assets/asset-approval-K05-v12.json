@@ -1,0 +1,25 @@
+{
+  "version": "v12-K05-confirmation",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "userText": "k5确认，然后继续下一步，k11暂时还不确认",
+  "scope": [
+    "K05"
+  ],
+  "notConfirmed": [
+    "K11"
+  ],
+  "asset": {
+    "id": "K05",
+    "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K05_教室门外窥课_master_v02.png",
+    "status": "已确认",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1949250,
+    "sha256": "2C467C88C7689BFF45E1ADDC5B813C1C752ABE3E59234EF7F91EF08C9073B620",
+    "format": "PNG"
+  },
+  "pixelsChanged": false,
+  "canvasAudit": "03_assets/confirmation-K05-v12-audit.json",
+  "canvasImageUnchanged": true
+}

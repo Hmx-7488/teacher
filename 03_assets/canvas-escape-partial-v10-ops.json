@@ -1,0 +1,76 @@
+{
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-ofmEpTPoCdFvhWz_Y3eGp",
+        "patch": {
+          "metadata": {
+            "naturalWidth": 1536,
+            "naturalHeight": 1024
+          },
+          "height": 426.6666666666667,
+          "position": {
+            "y": 7700,
+            "x": 3200
+          },
+          "width": 640
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "image-o0Khtj98haC-kmxyBpnOX",
+        "patch": {
+          "height": 360.1913875598086,
+          "position": {
+            "y": 7700,
+            "x": 5300
+          },
+          "width": 640
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "809SHrVFEDdZAwtDpJgQN",
+        "patch": {
+          "position": {
+            "y": 7700,
+            "x": 3900
+          }
+        }
+      },
+      {
+        "position": {
+          "y": 7400,
+          "x": 3200
+        },
+        "height": 240,
+        "nodeType": "text",
+        "metadata": {
+          "status": "success",
+          "fontSize": 20,
+          "content": "逃离段关键帧 v10 · 部分完成\nK11 四楼电梯等待：内置工具实际 PNG 已上传，待人工确认。\nK10 全班回头同笑：尚无合格母图。内置局部编辑连续网络失败；VOZEB 单图编辑已提交一次。\n检查状态后仍 needs_review：上游提交结果不确定，未取得可查询任务 ID；系统停止自动重试，以避免重复生成和扣费。\n右侧弃用输入与待核查任务仅用于排查，未加入成片母图。K07/K08/K09 已确认；原工作流保持，无视频输出。"
+        },
+        "id": "text-classroom-escape-v10-partial",
+        "title": "逃离段关键帧 v10 · 部分完成",
+        "type": "add_node",
+        "width": 1340
+      },
+      {
+        "fromNodeId": "config-film-workflow-v01-K11-image",
+        "type": "connect_nodes",
+        "toNodeId": "image-ofmEpTPoCdFvhWz_Y3eGp",
+        "id": "conn-escape-v10-K11-result"
+      },
+      {
+        "viewport": {
+          "k": 0.8,
+          "x": -2510,
+          "y": -5850
+        },
+        "type": "set_viewport"
+      }
+    ]
+  },
+  "name": "canvas_apply_ops"
+}

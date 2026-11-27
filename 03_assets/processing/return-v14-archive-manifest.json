@@ -1,0 +1,113 @@
+{
+  "version": "v14",
+  "archivedAt": "2026-10-13T05:59:46.496Z",
+  "actualUiExportVerified": true,
+  "connectionNonceExcluded": true,
+  "files": [
+    {
+      "file": "03_assets/canvas-return-v14.json",
+      "bytes": 77020,
+      "sha256": "F620138C3A6D8BB03D1FDBB4536753E1E18CB904F37C56C1361917E17C39FFEC"
+    },
+    {
+      "file": "03_assets/canvas-return-v14-verification.json",
+      "bytes": 19939,
+      "sha256": "4EE0DBF86C964504739BC31BCA61FC22064B5189610DAEEE7833BA7629C6A208"
+    },
+    {
+      "file": "03_assets/canvas-return-v14-audit.json",
+      "bytes": 957,
+      "sha256": "9732415DC2C9AAA87F0A900A93049FCA79D3AFB1AC7DB843C8175475049D2C38"
+    },
+    {
+      "file": "03_assets/canvas-return-v14-snapshot.json",
+      "bytes": 76856,
+      "sha256": "F9074709220A7F9F44EABC3534FBD7BEC0AA57BE5F5C883F60C22FDCEF0BF57B"
+    },
+    {
+      "file": "03_assets/canvas-return-v14.png",
+      "bytes": 85130,
+      "sha256": "58AA3FED243F4A6C060CE0E850BF6C3DE452A0DE22292E7DC6A752870702688D"
+    },
+    {
+      "file": "03_assets/confirmation-K15-v14-audit.json",
+      "bytes": 491,
+      "sha256": "E4EB07D19F3A656729654F64CF5332B8A46F2D827E6E71A943588FF3BFB37BCC"
+    },
+    {
+      "file": "03_assets/confirm-K15-v14-ops.json",
+      "bytes": 813,
+      "sha256": "1999BC30BAA26F42C7E5C31DA1D7A3E096B70D7DA291726C293D2E5021780880"
+    },
+    {
+      "file": "03_assets/layout-return-v14-ops.json",
+      "bytes": 1813,
+      "sha256": "9596566D3E9042693CCFB49CE43FB1CE8044CD05033D5CF70BF0BD13B5D2BA13"
+    },
+    {
+      "file": "00_project/history/canvas-before-K15-confirmation-v14.json",
+      "bytes": 74957,
+      "sha256": "BE67F2414B2D2D919949A6A34ADD42B6ED48E699FD9A8E74FF7B7DFB048400C0"
+    },
+    {
+      "file": "00_project/history/canvas-before-return-v14.json",
+      "bytes": 74898,
+      "sha256": "538620EAAB8EAA7CACB6693991E2D22367A1136BC963416E6D859BE65DF52CF9"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/bridge-helper.mjs",
+      "bytes": 14790,
+      "sha256": "6C68AB37AB84874DAC1D861C54354F54B784AA4A724DFA7946D19B607215BA80"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/core.mjs",
+      "bytes": 9965,
+      "sha256": "B25C998B6F5674F39BE10B1FD43CB35E20FD959A6B15B7423C5D39DE816FB85E"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/policy.json",
+      "bytes": 18668,
+      "sha256": "386A256852C8116AFB67AD843D39633358B3F3F20B4F4AAB6201031AA3A13B3B"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/policy-frozen-v14.json",
+      "bytes": 19313,
+      "sha256": "49DA1AACEA5614A72F249367D1A501FC578E6A35DB37425B5944397565623BC9"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/verify-return-v14.mjs",
+      "bytes": 8061,
+      "sha256": "3E00E8F8B5C81B5A7FCD35D1E52501A05E8512707EEB4194496D5D7BEE31B130"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/verification-spec-v14.json",
+      "bytes": 491,
+      "sha256": "137BDD39372B197F6E4E98BA78CA22CD9236D4190694B28C01D4054CD08E759E"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/prepare-layout-v14.mjs",
+      "bytes": 1787,
+      "sha256": "1115949C442431BED3C2143DB4D5095AB6DE7587CD5EF093A15C977EF3886417"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/plan.json",
+      "bytes": 106,
+      "sha256": "41F3898E6B1CBE4A2C2613CC1203D96E72D185DB9C7DEA894D2957C46710311C"
+    },
+    {
+      "file": "03_assets/processing/return-v14-tools/README.md",
+      "bytes": 2261,
+      "sha256": "D50250EDD29530346B6E846E1E5DA0B7B5A645641CC0A3D322EDBFABDEAE77F1"
+    },
+    {
+      "file": "03_assets/canvas-return-v14.zip",
+      "bytes": 58708381,
+      "sha256": "DC5649DFE9D104FA9E2AE93559308E5CE278E8C312FD97CC5648246E87D35CD4"
+    },
+    {
+      "file": "03_assets/images/K16_返走正常背面_master_v01.png",
+      "bytes": 2109099,
+      "sha256": "248016227EBF14C8C18912EC34B66F3A60FAD6B78F4A52A8D630B2B6B749372A"
+    }
+  ]
+}

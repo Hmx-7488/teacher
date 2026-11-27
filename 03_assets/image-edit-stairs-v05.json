@@ -1,0 +1,228 @@
+{
+  "version": "assets-v05",
+  "date": "2026-10-12",
+  "reviewStatus": "待人工确认",
+  "scope": "用户限定原图仅改楼梯，不重新生成构图；保留原背景",
+  "tool": "builtin_imagegen_edit",
+  "postprocess": "在原PNG上合入局部编辑候选，限定区域外原像素恢复，画框边缘不羽化，关键保护区原像素恢复",
+  "unselectedWideDrafts": [
+    {
+      "prompt": "修正第一张图片的上楼方向。第一张作为人物、校服、牵手和表情的唯一编辑底图，第二张只参考同一学校楼梯的结构与水磨石、栏杆、绿白墙面材质，其中劝阻同学不进入新画面。\n【更改】把机位放宽为斜前侧三分之四全身画面，三个人从头到鞋均入镜。将同一梯段的走向拍清楚：低处来路在画面右下，连续等高踏步朝画面左上方的更高处延伸，扶手也沿同一梯段向左上方升高。小美和男主的躯干、膝盖、鞋尖一起朝向左上高处，各自前脚已经踩在更高一级踏步，后脚留在低一级，身体略向上坡方向前倾，明确处于上楼的动作状态。小胖在同一上行梯段前方更高一至两级，身体和脚也朝同一高处，右手拿原黑色手机，不再朝反方向离开。台阶踏面、立面与鞋的接触清楚，身体重心和膝关节真实，楼梯是一条普通学校的直梯段，平台和栏杆连接合理。\n【精确保留】同一三位学生的脸、年龄、体型、头发、校服款式颜色与真实皮肤质感；小美在两人组合的画面左侧、男主在右侧，男主右手握小美左手，握手在腰线下清楚可见。男主望向上行前方，眉眼略紧，小美低头看握手，嘴角只有一点自然笑意。保留真实学校夜景、现有冷白灯的照明逻辑和克制调色，三分法构图。脸以自然三分之四视角可辨。只输出单张横向电影摄影照片；这段三人只向高处上楼，不出现下楼步态、反向走的人、额外人物、文字标记或拼图。",
+      "references": [
+        "K03_初次牵手_master_v02.png",
+        "K02_楼梯劝阻_master_v01.png"
+      ],
+      "generatedSource": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-f04ad73c-147b-40a7-a410-f3a566a506d9.png",
+      "savedFile": "variants/K03_上楼方向_attempt01.png",
+      "selected": false
+    },
+    {
+      "prompt": "以第一张图为编辑底图，只修正前景男主和小美的上楼身体方向及脚步，第二张仅锁定同一两人的脸、校服和握手身份，不沿用第二张的楼梯或站姿。\n【更改】男主和小美的骨盆、躯干、膝盖和两只鞋同时转向画面左上方更高的台阶，与前方小胖的上行方向一致。两人正在同一条梯段向左上爬升：每人的右脚向左上跨出，完整踩在前方高一级踏面，右膝自然弯曲；左脚留在右下方较低一级，左后跟轻抬，身体重心前移向高阶。男主的目光也看左上方上行前路，小美低头看两人的握手。用自然侧前三分之四脸体现同一身份，身体显出向左上行进的侧向轮廓，不再正对镜头向低处迈步。两人的握手仍在身体间的腰线下，男主右手握小美左手，手指和接触真实。脚落在两个不同高度的实体踏面上，不穿透立面。\n【精确保留】第一张里已修正的梯段朝左上方连续升高、前景栏杆沿同一坡向升高、后方低处平台、窗、绿白墙和壁灯位置。小胖仍在前方高一至两级，身体向左上，右手拿黑色手机。保留同一人物脸型、发型、体型、校服、真实肤质、夜间冷白照明、自然微表情、全身景别与三分法构图。鞋、双脚、连贯台阶全部入镜。只输出单张横向真实电影摄影照片，不加人物、文字、拼图或红圈。",
+      "references": [
+        "variants/K03_上楼方向_attempt01.png",
+        "images/K03_初次牵手_master_v02.png"
+      ],
+      "generatedSource": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-3ae260d8-55bb-4cb1-ab55-de1037905059.png",
+      "savedFile": "variants/K03_上楼方向_attempt02_wide.png",
+      "selected": false
+    }
+  ],
+  "selected": [
+    {
+      "id": "K03",
+      "prompt": "仅在这张原图上局部修图，修正画面左侧楼梯和扶手的上楼走向，整幅画面不重新设计。\n【唯一更改区域】左侧金属扶手、它旁边的踏步与小胖脚下相连的梯段。把原本产生下行感的坡向改成上行：沿小胖当前前进方向朝画面深处，踏步一级比一级高，前进方向上的高阶位于小胖前方，扶手沿这一上行梯段连续抬升，近端较低、远端较高。踏面与立面、栏杆竖杆、平台衔接符合真实学校楼梯结构，保留原来的水磨石和不锈钢材质，金属反光与现有壁灯一致。遮挡关系以原人物为前景，楼梯不能覆盖人物轮廓。\n【精确保留】三个人的原脸、原体型、原发型、原站位、原动作、原视线与表情，男主右手握小美左手的原姿势，小胖右手的原黑色手机，全部衣服、画幅、原机位景别和三分法构图。窗户、夜景、右墙壁灯、墙面颜色与纹理、整体光线和真实摄影质感保持原样。原人物像素区域不作重绘；仅对必要的楼梯连接区域修补，不改成全身画面、不转动人物、不增加物件、文字或红圈。",
+      "referenced_image_paths": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K03_初次牵手_master_v02.png"
+      ],
+      "transparent_background": false,
+      "rawGeneratedSource": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-e93a6b0a-8042-42ba-b98a-32c57f396af1.png",
+      "rawSavedFile": "variants/K03_楼梯局部编辑_raw.png",
+      "mask": {
+        "id": "K03",
+        "original": "E:/develop/AIGC/亡师课堂/03_assets/images/K03_初次牵手_master_v02.png",
+        "edited": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-e93a6b0a-8042-42ba-b98a-32c57f396af1.png",
+        "output": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K03-local-restored-seamfix.png",
+        "verification": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K03-local-restored-seamfix-verification.json",
+        "roiPolygons": [
+          [
+            [
+              0,
+              115
+            ],
+            [
+              466,
+              110
+            ],
+            [
+              575,
+              245
+            ],
+            [
+              565,
+              350
+            ],
+            [
+              550,
+              430
+            ],
+            [
+              510,
+              600
+            ],
+            [
+              487,
+              735
+            ],
+            [
+              485,
+              865
+            ],
+            [
+              530,
+              941
+            ],
+            [
+              0,
+              941
+            ]
+          ]
+        ],
+        "protectPolygons": [
+          [
+            [
+              130,
+              0
+            ],
+            [
+              410,
+              0
+            ],
+            [
+              410,
+              115
+            ],
+            [
+              130,
+              115
+            ]
+          ],
+          [
+            [
+              343,
+              303
+            ],
+            [
+              386,
+              310
+            ],
+            [
+              408,
+              337
+            ],
+            [
+              402,
+              371
+            ],
+            [
+              378,
+              362
+            ],
+            [
+              350,
+              347
+            ]
+          ]
+        ],
+        "unprotectPolygons": [],
+        "featherPx": 8,
+        "notes": "精确保留ROI外和原人脸/手机关键区域；仅楼梯、扶手及其旧遮挡露出的必要区域使用局部编辑候选，避免粗略人体多边形导致旧栏杆残影。 接缝延伸到原人物遮挡边沿内，避免x460处露出硬边；画框边缘不羽化，清除旧栏杆截头。"
+      },
+      "selectedFile": "E:/develop/AIGC/亡师课堂/03_assets/images/K03_初次牵手_master_v03.png",
+      "sha256": "F257B4268AEFE3B37731BB5B24E30275FF2E37E4EA541C89CDAC32D317FE8FCD",
+      "bytes": 3236527,
+      "width": 1672,
+      "height": 941,
+      "pixelVerification": "processing/K03-local-restored-seamfix-verification.json",
+      "canvasImageId": "image-ehhM_bUYbJPYHkGoUVOP2"
+    },
+    {
+      "id": "K04",
+      "prompt": "仅在这张原图上局部修图，修正画面左侧楼梯和扶手的上楼走向，整幅画面不重新设计。\n【唯一更改区域】左侧不锈钢扶手、它旁边可见的水磨石踏步和相连梯段。把产生下行感的坡向修成向楼上延伸的正常学校梯段：沿画面深处的上行前路，台阶逐级抬升，远端高阶和前方平台高于近端，扶手沿同一上行坡向连续升高。踏面、立面、栏杆竖杆与平台连接合理，材质、金属反光和阴影匹配原画面。人物遮挡楼梯的位置按原图保留，楼梯不能盖住人物轮廓。\n【精确保留】小美、小胖、男主的原脸、原体型、原发型、原站位、原姿势、原视线与表情；从左到右仍为小美、小胖、男主，小美左手握小胖右手、小胖左手握男主右手的两处原握手保持原样，手机仍已收兜。全部校服、窗户、夜景、右侧墙面壁灯、墙面纹理、画幅、原机位景别、三分法构图、原有光线和真实摄影质感都保持原样。原人物像素区域不作重绘；只对必要的楼梯连接处修补，不转动人物、不改全身构图、不添加物件或文字。",
+      "referenced_image_paths": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v03.png"
+      ],
+      "transparent_background": false,
+      "rawGeneratedSource": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-3bac72e3-2091-41ab-bd57-1d4f6f841385.png",
+      "rawSavedFile": "variants/K04_楼梯局部编辑_raw.png",
+      "mask": {
+        "id": "K04",
+        "original": "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v03.png",
+        "edited": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-3bac72e3-2091-41ab-bd57-1d4f6f841385.png",
+        "output": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K04-local-restored-seamfix.png",
+        "verification": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K04-local-restored-seamfix-verification.json",
+        "roiPolygons": [
+          [
+            [
+              0,
+              100
+            ],
+            [
+              450,
+              100
+            ],
+            [
+              465,
+              300
+            ],
+            [
+              475,
+              610
+            ],
+            [
+              570,
+              941
+            ],
+            [
+              0,
+              941
+            ]
+          ]
+        ],
+        "protectPolygons": [
+          [
+            [
+              430,
+              245
+            ],
+            [
+              625,
+              245
+            ],
+            [
+              625,
+              445
+            ],
+            [
+              430,
+              445
+            ]
+          ]
+        ],
+        "unprotectPolygons": [],
+        "featherPx": 8,
+        "notes": "精确保留ROI外和女主面部；局部候选已保持人物姿势，避免粗略人体多边形把旧背景拼回造成硬接缝。 画框边缘不羽化，清除旧栏杆截头。"
+      },
+      "selectedFile": "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v04.png",
+      "sha256": "87871CEB1E6AFB5285D2031124B763D5DF08735693759F800AF9E673EAB686A4",
+      "bytes": 3142007,
+      "width": 1672,
+      "height": 941,
+      "pixelVerification": "processing/K04-local-restored-seamfix-verification.json",
+      "canvasImageId": "image-Bd9QlbTknrq9LkLolPxRC"
+    }
+  ],
+  "carriedImage": "images/K05_教室门外窥课_master_v02.png",
+  "sourceScript": "processing/restore-local-pixels.mjs",
+  "videoOutputs": 0,
+  "visualReview": "独立复核：台阶与扶手向深处升高；原构图保持；K03接缝及左边旧栏杆残影已修复。"
+}

@@ -1,0 +1,215 @@
+{
+  "date": "2026-10-12",
+  "version": "assets-v05",
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "reviewStatus": "待人工确认",
+  "nodeCount": 64,
+  "connectionCount": 78,
+  "original61NodesUnchanged": true,
+  "original76EdgesUnchanged": true,
+  "exactMediaHashes": 19,
+  "all19ConfigsIdle": true,
+  "videoOutputs": 0,
+  "localPixelPreservation": [
+    {
+      "id": "K03",
+      "pass": true,
+      "differences": {
+        "outsideROIPixelDifferences": 0,
+        "protectedPixelDifferences": 0,
+        "zeroMaskPixelDifferences": 0
+      },
+      "changedPixelCount": 423116
+    },
+    {
+      "id": "K04",
+      "pass": true,
+      "differences": {
+        "outsideROIPixelDifferences": 0,
+        "protectedPixelDifferences": 0,
+        "zeroMaskPixelDifferences": 0
+      },
+      "changedPixelCount": 394518
+    }
+  ],
+  "newImageIds": [
+    "image-ehhM_bUYbJPYHkGoUVOP2",
+    "image-Bd9QlbTknrq9LkLolPxRC"
+  ],
+  "archiveSHA256": "F7BB6852CE5A77717F8045CD84725D7A0EB5861FF7E0D0EAE04883BEF23C388B",
+  "entries": [
+    {
+      "nodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "title": "CHR01_男主_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR01_男主_master_v01.png",
+      "bytes": 2049752,
+      "sha256": "8D3C2EDC79A755986B0FBDC0B771D32F7E68B2AD301263193774BB59C753BED8",
+      "localSHA256": "8D3C2EDC79A755986B0FBDC0B771D32F7E68B2AD301263193774BB59C753BED8"
+    },
+    {
+      "nodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "title": "CHR02_小美_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR02_小美_master_v01.png",
+      "bytes": 2084478,
+      "sha256": "311C89E1A3EFE802ADCA6BA20237C226DF30E8CF06337A7EDA8CC6C6DE7AC73C",
+      "localSHA256": "311C89E1A3EFE802ADCA6BA20237C226DF30E8CF06337A7EDA8CC6C6DE7AC73C"
+    },
+    {
+      "nodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "title": "CHR03_小胖_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR03_小胖_master_v01.png",
+      "bytes": 2065244,
+      "sha256": "F1A01EBDAFB1FEEC8EB63B5654003DAB64A5E5A4805D11541AB2F27AD828282E",
+      "localSHA256": "F1A01EBDAFB1FEEC8EB63B5654003DAB64A5E5A4805D11541AB2F27AD828282E"
+    },
+    {
+      "nodeId": "image-cEQZxmRh81W9uU8XVMBm4",
+      "title": "CHR04_女老师_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR04_女老师_master_v01.png",
+      "bytes": 2167786,
+      "sha256": "7E739C8A841FBD62DFA515A76C7988E37B1345B0FC2DA7ED99F3320597B17649",
+      "localSHA256": "7E739C8A841FBD62DFA515A76C7988E37B1345B0FC2DA7ED99F3320597B17649"
+    },
+    {
+      "nodeId": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "title": "ENV01_四楼走廊_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV01_四楼走廊_master_v01.png",
+      "bytes": 2041585,
+      "sha256": "8D7876922B0BE0B214A2348C0DD9845A4D6CC3EFBE587EA27E6D66D65FFDDED5",
+      "localSHA256": "8D7876922B0BE0B214A2348C0DD9845A4D6CC3EFBE587EA27E6D66D65FFDDED5"
+    },
+    {
+      "nodeId": "image-G1WtNKS9cJmwQY8A8DaRp",
+      "title": "ENV02_亡师教室_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV02_亡师教室_master_v01.png",
+      "bytes": 2108245,
+      "sha256": "245459FFDF71FABF42C23ED240AECD47C52CD5861F969A5A4608A36111936443",
+      "localSHA256": "245459FFDF71FABF42C23ED240AECD47C52CD5861F969A5A4608A36111936443"
+    },
+    {
+      "nodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "title": "ENV03_校门小卖部_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV03_校门小卖部_master_v01.png",
+      "bytes": 2171298,
+      "sha256": "F215AF4CCAD701F92292CB6B331A3C1940F0F17478438207A888720BB8D59C4C",
+      "localSHA256": "F215AF4CCAD701F92292CB6B331A3C1940F0F17478438207A888720BB8D59C4C"
+    },
+    {
+      "nodeId": "image-H-qoZi2K9Pa8gbxUEP3z4",
+      "title": "PRP01_手机_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\PRP01_手机_master_v01.png",
+      "bytes": 2594144,
+      "sha256": "C79FB35AAE3384C5576800221B407E49D6C9E2EE2E1467A7D4D75F31F589A575",
+      "localSHA256": "C79FB35AAE3384C5576800221B407E49D6C9E2EE2E1467A7D4D75F31F589A575"
+    },
+    {
+      "nodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "title": "K01_教学楼入口_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K01_教学楼入口_master_v01.png",
+      "bytes": 2175020,
+      "sha256": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935",
+      "localSHA256": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935"
+    },
+    {
+      "nodeId": "image-UveBHtZUAlonTR9P5spVV",
+      "title": "K02_楼梯劝阻_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K02_楼梯劝阻_master_v01.png",
+      "bytes": 1978124,
+      "sha256": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A",
+      "localSHA256": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A"
+    },
+    {
+      "nodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "title": "K06_正常课堂_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K06_正常课堂_master_v01.png",
+      "bytes": 2038021,
+      "sha256": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE",
+      "localSHA256": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE"
+    },
+    {
+      "nodeId": "image-QRX8EttI8LGsYc-19Q37o",
+      "title": "K03_初次牵手_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-131705-4d09f9c7-5210-45e6-8cce-c3a33a225c8d.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v01.png",
+      "bytes": 2004217,
+      "sha256": "D79E100C9666DFCD982B41B1AEDE28F847204D7CC600C515A0057080B4E4975F",
+      "localSHA256": "D79E100C9666DFCD982B41B1AEDE28F847204D7CC600C515A0057080B4E4975F"
+    },
+    {
+      "nodeId": "image-Op3ZDTt3aKk1uFIXllzpC",
+      "title": "K04_三人牵手链_master_v02.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-131812-acba1778-7f5c-4db7-9594-9e3a6157c3ba.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v02.png",
+      "bytes": 1819029,
+      "sha256": "2FB2FAC8C1E2E68EF05812C031871CF814E0618C4AFE963BC25A3582AA818E79",
+      "localSHA256": "2FB2FAC8C1E2E68EF05812C031871CF814E0618C4AFE963BC25A3582AA818E79"
+    },
+    {
+      "nodeId": "image-rOculKEZEAYUJ1XmRbdKU",
+      "title": "K05_教室门外窥课_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-131842-9f095b65-90f8-4f9b-9d01-e967e2717985.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K05_教室门外窥课_master_v01.png",
+      "bytes": 1801252,
+      "sha256": "020C432F19E8D83B2106FD4A2481BE812C52F8346017DEF54CCB0207097B2E7C",
+      "localSHA256": "020C432F19E8D83B2106FD4A2481BE812C52F8346017DEF54CCB0207097B2E7C"
+    },
+    {
+      "nodeId": "image-vChyah9O7g1kAKTtbT2qJ",
+      "title": "K03_初次牵手_master_v02.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-141709-001fe21b-2d32-4b4f-bfa0-18d4e9e479f5.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v02.png",
+      "bytes": 2026842,
+      "sha256": "EC375E4F5547D3C58BC6556A035C33DE9D68F546D7642B12E599742A6512F5C2",
+      "localSHA256": "EC375E4F5547D3C58BC6556A035C33DE9D68F546D7642B12E599742A6512F5C2"
+    },
+    {
+      "nodeId": "image-Wx-BMUs0ZXzFLQgJjulVw",
+      "title": "K04_三人牵手链_master_v03.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-141914-f7411d40-4b63-433e-8410-4a02a5692710.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v03.png",
+      "bytes": 1970785,
+      "sha256": "B93CB2EAFBDDD74178831F8602D21EFB21CD15FFACF64909BE642122CFFDAB4A",
+      "localSHA256": "B93CB2EAFBDDD74178831F8602D21EFB21CD15FFACF64909BE642122CFFDAB4A"
+    },
+    {
+      "nodeId": "image-6Q-o_9eq9iFot_1XaGEhR",
+      "title": "K05_教室门外窥课_master_v02.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K05_教室门外窥课_master_v02.png",
+      "bytes": 1949250,
+      "sha256": "2C467C88C7689BFF45E1ADDC5B813C1C752ABE3E59234EF7F91EF08C9073B620",
+      "localSHA256": "2C467C88C7689BFF45E1ADDC5B813C1C752ABE3E59234EF7F91EF08C9073B620"
+    },
+    {
+      "nodeId": "image-ehhM_bUYbJPYHkGoUVOP2",
+      "title": "K03_初次牵手_master_v03.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-153512-c9cae6de-5c6e-4c46-8c3f-45f5667f4b56.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v03.png",
+      "bytes": 3236527,
+      "sha256": "F257B4268AEFE3B37731BB5B24E30275FF2E37E4EA541C89CDAC32D317FE8FCD",
+      "localSHA256": "F257B4268AEFE3B37731BB5B24E30275FF2E37E4EA541C89CDAC32D317FE8FCD"
+    },
+    {
+      "nodeId": "image-Bd9QlbTknrq9LkLolPxRC",
+      "title": "K04_三人牵手链_master_v04.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-153513-15a0359d-2ad9-4d90-a4ab-f015c9043865.png",
+      "localFile": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v04.png",
+      "bytes": 3142007,
+      "sha256": "87871CEB1E6AFB5285D2031124B763D5DF08735693759F800AF9E673EAB686A4",
+      "localSHA256": "87871CEB1E6AFB5285D2031124B763D5DF08735693759F800AF9E673EAB686A4"
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

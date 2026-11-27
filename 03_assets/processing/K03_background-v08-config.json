@@ -1,0 +1,106 @@
+{
+  "background": "E:/develop/AIGC/亡师课堂/03_assets/images/ENV04_折返楼梯_用户背景_v01.png",
+  "erode": 1,
+  "name": "K03-fixed-background-v08-draft3",
+  "original": "E:/develop/AIGC/亡师课堂/03_assets/images/K03_初次牵手_master_v02.png",
+  "cutout": "E:/develop/AIGC/亡师课堂/03_assets/variants/K03_人物透明原稿_v08.png",
+  "fatTransform": {
+    "extract": {
+      "left": 0,
+      "top": 0,
+      "width": 445,
+      "height": 730
+    },
+    "width": 423,
+    "height": 695,
+    "left": -3,
+    "top": 0,
+    "clearRight": 445
+  },
+  "restoreForegroundRail": [
+    [
+      [
+        347,
+        321
+      ],
+      [
+        389,
+        314
+      ],
+      [
+        444,
+        333
+      ],
+      [
+        474,
+        356
+      ],
+      [
+        470,
+        379
+      ],
+      [
+        424,
+        362
+      ],
+      [
+        382,
+        353
+      ],
+      [
+        365,
+        365
+      ],
+      [
+        344,
+        352
+      ]
+    ]
+  ],
+  "repairPolygons": [
+    [
+      [
+        100,
+        319
+      ],
+      [
+        430,
+        319
+      ],
+      [
+        430,
+        720
+      ],
+      [
+        100,
+        720
+      ]
+    ]
+  ],
+  "faceRectangles": [
+    [
+      665,
+      330,
+      710,
+      370
+    ],
+    [
+      1135,
+      235,
+      1210,
+      295
+    ]
+  ],
+  "output": "E:/develop/AIGC/亡师课堂/03_assets/variants/K03_固定背景_复算_v08.png",
+  "maskOutput": "E:/develop/AIGC/亡师课堂/03_assets/processing/K03_background-v08-rerun-mask.png",
+  "report": "E:/develop/AIGC/亡师课堂/03_assets/processing/K03_background-v08-rerun-verification.json",
+  "opaqueThreshold": 252,
+  "allowMatteResize": true,
+  "contactShadow": {
+    "cx": 258,
+    "cy": 670,
+    "rx": 48,
+    "ry": 7,
+    "opacity": 0.35
+  }
+}

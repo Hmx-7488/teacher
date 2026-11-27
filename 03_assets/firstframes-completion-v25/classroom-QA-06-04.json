@@ -1,0 +1,46 @@
+{
+  "version": "v25",
+  "shotId": "06-04",
+  "reviewer": "classroom_finalize_v24",
+  "reviewMethod": "view_image: actual TT PNG and approved K10 separately; TT viewed again at original detail before this record",
+  "pass": true,
+  "usableForFirstFrame": true,
+  "rightPalmVerified": false,
+  "images": [
+    {
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/completion-v25/FF_06-04_TT_172945274.png",
+      "sha256": "7C57F3A1B9C2FC83BA63A1FDD528FCCC431AFDECC7B32A621243E261581CCA80",
+      "role": "candidate_first_frame"
+    },
+    {
+      "path": "E:/develop/AIGC/亡师课堂/03_assets/images/K10_全班回头同笑_master_v01.png",
+      "sha256": "B5C21A65E0F861FCD9400AEC0A0547384E090141755CBDFEEA0A528FCE651852",
+      "role": "approved_mother_comparison"
+    }
+  ],
+  "checks": {
+    "distantStudentHalfRisen": "one distant student visibly half risen; supports previous shot continuity",
+    "supportingPalmOwnership": "visible palm belongs to chubby; anatomical side is more consistent with his left arm; right palm cannot be verified",
+    "maleExtendedArmContinuity": "sleeve to wrist to palm continuous; no obvious extra hand",
+    "maleAtDoorLeftHandSupportingDoor": "pass_visible",
+    "classroomGeometryAndLighting": "pass_visible",
+    "phoneAtOriginalDeskEdge": "pass_visible",
+    "extraHands": "no obvious third hand observed",
+    "maleRightHandExtendedIntoRoomBeforeRetraction": "pass_visible",
+    "characterIdentityAndUniform": "pass_visible",
+    "fallenChair": "pass_visible",
+    "femaleSupportingChubby": "pass_visible upper-arm contact and bent posture"
+  },
+  "risks": [
+    "不能把地上支撑掌标注为已验证的小胖本人右掌；按可见连接更像本人左掌。",
+    "人物手臂局部有遮挡，不能据单张首帧证明后续动态手部稳定。"
+  ],
+  "acceptedExistingFeatures": [
+    "原K10群演相似面孔已被用户接受，本次沿用，不据此返工或重设计。"
+  ],
+  "recommendation": "可作为06-04首帧接入；视频提示词使用“小胖一掌撑地”，避免强锁左右掌。若必须本人右掌则需局部修改，不宜重做整图。",
+  "provenancePolicy": "旧TT实际提交提示词原文保留；本QA仅记录已完成看图结论，不称为用户已最终确认该新首帧。",
+  "humanApproved": false,
+  "imageModifiedDuringReview": false,
+  "videoGeneratedDuringReview": false
+}

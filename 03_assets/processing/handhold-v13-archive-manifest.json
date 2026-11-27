@@ -1,0 +1,113 @@
+{
+  "version": "v13",
+  "archivedAt": "2026-10-13T05:27:20.124Z",
+  "actualUiExportVerified": true,
+  "connectionNonceExcluded": true,
+  "files": [
+    {
+      "file": "03_assets/canvas-handhold-v13.json",
+      "bytes": 75155,
+      "sha256": "C4867628708F5B21F1F8F3BB6CA5C2FA01E8F69F6467D05475E6DA9BD223B4CE"
+    },
+    {
+      "file": "03_assets/canvas-handhold-v13-verification.json",
+      "bytes": 19338,
+      "sha256": "BAC83071CF4FF0EF0F50ED7303D2209D0FB510957BEEB669A3C479353F8E4930"
+    },
+    {
+      "file": "03_assets/canvas-handhold-v13-audit.json",
+      "bytes": 963,
+      "sha256": "01A10327426A55FF4FD9B950F49F93FD208A22D3C000154BF151BCBB91793BE0"
+    },
+    {
+      "file": "03_assets/canvas-handhold-v13-snapshot.json",
+      "bytes": 74993,
+      "sha256": "13820B7E9DF8E50454341A0DEAAE368EEF34D080225C2325DCCFD43C59966014"
+    },
+    {
+      "file": "03_assets/canvas-handhold-v13.png",
+      "bytes": 84438,
+      "sha256": "FAF87B92AF23C25109A9AA528EEFA7A68DF48E6103E082A0AFA0ED338DB3E55C"
+    },
+    {
+      "file": "03_assets/confirmation-K14-title-v13-audit.json",
+      "bytes": 548,
+      "sha256": "AC7E627931876E8AE41E9D11BBB83A83160D2D8C7F5F5866DE6C9B1BEDD3493A"
+    },
+    {
+      "file": "03_assets/confirm-K14-title-v13-ops.json",
+      "bytes": 253,
+      "sha256": "388BA764172E937BE19E4FF8EAC2BD3CCB60AF51B18EDFC27073EC11254031E1"
+    },
+    {
+      "file": "03_assets/layout-handhold-v13-ops.json",
+      "bytes": 1756,
+      "sha256": "A7A2CDE89C61FFF4D2F8D0BA74438A3D7ACC2EE88AD6BF673272C47F8484FF11"
+    },
+    {
+      "file": "00_project/history/canvas-before-K14-title-v13.json",
+      "bytes": 73099,
+      "sha256": "379D51F35E489EDDB7384A67103197C3A53763441F1965A87EE8A96310A87F2A"
+    },
+    {
+      "file": "00_project/history/canvas-before-handhold-v13.json",
+      "bytes": 73093,
+      "sha256": "867003D5E7B20E02A89F8D86ED629BAF103746F7AD933AA325EA6F75649B9455"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/bridge-helper.mjs",
+      "bytes": 14772,
+      "sha256": "12D0C711EE96E88C4139BCC1BA42BB20B224AE203F7FD5D131AFD71E66192FD3"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/core.mjs",
+      "bytes": 10204,
+      "sha256": "38E1DDE5781A57A699A56C03F9814F51E012AB1ED6166176142AC5BCA78153FA"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/policy.json",
+      "bytes": 18758,
+      "sha256": "C8FD71752AE5234BBB56FF87C8EF58F3F8A54284C25012AE9A154CCBB16E292A"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/policy-frozen-v13.json",
+      "bytes": 19295,
+      "sha256": "FDD3C0B82E3C3546087819CFEC342B7EA1B196A763983761B804972D35D018F0"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/verify-handhold-v13.mjs",
+      "bytes": 8068,
+      "sha256": "82F513DB40FE078C864FF3156516BCB168A2CD409F2CCA4271E70EF6FB3DEA7E"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/verification-spec-v13.json",
+      "bytes": 488,
+      "sha256": "9767BE95BD13650F522DC15F8C00818AC7111453FCAC20B4354802E80DA5387C"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/prepare-layout-v13.mjs",
+      "bytes": 1741,
+      "sha256": "8CD38A182CBAB6BE5304834226437F774D885C0C15348F7E6D15258B612309A9"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/plan.json",
+      "bytes": 108,
+      "sha256": "F37975988A6004583FDE4142E27D014CBF1FCEDDF32E47AF7158C2F02F46F8FB"
+    },
+    {
+      "file": "03_assets/processing/handhold-v13-tools/README.md",
+      "bytes": 2324,
+      "sha256": "67792AF66D6D170D6BAD64E0BA2BDFA31D2463A5511EF207CA966460D591954C"
+    },
+    {
+      "file": "03_assets/canvas-handhold-v13.zip",
+      "bytes": 56596460,
+      "sha256": "24DF25FF8D689E855FB453E63D51FFF025E9931A3114E6D738B62F0931FADA21"
+    },
+    {
+      "file": "03_assets/images/K15_第二次牵手_master_v01.png",
+      "bytes": 1961453,
+      "sha256": "0FBA1D57FD84D599C5366137EC613D8BF07309B983B2436AE9B8F4E06862E9BD"
+    }
+  ]
+}

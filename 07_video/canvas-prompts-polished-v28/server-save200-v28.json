@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "line": " PATCH /api/canvas/projects/canvas-WDJgOmkLjskTb1IL1TzNW 200 in 134ms (next.js: 15ms, proxy.ts: 17ms, application-code: 102ms)",
+  "observedAt": "2026-10-14T12:13:20.981Z",
+  "startOffset": 1298248,
+  "endOffset": 1304455,
+  "phase": "after actual native prose apply, before hard reopen"
+}

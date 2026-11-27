@@ -1,0 +1,33 @@
+{
+  "images": {
+    "K12": {
+      "id": "image-JU1OV522crt74noW980rM",
+      "title": "K12_一楼门厅逃出_master_v01.png",
+      "sha256": "F95AF7D039CCD34642C4414F886B20244CE91E5A450068AAB895B8F42C2E6512",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "width": 640,
+      "height": 360.1913875598086,
+      "x": 3200,
+      "y": 8500
+    },
+    "K13": {
+      "id": "image-CFEvlMEPjJj3rNj6a3uWP",
+      "title": "K13_蚂蚁涌出砖缝_master_v01.png",
+      "sha256": "A648EBB508839C48552909297CBA6BAE24ACD429E71C20434CB881A9CA31AF98",
+      "naturalWidth": 1619,
+      "naturalHeight": 971,
+      "width": 640,
+      "height": 383.8418777022854,
+      "x": 3900,
+      "y": 8500
+    }
+  },
+  "note": {
+    "id": "text-aftermath-keyframes-v11",
+    "x": 3200,
+    "y": 8200,
+    "width": 1340,
+    "height": 240
+  }
+}

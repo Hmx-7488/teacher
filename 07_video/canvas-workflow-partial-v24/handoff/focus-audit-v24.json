@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "focusComplete": true,
+  "counts": {
+    "nodes": 252,
+    "connections": 194
+  },
+  "baselineSHA256": "95193916e9f8ef4f2569d0f16ce041040ad1e171a0811422e27c1524b2ccde2a",
+  "snapshotSHA256": "9a15c66f1758c7d6c0f47105e58b4dc67dde8578d4b30710b493547fda937eaa",
+  "allNodesUnchanged": 252,
+  "allConnectionsUnchanged": 194,
+  "noGenerationRequested": true,
+  "noMediaMutation": true,
+  "selectedNodeIds": [
+    "config-workflow-partial-v24-06-04-image"
+  ],
+  "viewport": {
+    "x": -7604.16,
+    "y": -4784.95,
+    "k": 0.822
+  }
+}

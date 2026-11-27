@@ -1,0 +1,118 @@
+{
+  "version": "v19",
+  "testScope": "TT Image 2单张参考图生图链路测试",
+  "authorization": "现在可以生成了吗？你可以直接产生费用尝试",
+  "sourceConfigId": "config-film-workflow-v01-K03-image",
+  "outputNodeId": "zFgI2tY18gvPvjqQ7SCij",
+  "resultStatus": "success",
+  "requested": {
+    "model": "tt-image-2",
+    "generationType": "edit",
+    "size": "1536x864",
+    "quality": "auto",
+    "count": 1,
+    "references": [
+      "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+      "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+      "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png"
+    ]
+  },
+  "actualDownloadedFile": {
+    "file": "03_assets/K03_TT链路测试_v19.png",
+    "width": 1536,
+    "height": 864,
+    "aspectRatio": "16:9",
+    "bytes": 1528881,
+    "sha256": "15C45C22D5AE012C729C20806AE85F406BAC5BB07446D482723289E9C7815993"
+  },
+  "modelNodeSnapshot": {
+    "id": "zFgI2tY18gvPvjqQ7SCij",
+    "type": "image",
+    "title": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据",
+    "position": {
+      "x": -364,
+      "y": 3444.375
+    },
+    "width": 340,
+    "height": 191.25,
+    "metadata": {
+      "prompt": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+      "sourcePrompt": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+      "status": "success",
+      "isBatchRoot": false,
+      "batchUsesReferenceImages": true,
+      "generationType": "edit",
+      "model": "tt-image-2",
+      "size": "1536x864",
+      "quality": "auto",
+      "count": 1,
+      "references": [
+        "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+        "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png"
+      ],
+      "content": "/api/generation-log-assets/permanent/2026/10/13/images/20261013-194047-1fe1efe3-434f-4deb-8fdd-b8b8d4192d15.png",
+      "storageKey": "permanent/2026/10/13/images/20261013-194047-1fe1efe3-434f-4deb-8fdd-b8b8d4192d15.png",
+      "serverUrl": "/api/generation-log-assets/permanent/2026/10/13/images/20261013-194047-1fe1efe3-434f-4deb-8fdd-b8b8d4192d15.png",
+      "naturalWidth": 1536,
+      "naturalHeight": 864,
+      "bytes": 1528881,
+      "mimeType": "image/png"
+    }
+  },
+  "serverLogObservation": {
+    "newSubmissionCount": 1,
+    "observedTaskId": "052a2b7f-ed50-4949-ba20-93c8782cd3d2",
+    "queryCount": 34,
+    "relation": "本轮唯一新提交与查询记录；完成节点未保留taskId字段，非UI直接映射"
+  },
+  "billing": {
+    "authorizationToIncurFees": true,
+    "uiEstimatedPoints": 0,
+    "actualChargeAmount": null,
+    "actualChargeNotReturned": true
+  },
+  "canvas": {
+    "beforeNodes": 80,
+    "afterNodes": 81,
+    "beforeConnections": 89,
+    "afterConnections": 90,
+    "newNodeIds": [
+      "zFgI2tY18gvPvjqQ7SCij"
+    ],
+    "newEdges": [
+      {
+        "id": "FVSM4GTIO0xS6WivY8z3E",
+        "fromNodeId": "config-film-workflow-v01-K03-image",
+        "toNodeId": "zFgI2tY18gvPvjqQ7SCij"
+      }
+    ],
+    "sourceConfigurationChanges": [
+      {
+        "id": "config-film-workflow-v01-K03-image",
+        "path": "metadata.status",
+        "before": "error",
+        "after": "success"
+      },
+      {
+        "id": "config-film-workflow-v01-K03-image",
+        "path": "metadata.errorDetails",
+        "before": "全部图片生成失败",
+        "after": null
+      }
+    ],
+    "allOtherExistingNodesUnchanged": true,
+    "oldFailureNodePreserved": true,
+    "oldNeedsReviewNodePreserved": true
+  },
+  "productionDecision": {
+    "adoptedAsOfficialAsset": false,
+    "officialK03Still": "K03_初次牵手_master_v04.png",
+    "reason": "测试图牵手左右与男右手—女左手设定不一致，仅作技术测试留档"
+  },
+  "pendingMotherTasks": [
+    "K11"
+  ],
+  "videoGenerationSubmitted": false,
+  "applicationCodeChanged": false
+}

@@ -1,0 +1,36 @@
+{
+  "version": "v11-K10-adoption",
+  "date": "2026-10-12",
+  "timezone": "Asia/Shanghai",
+  "userText": "我决定不改了，就用这张回头的照片，继续下一步",
+  "scope": [
+    "K10"
+  ],
+  "asset": {
+    "source": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\processing\\K10_edit-input_unapproved-v10.png",
+    "file": "K10_全班回头同笑_master_v01.png",
+    "status": "已确认",
+    "userText": "我决定不改了，就用这张回头的照片，继续下一步",
+    "savedPath": "E:/develop/AIGC/亡师课堂/03_assets/images/K10_全班回头同笑_master_v01.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2114395,
+    "sha256": "B5C21A65E0F861FCD9400AEC0A0547384E090141755CBDFEEA0A528FCE651852",
+    "format": "PNG",
+    "additionalLocalPixelEdits": false
+  },
+  "unchangedPixels": true,
+  "notIncludedInConfirmation": [
+    "K05",
+    "K11",
+    "K12",
+    "K13"
+  ],
+  "oldVozebTask": {
+    "id": "a0ec4490-1800-48c0-aef6-768b804a837c",
+    "status": "needs_review",
+    "content": null,
+    "retained": true
+  },
+  "explanation": "用户直接采用已展示首稿，没有生成或修正新K10图；历史未决修脸任务不等于所采用图片的生成结果。"
+}

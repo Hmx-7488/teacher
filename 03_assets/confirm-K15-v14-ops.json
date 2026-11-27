@@ -1,0 +1,17 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "text-handhold-keyframe-v13",
+        "patch": {
+          "title": "第二次牵手关键帧 v13 · 已确认",
+          "metadata": {
+            "content": "第二次牵手关键帧 v13 · 已确认\n用户确认：2026-10-13「确认，继续下一步」。确认范围仅K15第二次牵手静态母图。\nK15牵手静态图已确认，动作后续制作；K14A/B已确认，两张只计K14一项任务。K11继续待确认。\n现有15项母图任务：14项已确认，仅K11待确认；K16/K17尚未制作，当前关键帧PNG16张。\n原19个配置保持idle，VOZEB未决编辑仍needs_review，任务元数据与历史保留；无视频输出。"
+          }
+        }
+      }
+    ]
+  }
+}

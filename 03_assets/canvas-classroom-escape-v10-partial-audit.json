@@ -1,0 +1,48 @@
+{
+  "pass": true,
+  "partial": true,
+  "assetsComplete": false,
+  "layoutVerified": true,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "baselineSHA256": "5db525cf27e6bbecd85b57b24feb033039cd7e3afa4874045e77fd0644a0a871",
+  "snapshotSHA256": "8a8117a9321edfa0d19052494ac60e5495c320d19398ce349e21ef77bbc4af4d",
+  "counts": {
+    "nodes": 66,
+    "connections": 78,
+    "images": 21,
+    "configs": 19,
+    "texts": 26,
+    "videos": 0,
+    "successfulImageNodes": 20,
+    "needsReviewImageNodes": 1
+  },
+  "protectedNodesUnchanged": 62,
+  "protectedConnectionsUnchanged": 76,
+  "addedNodeIds": [
+    "image-ofmEpTPoCdFvhWz_Y3eGp",
+    "image-o0Khtj98haC-kmxyBpnOX",
+    "809SHrVFEDdZAwtDpJgQN",
+    "text-classroom-escape-v10-partial"
+  ],
+  "addedConnectionIds": [
+    "nvKta2XWJszLRSIRVPUGq",
+    "conn-escape-v10-K11-result"
+  ],
+  "deletedNodeIds": [],
+  "deletedConnectionIds": [],
+  "K10": {
+    "status": "needs_review",
+    "qualifiedMotherImage": false,
+    "content": null,
+    "taskId": "a0ec4490-1800-48c0-aef6-768b804a837c",
+    "model": "tt-image-2",
+    "errorDetails": "上游提交结果不确定，未取得可查询的任务 ID；为避免重复生成和扣费，系统已停止自动重试。"
+  },
+  "K11": {
+    "id": "image-ofmEpTPoCdFvhWz_Y3eGp",
+    "status": "success",
+    "reviewStatus": "待人工确认"
+  },
+  "originalConfigsRun": 0,
+  "videoOutputs": 0
+}

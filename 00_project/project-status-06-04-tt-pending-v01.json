@@ -1,0 +1,14 @@
+{
+  "version": "06-04-tt-pending-v01",
+  "status": "06-04补图提交结果待中转站核对",
+  "batchComplete": false,
+  "selectedFirstFrames": 46,
+  "totalShots": 52,
+  "K11Confirmed": false,
+  "missingFirstFrame": "06-04",
+  "localTaskId": "fef3bff1-e32d-4308-9cd7-bf46fcb9873b",
+  "record": "03_assets/06-04-tt-attempt-v01/attempt-record.json",
+  "priorVerifiedArchive": "07_video/canvas-workflow-partial-v24/archive-receipt-partial-v24.json",
+  "newImageOutputs": 0,
+  "newVideoOutputs": 0
+}

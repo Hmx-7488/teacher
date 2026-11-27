@@ -1,0 +1,567 @@
+{
+  "version": "v24",
+  "date": "2026-10-14",
+  "status": "generated_and_visually_reviewed; user approval pending",
+  "tool": "built-in image_gen",
+  "assetType": "independent photorealistic shot start frames",
+  "canvasChanged": false,
+  "sourceMotherFilesChanged": false,
+  "totalCalls": 20,
+  "selectedFirstFrames": 14,
+  "selectedLastFrames": 1,
+  "unselectedRevisions": 5,
+  "exactRatioGuarantee": false,
+  "ratioNote": "内置工具只接收提示词，不提供精确尺寸选项。已选原PNG实际像素按文件头登记，1672×941约16:9；不以请求预判尺寸，不做本地拉伸裁切。",
+  "calls": [
+    {
+      "shotId": "09-01",
+      "prompt": "派生一张独立的写实校园恐怖电影首帧，宽幅十六比九，三分法构图。第一张锁定男主同一演员、校服和夜色，第二张锁定同一校门、小卖部、两位普通顾客、四层教学楼与唯一四楼暖窗，第三张只锁演员身份。机位比第一张更远，为小卖部全景：男主正从校门方向跑近，在小卖部暖光边界外半步，身体朝柜台方向，脸带真实的逃跑后喘息与惊惧，尚未停在人群旁，也尚未回头看楼。店内暖灯照湿砖地，两位顾客照常买东西。保留同楼窗位、门柱、树、店铺几何与光向。只出现男主一名学生，双手空着、自然衣服和皮肤细节。单张完整电影剧照，人物和关键建筑清晰。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14A_男主独自到小卖部_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/ENV03_校门小卖部_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "09-02",
+      "prompt": "在第一张已确认蚂蚁砖缝照片上派生这一镜开始的单张电影首帧，宽幅十六比九，三分法构图。第二张只校验同一夜间小卖部与教学楼空间。保留第一张贴地低机位、右侧砖缝洞口、湿砖材质、左侧商店暖光、背景同一四楼暖窗和虚化顾客。只把已经铺满地面的蚂蚁退回刚开始涌出的状态：洞口前仅十几只自然大小的黑蚂蚁露头，洞口外近处大片湿砖仍清楚，蚂蚁朝画面左下方、远离教学楼的一侧。顾客指尖在右上画面边缘只露很小一部分，尚未伸至洞口上方。保持真实微距摄影、清楚的自然虫体和砖缝，背景不变，单张照片。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K13_蚂蚁涌出砖缝_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/ENV03_校门小卖部_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "09-02",
+      "revision": 2,
+      "prompt": "将这张原照片画幅向左右两侧自然扩展为严格十六比九的宽幅单张电影照片，三分法构图。中央既有画面比例、人物、砖缝、洞口、自然蚂蚁、边缘指尖、暖光与冷夜色完全保持；左右新区域仅延续同地砖和原背景虚化建筑，不增加人物或新洞口。保留少量蚂蚁刚从右侧洞口爬向左下方的起始状态，近处大部分湿砖仍露出。扩展画布而不拉伸也不裁掉原画面，清晰真实微距摄影。",
+      "refs": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_09-02_v01.png"
+      ]
+    },
+    {
+      "shotId": "09-03",
+      "prompt": "根据这些已确认照片派生一张同地点的写实电影首帧，画幅向左右自然延伸为十六比九宽幅，三分法构图。第一张锁定男主、夜间小卖部暖光与同校门教学楼；第二张锁定顾客与环境；第三张只锁男主演员。机位改为男主右肩后中景：前景左侧是男主自然后脑与肩膀，头略低正看地面附近的顾客；其中穿浅米色针织外套的普通成年女顾客蹲在砖缝旁，脸为自然生活表情，右手还放在膝侧尚未抬起来指楼。她身后能看见原同一四层楼与右上方唯一亮窗。小卖部在画面左侧继续照暖光，另一个顾客留柜台。男主仍独自、双手空着，普通真实皮肤衣料与湿地；单张完整电影剧照。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14A_男主独自到小卖部_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/ENV03_校门小卖部_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "09-04",
+      "prompt": "从第一张已确认照片派生一张男主面部近景专用首帧，左右自然延伸的十六比九宽幅，三分法构图。第二张只锁男主同一演员。镜头靠近至胸口以上，男主独自在小卖部门口暖光旁，脸转向画面右侧教学楼的方向，眉眼带刚听见旧事后的自然恐惧，嘴唇轻闭尚未无声张动，胸肩仍有急喘的轻紧张。保留同一黑短发、校服、真实肤质，左侧商店暖光照面、右侧冷夜影。原店内两位普通顾客买卖虚化在背景，远处只保留同一四层楼和唯一四楼暖窗。画面是具体人物第一瞬间，不增加小胖小美，不拿手机。清晰自然电影摄影，一张独立照片。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14A_男主独自到小卖部_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "10-01",
+      "prompt": "制作这一镜动作发生前的独立宽幅十六比九电影首帧，三分法构图。第一张为唯一环境和男主起始底图，第二张只参考小胖、小美各自正常面孔与到达后的身份，第三四五张仅锁三位演员。保留第一张左侧暖光商店、校门柱、树、湿砖、同四层楼与唯一亮窗。拉远为三人中景：男主站在近处暖光中，转脸看校门方向；小胖与小美在男主后方距离约三米的路上正跑近，小胖领先一步、小美稍后，彼此步子不同。两人还没到男主身边，和男主身体之间必须有一大片地面空隙，手各自摆动，尚未搭肩、抓衣袖或牵手。小胖略喘、小美红眼圈，自然疲惫表情，未露诡异笑。三人同校服与发型，手机遗落教室、三人双手空。单张写实真人实景照片。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14A_男主独自到小卖部_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14B_小卖部三人重逢_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR02_小美_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR03_小胖_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "10-02",
+      "prompt": "从第一张已确认三人重逢照片派生这一镜专用首帧，画面向左右自然扩展到十六比九宽幅，三分法构图。机位稍靠近为三人腰部以上中近景，保持同一演员与站位：男主中央，小美左侧，小胖右侧。小胖本人右手搭男主本人左肩，本人左手撑膝，头比原图略低、尚未抬头感谢；男主看小胖，自己的左手近腹部但尚未去检查胳膊。小美自己的左手仍抓男主右袖，自己右手在胸前，眼圈微红、呼吸紧张而自然，尚未摇头，两人的手还没握在一起。严格保留原黑发、马尾、黑框眼镜、校服、真实表情以及左侧小卖部暖光、同校门四层楼和唯一四楼暖窗，湿砖光泽。三人空手，手机遗落教室。只生成一张真人实景电影照片。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14B_小卖部三人重逢_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "10-03",
+      "prompt": "用第一张三人重逢照片派生一张小美和男主两人腰部以上近景首帧，画幅自然向左右扩为十六比九，三分法构图。第二张仅作为牵手最终状态的对照，这张必须尚未牵手。小美在画面左，男主在右，小美自己的左手正抓男主自己的右袖，抓点在右手腕上方约十厘米的深蓝袖布；男主右手垂下、五指自然放松，与小美左掌完全分开。小美右手仍在自身胸前，男主左手在腹前，视线尚看小美的脸，未低头回握。完整保留两人的同一自然面孔、马尾与短黑发、校服纹理、真实疲惫与红眼圈，保留同商店左侧暖光和夜间校门背景。小胖只允许在右边缘保留部分肩膀作为原关系，双手空着。关键的抓袖和尚未握住的两只手必须完整清晰入画，一张照片。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14B_小卖部三人重逢_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K15_第二次牵手_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "10-03",
+      "revision": 2,
+      "prompt": "仅修正这张电影照片的取景，派生同一动作起态，三分法构图。摄影机稍微后退，将下边界延伸到男主大腿中部，输出十六比九横幅。男主本人右手现在必须完整在画面中，五根自然放松的手指与手掌全部清楚、距画面下边缘留明显空隙；小美本人左手仍抓其右袖腕上约十厘米处，两手尚未相握。小美右手胸前、男主左手腹前、两张自然演员脸与原相互目光、右边小胖局部肩膀都保持。原同小卖部暖灯、校门、湿砖地与四楼唯一暖窗保持，新增下部只延续原长裤和地面。只改取景，不提前完成牵手，一张清晰真实电影照片。",
+      "refs": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-03_v01.png"
+      ]
+    },
+    {
+      "shotId": "10-04",
+      "prompt": "仅将这张已确认第二次牵手电影母图派生为横幅十六比九专用首帧，三分法构图；自然扩展左右原环境，摄影机、三个演员与原中央透视关系保持。男主中央低头、小美左侧、胖右侧，同一自然面孔与校服，女本人左手—男本人右手保持相握，男本人左手腹前、女本人右手胸前，胖本人右手搭男本人左肩、左手撑膝；小胖尚未开始摸口袋。关键的相握手、三人头部与肩部全部完整在画面内，距边界有余量。精确保留同小卖部左侧暖光、校门与同四层教学楼唯一四楼亮窗，真实湿砖与树影。只扩展画幅，不重做牵手动作、不提前摸兜指楼，所有人空手，手机仍遗落教室。单张清晰自然的电影照片。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K15_第二次牵手_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "10-05",
+      "prompt": "以第一张锁定三位演员和夜间小卖部环境，派生返走被拦之前的单张电影首帧，十六比九横幅，三分法构图。机位向原场景右侧移成三人侧面中景，仍保留小卖部在左后方、教学楼与校门在右前方。男主留在暖灯下侧身面向右方，自己右手持续握小美自己左手，牵手清晰；自己空着的左手还弯在腹前、没有横拦，也没有退步。小美在其右前方，头还朝小胖与校门方向；小胖在她旁边身体刚转向校门，双手自然放低，手机不在手里。两位同伴只是普通疲惫的真实学生，未鬼笑未转头，脸、马尾、眼镜和衣着跟原图一致。原同四层楼、唯一四楼暖窗、湿地、树和灯光关系保持。呈现准备返走而男主尚未作拦拒的第一瞬间，一张清楚自然的真人实景照片。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K15_第二次牵手_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K16_返走正常背面_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "10-06",
+      "prompt": "在第一张已派生的三人侧面照片上只制作下一镜开始的状态，十六比九横幅，三分法构图。保持同一侧面机位、三人的身份、大小和顺序，第二张只参考后续正常背面的站位、不是当前动作。男主仍站左侧商店暖光下，脚下静止尚未主动迈步，自己右手继续与小美自己的左手相握；男主空着的本人左手由腹前抬至胸前、掌心朝小胖方向维持劝阻，尚未放下。小美仍在男主与小胖之间、比小胖落后半步，身体开始面向校门，头正常回望男主，尚未走到小胖身侧。小胖仍面朝校门等着，双手放低。牵着的手还弯曲而未完全拉直，所有接触清楚且自然。原同店暖光、湿砖、校门和四层楼唯一亮窗精确保留，三位普通学生表情，三人空手。一张真实电影剧照。",
+      "refs": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-05_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K16_返走正常背面_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "11-01",
+      "prompt": "用这张已确认正常背面母图派生走回教学楼路上的第一瞬间，单张十六比九宽幅电影照片，三分法构图。自然延伸左右同一夜间环境并略拉远，三个演员后脑、肩膀、牵手与大腿完整清楚。保持男主在画面左后方，小美中央前方，小胖右前方；男主自己的右手与小美自己的左手相握，左手自然低垂，小美右手与小胖双手都自然放低。三人的头颈和背肩正常朝校门教学楼，不回头。两位同伴只是正在正常起步，腰腿的行进错拍姿態可辨，小胖略先迈步、小美还在另一拍，尚未完全同步。保留同校服、马尾、眼镜与身高体型，左后方商店暖光逐渐远去、原校门树影湿砖、同一四层楼与唯一亮窗。只做本镜起态、三人空手，真人实景摄影。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K16_返走正常背面_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "11-02",
+      "prompt": "从这张正常背面照片派生下一镜专用首帧，单张十六比九宽幅、三分法构图。机位改为男主左肩后中景，男主的后脑与左肩占左前景较小一部分，中央小美与右侧小胖的背面、头颈、肩膀和腰以下相握手必须完整看清；男主右手仍被小美左手牵着。两人均正常背对镜头、头和身体朝校门教学楼，表情不在镜头中，两人尚未回答；男主准备停下发问，三人的脚下开始静止，牵手不松。按原图同一演员后脑、马尾、黑框眼镜、校服与身高体型保持，原小卖部在左后方、同门柱、湿地与四层楼唯一暖窗不变。清晰真人实景电影摄影，自然颈部、肩线和手部结构，未出现异常转头。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K16_返走正常背面_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "11-03",
+      "prompt": "根据这张已确认正常背面照片派生牵手侧面近景首帧，单张十六比九横幅，三分法构图。摄影机在男主与小美相握手的侧后方靠近，看见男主在画面左后方的右袖、右腕与右手，以及小美在画面右前方的左袖、左腕和左手，沿原空间轴线不镜像。小美的左手自然握着男主右手，两个手掌、自然手指接触、袖口和各自前臂全部清晰完整占中央，两只手还处于静止接触，男主尚未向后抽，小美尚未再次收紧。小美身体仍朝教学楼，男主落在其左后半步，小胖可只在远右背景显示校服局部。保留同校服颜色材质、湿砖与左侧店暖光，背景虚化。男主腕部有后抽的空间，手保持真实人体结构，清晰电影摄影；所有人空手无手机，不表现已经挣脱的终态。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K16_返走正常背面_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "11-04",
+      "prompt": "派生这一镜头开始前的正常背面首帧，一张十六比九横幅电影照片，三分法构图；以这张正常背面图作唯一底图，画幅自然向左右延伸。保持相同机位，男主在左侧后方的后脑与背肩，小美中央前方、小胖右前方，拍到两位同伴腰部以下和相握手。三人已经停下，脚下不移动；两位同伴的头、颈、肩膀和身体全部正常朝教学楼，摄影机只看他们的后脑，头尚未转动，不能看见两张正脸或微笑。男主自己的右手仍被小美自己的左手抓住，右臂略向后收紧、承接抽手失败后的张力，接触完整可见；小美右手和小胖双手放低。三位演员、校服、马尾、眼镜、身高体型、原左后方商店暖光、校门树影湿砖及四层楼唯一暖窗保持。清楚写实真人实景摄影，正常完整颈部与背面后领。只呈现转头之前的第一瞬间。",
+      "refs": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K16_返走正常背面_master_v01.png"
+      ]
+    },
+    {
+      "shotId": "11-04",
+      "revision": 2,
+      "prompt": "仅把这张照片机位向三人靠近，改成男主肩后、两位同伴腰部以上的固定中景首帧，十六比九宽幅、三分法构图。摄影机在男主左后方，男主后脑与左背肩占画面左侧三分之一以内；小美的后脑和背肩占画面中央，小胖的后脑和背肩占画面右侧，两人的头部清楚且够大，画面下边界在相握手下方约十厘米。三人仍全部静止正常背朝教学楼，两位同伴只有后脑而没有正脸、没有转头、没有微笑。男主本人右手—小美本人左手相握完整清楚，不被男主前景遮挡，右臂略有向后抽手失败的张力，其余手放低。所有原演员、身高比例、马尾眼镜、完整自然颈部、肩线与背部后领保持。背景只用原同商店暖光、校门、四层楼与唯一暖窗，没有换建筑。只改取景，使头部足够大以便下一步转头，一张写实真人实景照片。",
+      "refs": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v01.png"
+      ]
+    },
+    {
+      "shotId": "11-04",
+      "revision": 3,
+      "prompt": "仅修正这张正常背面电影照片的取景边界，仍为十六比九横幅、三分法构图。三个角色在整幅画面里同比缩小约一成，摄影机小幅后退一点，下边界到三人大腿上部：男主右手与小美左手相握的全部手指和手腕完整显示，握手最低处与画面底边之间留下至少一个手掌高度的可见裤腿或地面，不能让手碰到边缘。保持三个人的头部仍足够大的腰部以上中景，不改为远景；男主后脑与背肩在左前景，小美在中间，小胖在右。所有头、肩和身体仍正常朝教学楼，只看后脑，没有正脸或微笑，站着不动。衣着、演员、相握手和臂部受力不变；原同商店暖光、校门树影、四层楼唯一暖窗与透视连续，只扩展取景余量。一张清晰真人实景照片。",
+      "refs": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v02.png"
+      ]
+    },
+    {
+      "shotId": "11-04",
+      "revision": 4,
+      "prompt": "仅局部修正这张正常背面首帧里右侧小胖的双手，三分法构图。【更改】小胖两只手从裤兜移出，双臂沿身体两侧自然向下放松，两只真实的空手在大腿外侧清楚可见，手腕从原深蓝袖口自然伸出，裤兜恢复正常空口袋轮廓。【精确保留】十六比九画幅、固定机位和所有取景余量、男主整个人、小美整个人、男主右手与小美左手的相握、小胖头颈肩膀背部和衣服、三个正常朝楼的后脑、原同小卖部灯光、校门四层楼唯一暖窗、树影湿地全部保持。不要动脸和头向，只改小胖双手位置，一张真实电影照片。",
+      "refs": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v03.png"
+      ]
+    },
+    {
+      "shotId": "11-04",
+      "role": "last_frame",
+      "prompt": "以第一张正常背面首帧为唯一空间和人物身体底图，派生同一固定机位的转头完成尾帧，十六比九横幅，三分法构图。第二张只锁已确认两位同伴异常终态的脸向和闭唇微笑，第三四张只锁小美与小胖各自演员面孔。【更改】仅小美和小胖的头部及颈内连接：两人的头已经同步向后转满一百八十度，完整正脸在原背部后领正上方朝着身后男主，双眼盯住男主，两边脸颊清楚，闭唇嘴角同样幅度抬起，眉眼不流露高兴。小美同脸与马尾，小胖同圆脸、短发、黑框眼镜；颈部完整自然在原后领内，只呈现超自然头身反向，身体没有转。【精确保留】男主整个人、两人肩线与肩膀以下的所有校服褶皱、双手自然放低、男主右手—小美左手握在原位，机位边界、尺寸、三个身体中心、原商店暖灯、校门柱、树影湿砖、同四层楼唯一四楼暖窗全部按第一张保持。仅是转完的静态尾帧，没有新增动作或字幕，写实真人实景电影照片。",
+      "refs": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v04.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K17_转头异常终态_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR02_小美_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR03_小胖_master_v01.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "shotId": "09-01",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-b544e23f-e994-4cb2-825e-076537e95cb5.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_09-01_v01.png",
+      "visualQA": {
+        "pass": true,
+        "notes": "男主全身行进姿态尚未停住，只有男主与两位普通顾客，原校门/楼体/单暖窗保留；暖光开始覆盖其面部，可在视频中继续进入停步。"
+      },
+      "selected": true,
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2253135,
+      "sha256": "FEDFAF9655778D13999B626BB7161FCA78DF7BE4D9EFD343E8DDD4583C6DCF63",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "09-02",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-5b88548b-8ecb-49bb-a8d5-65a3dadf8325.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_09-02_v01.png",
+      "visualQA": {
+        "pass": true,
+        "notes": "砖缝与背景固定，外露蚂蚁少于原群，指尖仅边缘；当前图仍约五比三，须横幅派生后使用。"
+      },
+      "ratioReady": false,
+      "selected": false,
+      "role": "first_frame",
+      "canvasSelectionAllowed": false,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1619,
+      "height": 971,
+      "bytes": 2276600,
+      "sha256": "4CC1E920BAC2B2F7EF5A2B20F48E4486DB74C3412C3A1A85D06BA6993B02612C",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "09-02",
+      "revision": 2,
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-3f21d6f2-5c6a-4d50-84b6-e281190a491a.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_09-02_v02.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "已自然扩为接近十六比九宽幅，洞口与大部分地砖留白，指尖只边缘，蚂蚁初涌方向正确。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2411901,
+      "sha256": "C965CCF1379477B33C78868A8118BD5C8C79F85D14CCB844638FBD7A9C322D37",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "09-03",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-b8a3c972-d704-4f5c-99b3-cdd69ca1454a.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_09-03_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "男主肩后、顾客蹲看手未指楼，空手主角、同单暖窗和店铺方位正确，顾客可在视频抬手指楼。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2241627,
+      "sha256": "B20BD491F6FD842519F06576B87C1F0CBE1EB8979663086F1F78648C6219D2D1",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "09-04",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-04723644-1d83-49d3-a61d-ac267932786d.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_09-04_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "单独男主真实紧张近景、朝楼目光、两位顾客日常背景、单暖窗正确；嘴唇微张是喘息起态，视频只微动不配对白。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 1886299,
+      "sha256": "174E7FC9913B68A8357C6D0CBC8483A0FB07283D8A6D3723AA8660CD2E923F9B",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "10-01",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-58ac0b71-7e40-40cb-b282-ba709c2d2cd1.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-01_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "男主近处独立，胖在几步外领先、小美稍后，未贴身/搭肩/抓袖/牵手，正常疲惫脸与环境稳定。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2363262,
+      "sha256": "AA3394288408CBB7B28F724B875FD4EE3DA1D9E397128BE50BCA778F8B84BDFA",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "10-02",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-923b09ba-412b-4543-be94-3b2543b8c8fe.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-02_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "三人近景，胖头低未感谢、右手搭肩、女左抓右袖尚未牵手；正常呼吸脸、环境单暖窗保持。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2076432,
+      "sha256": "71446342E79BA8818006A8ADDBB22A09E23D5F42BB245EB13593F2C12E103382",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "10-03",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-a0562236-32c3-4449-a914-9f1e42bb7145.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-03_v01.png",
+      "selected": false,
+      "visualQA": {
+        "pass": false,
+        "notes": "身份、抓袖与未牵手正确；男主本人右手手指被底部裁掉，不宜作牵手动作首帧，需后退机位修正。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": false,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 940,
+      "bytes": 1968470,
+      "sha256": "FCAA4E01507646941C13C77247C85ED3E6FF3669E1A4029ED0D9877F7211A850",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "10-03",
+      "revision": 2,
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-f7148a4e-2a01-40ce-ab3f-6ccd5bba547d.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-03_v02.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "手部完整且下沿留空，女本人左手抓男右袖，男右手放松未相握，脸与夜景稳定。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2099215,
+      "sha256": "B1F4F245DB28E12F812B924525EA408569F73DB22C3951946A22011EA7A5DAA8",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "10-04",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-39a6d266-d9c0-48dd-be38-8310e731050f.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-04_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "K15同正面状态横幅派生，男右女左相握、胖右搭肩左撑膝、未摸兜；三张脸和完整手部正确。机位更宽，便于摸兜指楼。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2383761,
+      "sha256": "3066AAAE42ECA5C346C448FE1E01CF918A86ABF608647E923AE3A76B26D6BE89",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "10-05",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-fc600557-01ee-47a3-8391-7594bb99f0b1.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-05_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "侧面三人，胖准备面校门、男空左手仍腹前尚未拦，男右女左相握完整，正常头脸和原环境。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2054722,
+      "sha256": "3449A8CAF397AA34CA26739553940F03699040FA689A7334C4B8A329D93FD7C4",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "10-06",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-ceae8e83-a4e9-49ab-9554-05b002311c08.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_10-06_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "男主仍暖光下抬左手劝阻、脚未迈出，右手牵女左，女尚回望他、可在镜内转正并靠到胖身侧；胖面楼正常，未主动跟上终态。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2080670,
+      "sha256": "7C5126DD48AB8500D15F35D61D5664DB8ADC564E0B30DB19530EE1388D627338",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-01",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-b6be6cba-1bd7-4c6b-84aa-37bbe6c6db63.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-01_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "正常背面行进，男左后、女中前、胖右前，男右女左牵手完整；不同脚步阶段，头肩均正常朝楼，原店与单暖窗稳定。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2491618,
+      "sha256": "3B2291F3D91FC5EE2D518F10153F5C6037C0D2D14C22E25FB7CE0EBED6E2793B",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-02",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-c474055c-44b2-41cb-831b-56f829f66bec.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-02_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "肩后机位，两同伴头肩完全朝楼尚未答，原身份背面稳定；相握部分被男前景遮住，本镜重在问答，11-03另给清楚手部近景。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 1976255,
+      "sha256": "08447C00A3CF476C58774369BFE0E3EBA9C0840C707D2E6722CBFDD95D4EA5A4",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-03",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-cae620f8-d94a-4b6c-9527-7bcf34736b02.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-03_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "侧后手部近景，男本人右手—女本人左手相握，两个袖口与手指接触完整，未抽开，原女正常背面/店楼方向稳定。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 1835215,
+      "sha256": "AB488BB7F1BDE0C4064662772C25F46018F50578A7D5D8C1A45830A0DDBC9AAF",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-04",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-c4dfa23e-9896-4934-b03b-c81fe80d778f.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v01.png",
+      "selected": false,
+      "visualQA": {
+        "pass": false,
+        "notes": "正常起态与牵手正确，但景别偏远，转头反转所需头部表情太小；改为肩后腰部以上中景。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": false,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2350072,
+      "sha256": "3CA3F2A207942697596749C34446AA2B91FF81C98AF14096EC5F071C551BFA56",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-04",
+      "revision": 2,
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-b8cf7aec-b505-4087-93eb-2b55f8951e7a.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v02.png",
+      "selected": false,
+      "visualQA": {
+        "pass": false,
+        "notes": "头肩中景大小合适且正常背面，但牵手太贴下边缘，仍需小幅退机位给完整手留余量。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": false,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2046085,
+      "sha256": "AE9DFC702A3B534AE2EFD4A85D3B2917561648C52BF0FD7BA800D33D9C66F83E",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-04",
+      "revision": 3,
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-2f83543d-1726-485b-8660-81c5c49382bc.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v03.png",
+      "selected": false,
+      "visualQA": {
+        "pass": false,
+        "notes": "正常起态、景别、完整牵手和留白正确；小胖双手被改到裤兜，违背既定自然放低，需要只修双手。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": false,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2352760,
+      "sha256": "CB9332D7BA0FC62873770F1D983B95264BA07F6C42510113316A016408F942B0",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-04",
+      "revision": 4,
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-b0bf73bd-c624-4549-bb5e-2584de2c4ee2.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_11-04_v04.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "正常背面起态，头肩大小清楚，相握完整下沿留余量，胖双手自然放低；同楼店、固定单窗、肩身朝楼，无正脸与提前微笑。"
+      },
+      "role": "first_frame",
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2162902,
+      "sha256": "8AA77E321BB0001F3C0326F343F0F7C4D602014562BDE3D75B334F2A092DB8E1",
+      "sourceCopyHashMatches": true
+    },
+    {
+      "shotId": "11-04",
+      "role": "last_frame",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a13614-8edc-7c92-9f20-41c4945c873b/exec-d5634abe-1f8e-4f75-976d-1bf68ce90dec.png",
+      "path": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/LF_11-04_v01.png",
+      "selected": true,
+      "visualQA": {
+        "pass": true,
+        "notes": "与FF_11-04_v04同机位/身体位置与牵手、背景匹配，两位同伴露各自原脸与闭唇同笑，身体背面保持；仅静态头身反向表达，与已确认K17一致，静帧不能证明动态精确180度。"
+      },
+      "canvasSelectionAllowed": true,
+      "humanApproved": false,
+      "fileByteEditedLocally": false,
+      "width": 1672,
+      "height": 941,
+      "bytes": 2052726,
+      "sha256": "556A4A9A73FE359C36034D61E4E8DD8DCDF421A8DD6E0DFEA523905CE4BF2AFF",
+      "sourceCopyHashMatches": true
+    }
+  ]
+}

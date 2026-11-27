@@ -1,0 +1,22 @@
+{
+  "images": {
+    "K15": {
+      "id": "image-grBam7fzzY_DC3ByRhqZD",
+      "title": "K15_第二次牵手_master_v01.png",
+      "sha256": "0FBA1D57FD84D599C5366137EC613D8BF07309B983B2436AE9B8F4E06862E9BD",
+      "naturalWidth": 1619,
+      "naturalHeight": 971,
+      "width": 960,
+      "height": 575.762816553428,
+      "x": 3200,
+      "y": 10200
+    }
+  },
+  "note": {
+    "id": "text-handhold-keyframe-v13",
+    "x": 3200,
+    "y": 9900,
+    "width": 960,
+    "height": 240
+  }
+}

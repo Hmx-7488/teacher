@@ -1,0 +1,2904 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "add_node",
+        "id": "workflow-v21-index",
+        "nodeType": "text",
+        "title": "视频制作｜52镜索引",
+        "position": {
+          "x": 5300,
+          "y": -500
+        },
+        "width": 1600,
+        "height": 330,
+        "metadata": {
+          "content": "《四楼还在上课》｜52镜视频制作 v21\n按场景从左到右、从上到下排列。H3 · 1080P · 16:9 · 单条生成。\n6镜已选择合格起始图；46镜待补首帧、画幅派生或确认。先补图并逐镜核对提示词，再运行该镜配置。\n全片原预算270秒；受H3最短4秒限制，单镜素材合计请求283秒，剪辑时按原分镜回切。\nK11继续待确认；K17仅用于11-04终态。母图与历史任务保留在左侧。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-01",
+        "nodeType": "text",
+        "title": "01｜传闻与挑战",
+        "position": {
+          "x": 5300,
+          "y": 0
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景01｜传闻与挑战\n4镜 · 原剪辑预算18秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-01-01",
+        "nodeType": "text",
+        "title": "01-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 180
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "01-01｜待补首帧 · 暂不运行\n原分镜3秒；生成请求4秒（成片回切3秒）\n参考：K01参考\n机位：远景，固定\n画面与动作：教学楼窗口陆续熄灭，仅四楼一窗亮着；放学学生散去。\n对白与声音：校园生活底声渐弱。\n待办：K01已是四楼单窗亮的母画面；需派生其他窗口尚未全部熄灭、学生散去的开场远景起始帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-01-01",
+        "nodeType": "config",
+        "title": "01-01｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 250
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-01，4秒单镜素材，原成片预算3秒。\n机位与景别：远景，固定\n画面与动作：教学楼窗口陆续熄灭，仅四楼一窗亮着；放学学生散去。\n对白与声音：校园生活底声渐弱。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-01，4秒单镜素材，原成片预算3秒。\n机位与景别：远景，固定\n画面与动作：教学楼窗口陆续熄灭，仅四楼一窗亮着；放学学生散去。\n对白与声音：校园生活底声渐弱。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-01-01",
+        "fromNodeId": "workflow-v21-shot-01-01",
+        "toNodeId": "workflow-v21-video-01-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-01-02",
+        "nodeType": "text",
+        "title": "01-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 750
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "01-02｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：PRP01参考\n机位：手机特写，固定\n画面与动作：群聊转发、讣告照片与较晚的录音日期同时可读；小胖点开录音。\n对白与声音：录音女声：『这一步，先做什么？』小胖：『昨晚录的。她都去世了。』\n待办：PRP01是手机身份参考；群聊、讣告照片、日期与小胖操作手部的手机特写首帧尚未制作，文字须单独排版。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-01-02",
+        "nodeType": "config",
+        "title": "01-02｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 820
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-02，6秒单镜素材，原成片预算6秒。\n机位与景别：手机特写，固定\n画面与动作：群聊转发、讣告照片与较晚的录音日期同时可读；小胖点开录音。\n对白与声音：录音女声：『这一步，先做什么？』小胖：『昨晚录的。她都去世了。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-02，6秒单镜素材，原成片预算6秒。\n机位与景别：手机特写，固定\n画面与动作：群聊转发、讣告照片与较晚的录音日期同时可读；小胖点开录音。\n对白与声音：录音女声：『这一步，先做什么？』小胖：『昨晚录的。她都去世了。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-01-02",
+        "fromNodeId": "workflow-v21-shot-01-02",
+        "toNodeId": "workflow-v21-video-01-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-01-03",
+        "nodeType": "text",
+        "title": "01-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 1320
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "01-03｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K01参考\n机位：三人中景，固定\n画面与动作：小胖举手机准备拍摄，先看小美；小美把目光转向男主。\n对白与声音：小胖：『上去拍一段？』小美：『你去？』\n待办：K01为空间母画面；尚无三人及小胖举手机的入口中景起始帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-01-03",
+        "nodeType": "config",
+        "title": "01-03｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 1390
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-03，5秒单镜素材，原成片预算5秒。\n机位与景别：三人中景，固定\n画面与动作：小胖举手机准备拍摄，先看小美；小美把目光转向男主。\n对白与声音：小胖：『上去拍一段？』小美：『你去？』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-03，5秒单镜素材，原成片预算5秒。\n机位与景别：三人中景，固定\n画面与动作：小胖举手机准备拍摄，先看小美；小美把目光转向男主。\n对白与声音：小胖：『上去拍一段？』小美：『你去？』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-01-03",
+        "fromNodeId": "workflow-v21-shot-01-03",
+        "toNodeId": "workflow-v21-video-01-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-01-04",
+        "nodeType": "text",
+        "title": "01-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 1890
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "01-04｜待补首帧 · 暂不运行\n原分镜4秒；生成请求4秒\n参考：K01参考\n机位：男主中近景，轻跟随\n画面与动作：男主看四楼、停一拍、挺直肩膀；小胖先入楼，男主跟上，小美追到男主身旁。\n对白与声音：男主：『去。』脚步进入楼内。\n待办：需从K01派生男主看四楼、尚未入楼的中近景起始帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-01-04",
+        "nodeType": "config",
+        "title": "01-04｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 1960
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-04，4秒单镜素材，原成片预算4秒。\n机位与景别：男主中近景，轻跟随\n画面与动作：男主看四楼、停一拍、挺直肩膀；小胖先入楼，男主跟上，小美追到男主身旁。\n对白与声音：男主：『去。』脚步进入楼内。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头01-04，4秒单镜素材，原成片预算4秒。\n机位与景别：男主中近景，轻跟随\n画面与动作：男主看四楼、停一拍、挺直肩膀；小胖先入楼，男主跟上，小美追到男主身旁。\n对白与声音：男主：『去。』脚步进入楼内。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-01-04",
+        "fromNodeId": "workflow-v21-shot-01-04",
+        "toNodeId": "workflow-v21-video-01-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-02",
+        "nodeType": "text",
+        "title": "02｜楼梯劝阻",
+        "position": {
+          "x": 6950,
+          "y": 0
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景02｜楼梯劝阻\n2镜 · 原剪辑预算10秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-02-01",
+        "nodeType": "text",
+        "title": "02-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 180
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "02-01｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K02参考\n机位：楼梯中景，固定\n画面与动作：下楼同学抬手拦三人，指楼上及出口；三人在同一台阶线内。\n对白与声音：同学：『天黑了，四楼不该有人。听见什么也别进去。』\n待办：K02已在劝阻动作中，小胖已踏上上行台阶；保守待派生同学抬手前及三人台阶关系明确的专用起始帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-02-01",
+        "nodeType": "config",
+        "title": "02-01｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 250
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头02-01，6秒单镜素材，原成片预算6秒。\n机位与景别：楼梯中景，固定\n画面与动作：下楼同学抬手拦三人，指楼上及出口；三人在同一台阶线内。\n对白与声音：同学：『天黑了，四楼不该有人。听见什么也别进去。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头02-01，6秒单镜素材，原成片预算6秒。\n机位与景别：楼梯中景，固定\n画面与动作：下楼同学抬手拦三人，指楼上及出口；三人在同一台阶线内。\n对白与声音：同学：『天黑了，四楼不该有人。听见什么也别进去。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-02-01",
+        "fromNodeId": "workflow-v21-shot-02-01",
+        "toNodeId": "workflow-v21-video-02-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-02-02",
+        "nodeType": "text",
+        "title": "02-02｜首帧已选 · 可试做",
+        "position": {
+          "x": 6950,
+          "y": 750
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "02-02｜首帧已选 · 可试做\n原分镜4秒；生成请求4秒\n参考：K02参考\n机位：侧面中景，固定\n画面与动作：小胖绕过去；男主停一拍仍跟上，小美紧随。同学留在下方看他们。\n对白与声音：小胖：『看一眼就走。』脚步上行。\n待办：首帧已选；视频提示词及动态效果仍需逐镜验收。\n本镜沿用已准备的单镜提示词。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-02-02",
+        "nodeType": "config",
+        "title": "02-02｜视频 · 首帧已选",
+        "position": {
+          "x": 7630,
+          "y": 820
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "夜间学校楼梯，一镜到底。完全沿用所选首帧中的四名高中生、脸、体型、校服、楼梯、栏杆、窗和灯光。戴眼镜的小胖在画面左侧台阶上，劝阻同学在中央平台，瘦高男主在右侧，小美在男主身旁。小胖的手机始终握在原来的右手。三人此时尚未牵手。\n\n摄影机固定在首帧机位，保持自然透视和四人可辨的构图，不推拉、不摇移、不切镜。画面左侧的台阶逐级通向左上方。三人每次抬脚都落在更高一级的台阶上，身体重心随之上升，脚底与台阶真实接触；不是下楼，不穿过栏杆。\n\n0 至 1.5 秒：小胖半侧回头对中央的同学自然说“看一眼就走。”，随后把目光转回上方楼梯，继续抬脚上一级台阶。手机仍在右手，衣料随身体转动轻微牵动。\n1.5 至 2.4 秒：男主迟疑半拍，目光跟向楼上，转身从同学身侧走向上行台阶。小美看向男主，准备跟上。\n2.4 至 4 秒：男主踏上更高的台阶，小美紧随其后；小胖始终在前，男主居中，小美在后，三人继续向左上方走。同学留在下方平台，目光追随他们，原抬起的手自然放低，不加入三人。\n\n保持首帧的冷白荧光灯、灰绿墙面和夜间窗景，人物面部可辨，衣料纹理稳定，表情自然克制，各自眨眼和呼吸有先后。全程保持同一四个人，不换脸、不增人，栏杆和台阶结构不变。\n\n仅小胖说“看一眼就走。”，只有他说话时口型随台词变化，其余三人不说话。保留与落脚对应的脚步声、轻微衣料声和室内环境底声，无配乐、旁白或字幕。\n",
+          "composerContent": "夜间学校楼梯，一镜到底。完全沿用所选首帧中的四名高中生、脸、体型、校服、楼梯、栏杆、窗和灯光。戴眼镜的小胖在画面左侧台阶上，劝阻同学在中央平台，瘦高男主在右侧，小美在男主身旁。小胖的手机始终握在原来的右手。三人此时尚未牵手。\n\n摄影机固定在首帧机位，保持自然透视和四人可辨的构图，不推拉、不摇移、不切镜。画面左侧的台阶逐级通向左上方。三人每次抬脚都落在更高一级的台阶上，身体重心随之上升，脚底与台阶真实接触；不是下楼，不穿过栏杆。\n\n0 至 1.5 秒：小胖半侧回头对中央的同学自然说“看一眼就走。”，随后把目光转回上方楼梯，继续抬脚上一级台阶。手机仍在右手，衣料随身体转动轻微牵动。\n1.5 至 2.4 秒：男主迟疑半拍，目光跟向楼上，转身从同学身侧走向上行台阶。小美看向男主，准备跟上。\n2.4 至 4 秒：男主踏上更高的台阶，小美紧随其后；小胖始终在前，男主居中，小美在后，三人继续向左上方走。同学留在下方平台，目光追随他们，原抬起的手自然放低，不加入三人。\n\n保持首帧的冷白荧光灯、灰绿墙面和夜间窗景，人物面部可辨，衣料纹理稳定，表情自然克制，各自眨眼和呼吸有先后。全程保持同一四个人，不换脸、不增人，栏杆和台阶结构不变。\n\n仅小胖说“看一眼就走。”，只有他说话时口型随台词变化，其余三人不说话。保留与落脚对应的脚步声、轻微衣料声和室内环境底声，无配乐、旁白或字幕。\n",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame",
+          "videoFirstFrame": {
+            "nodeId": "image-UveBHtZUAlonTR9P5spVV",
+            "title": "K02_楼梯劝阻_master_v01.png",
+            "source": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+            "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+            "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+            "mimeType": "image/png",
+            "width": 1672,
+            "height": 941
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-02-02",
+        "fromNodeId": "workflow-v21-shot-02-02",
+        "toNodeId": "workflow-v21-video-02-02"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-frame-02-02",
+        "fromNodeId": "image-UveBHtZUAlonTR9P5spVV",
+        "toNodeId": "workflow-v21-video-02-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-03",
+        "nodeType": "text",
+        "title": "03｜牵手与换手",
+        "position": {
+          "x": 8600,
+          "y": 0
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景03｜牵手与换手\n6镜 · 原剪辑预算20秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-03-01",
+        "nodeType": "text",
+        "title": "03-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 180
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "03-01｜待补首帧 · 暂不运行\n原分镜4秒；生成请求4秒\n参考：K02参考\n机位：男主中近景，缓慢靠近\n画面与动作：男主仰头看四楼，脚步变慢，小美在身旁。\n对白与声音：楼下人声消失；楼上问答远而模糊，男主心跳逐渐清晰。\n待办：K02保留楼梯与人物参考；男主仰头、小美在旁且尚未牵手的中近景需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-03-01",
+        "nodeType": "config",
+        "title": "03-01｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 250
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-01，4秒单镜素材，原成片预算4秒。\n机位与景别：男主中近景，缓慢靠近\n画面与动作：男主仰头看四楼，脚步变慢，小美在身旁。\n对白与声音：楼下人声消失；楼上问答远而模糊，男主心跳逐渐清晰。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-01，4秒单镜素材，原成片预算4秒。\n机位与景别：男主中近景，缓慢靠近\n画面与动作：男主仰头看四楼，脚步变慢，小美在身旁。\n对白与声音：楼下人声消失；楼上问答远而模糊，男主心跳逐渐清晰。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-03-01",
+        "fromNodeId": "workflow-v21-shot-03-01",
+        "toNodeId": "workflow-v21-video-03-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-03-02",
+        "nodeType": "text",
+        "title": "03-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 750
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "03-02｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K03参考\n机位：两人侧面中近景，固定\n画面与动作：男主右手无意握住小美左手；小美低头、轻轻回握、微笑。两人又上几级台阶。\n对白与声音：保留心跳和脚步；小美不说话。\n待办：K03已握手并微笑，是动作后的状态；需派生男主右手和小美左手尚未接触的同机位首帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-03-02",
+        "nodeType": "config",
+        "title": "03-02｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 820
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-02，5秒单镜素材，原成片预算5秒。\n机位与景别：两人侧面中近景，固定\n画面与动作：男主右手无意握住小美左手；小美低头、轻轻回握、微笑。两人又上几级台阶。\n对白与声音：保留心跳和脚步；小美不说话。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-02，5秒单镜素材，原成片预算5秒。\n机位与景别：两人侧面中近景，固定\n画面与动作：男主右手无意握住小美左手；小美低头、轻轻回握、微笑。两人又上几级台阶。\n对白与声音：保留心跳和脚步；小美不说话。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-03-02",
+        "fromNodeId": "workflow-v21-shot-03-02",
+        "toNodeId": "workflow-v21-video-03-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-03-03",
+        "nodeType": "text",
+        "title": "03-03｜首帧已选 · 可试做",
+        "position": {
+          "x": 8600,
+          "y": 1320
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "03-03｜首帧已选 · 可试做\n原分镜3秒；生成请求4秒（成片回切3秒）\n参考：K03参考\n机位：三人中近景，固定\n画面与动作：小胖回头看他们的手；男主低头发现，立刻松开，小美的手悬在半空。\n对白与声音：男主开口：『这样……』\n待办：首帧已选；视频提示词及动态效果仍需逐镜验收。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-03-03",
+        "nodeType": "config",
+        "title": "03-03｜视频 · 首帧已选",
+        "position": {
+          "x": 9280,
+          "y": 1390
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-03，4秒单镜素材，原成片预算3秒。\n机位与景别：三人中近景，固定\n画面与动作：小胖回头看他们的手；男主低头发现，立刻松开，小美的手悬在半空。\n对白与声音：男主开口：『这样……』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-03，4秒单镜素材，原成片预算3秒。\n机位与景别：三人中近景，固定\n画面与动作：小胖回头看他们的手；男主低头发现，立刻松开，小美的手悬在半空。\n对白与声音：男主开口：『这样……』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame",
+          "videoFirstFrame": {
+            "nodeId": "image-U2wvrmmTpiqkeXHmwadZb",
+            "title": "K03_初次牵手_master_v04.png",
+            "source": "permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+            "storageKey": "permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+            "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+            "mimeType": "image/png",
+            "width": 1672,
+            "height": 941
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-03-03",
+        "fromNodeId": "workflow-v21-shot-03-03",
+        "toNodeId": "workflow-v21-video-03-03"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-frame-03-03",
+        "fromNodeId": "image-U2wvrmmTpiqkeXHmwadZb",
+        "toNodeId": "workflow-v21-video-03-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-03-04",
+        "nodeType": "text",
+        "title": "03-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 1890
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "03-04｜待补首帧 · 暂不运行\n原分镜2秒；生成请求4秒（成片回切2秒）\n参考：K03参考\n机位：腰部手部近景，固定\n画面与动作：小胖先把手机收进衣兜；男主把小美左手交进小胖右手。\n对白与声音：同一句继续：『不容易走散。』对白不重播。\n待办：K03可参考交手前关系，K04可参考交手后关系；手机收兜及手部交换的腰部近景起始帧缺失。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-03-04",
+        "nodeType": "config",
+        "title": "03-04｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 1960
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-04，4秒单镜素材，原成片预算2秒。\n机位与景别：腰部手部近景，固定\n画面与动作：小胖先把手机收进衣兜；男主把小美左手交进小胖右手。\n对白与声音：同一句继续：『不容易走散。』对白不重播。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-04，4秒单镜素材，原成片预算2秒。\n机位与景别：腰部手部近景，固定\n画面与动作：小胖先把手机收进衣兜；男主把小美左手交进小胖右手。\n对白与声音：同一句继续：『不容易走散。』对白不重播。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-03-04",
+        "fromNodeId": "workflow-v21-shot-03-04",
+        "toNodeId": "workflow-v21-video-03-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-03-05",
+        "nodeType": "text",
+        "title": "03-05｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 2460
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "03-05｜待补首帧 · 暂不运行\n原分镜3秒；生成请求4秒（成片回切3秒）\n参考：K04参考\n机位：腰部以上中景，固定\n画面与动作：男主右手握住小胖左手；小胖靠近小美、笑了一下，却发现她仍望着男主。\n对白与声音：衣料摩擦；脚步短暂停住。\n待办：K04的完整牵手链已成立；需派生男主尚未握小胖左手的过渡起始帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-03-05",
+        "nodeType": "config",
+        "title": "03-05｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 2530
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-05，4秒单镜素材，原成片预算3秒。\n机位与景别：腰部以上中景，固定\n画面与动作：男主右手握住小胖左手；小胖靠近小美、笑了一下，却发现她仍望着男主。\n对白与声音：衣料摩擦；脚步短暂停住。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-05，4秒单镜素材，原成片预算3秒。\n机位与景别：腰部以上中景，固定\n画面与动作：男主右手握住小胖左手；小胖靠近小美、笑了一下，却发现她仍望着男主。\n对白与声音：衣料摩擦；脚步短暂停住。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-03-05",
+        "fromNodeId": "workflow-v21-shot-03-05",
+        "toNodeId": "workflow-v21-video-03-05"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-03-06",
+        "nodeType": "text",
+        "title": "03-06｜首帧已选 · 可试做",
+        "position": {
+          "x": 8600,
+          "y": 3030
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "03-06｜首帧已选 · 可试做\n原分镜3秒；生成请求4秒（成片回切3秒）\n参考：K04参考\n机位：三人中景，轻跟随\n画面与动作：男主避开小美目光，三人保持牵手链继续往四楼走。\n对白与声音：脚步恢复，楼上课堂声更近。\n待办：首帧已选；视频提示词及动态效果仍需逐镜验收。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-03-06",
+        "nodeType": "config",
+        "title": "03-06｜视频 · 首帧已选",
+        "position": {
+          "x": 9280,
+          "y": 3100
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-06，4秒单镜素材，原成片预算3秒。\n机位与景别：三人中景，轻跟随\n画面与动作：男主避开小美目光，三人保持牵手链继续往四楼走。\n对白与声音：脚步恢复，楼上课堂声更近。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头03-06，4秒单镜素材，原成片预算3秒。\n机位与景别：三人中景，轻跟随\n画面与动作：男主避开小美目光，三人保持牵手链继续往四楼走。\n对白与声音：脚步恢复，楼上课堂声更近。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame",
+          "videoFirstFrame": {
+            "nodeId": "image-PIxsEiaPNbxJllhuyMM72",
+            "title": "K04_三人牵手链_master_v05.png",
+            "source": "permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+            "storageKey": "permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+            "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+            "mimeType": "image/png",
+            "width": 1672,
+            "height": 941
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-03-06",
+        "fromNodeId": "workflow-v21-shot-03-06",
+        "toNodeId": "workflow-v21-video-03-06"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-frame-03-06",
+        "fromNodeId": "image-PIxsEiaPNbxJllhuyMM72",
+        "toNodeId": "workflow-v21-video-03-06"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-04",
+        "nodeType": "text",
+        "title": "04｜门外辨认与约定",
+        "position": {
+          "x": 5300,
+          "y": 3820
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景04｜门外辨认与约定\n4镜 · 原剪辑预算17秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-04-01",
+        "nodeType": "text",
+        "title": "04-01｜首帧已选 · 可试做",
+        "position": {
+          "x": 5300,
+          "y": 4000
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "04-01｜首帧已选 · 可试做\n原分镜3秒；生成请求4秒（成片回切3秒）\n参考：K05参考\n机位：后门外三人中景，固定\n画面与动作：冷走廊与门缝暖光同框；三人探看。通过门缝见正常讲课的女老师及举手学生。\n对白与声音：自然讲课、学生回答底声，不做同步。\n待办：首帧已选；视频提示词及动态效果仍需逐镜验收。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-04-01",
+        "nodeType": "config",
+        "title": "04-01｜视频 · 首帧已选",
+        "position": {
+          "x": 5980,
+          "y": 4070
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-01，4秒单镜素材，原成片预算3秒。\n机位与景别：后门外三人中景，固定\n画面与动作：冷走廊与门缝暖光同框；三人探看。通过门缝见正常讲课的女老师及举手学生。\n对白与声音：自然讲课、学生回答底声，不做同步。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-01，4秒单镜素材，原成片预算3秒。\n机位与景别：后门外三人中景，固定\n画面与动作：冷走廊与门缝暖光同框；三人探看。通过门缝见正常讲课的女老师及举手学生。\n对白与声音：自然讲课、学生回答底声，不做同步。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame",
+          "videoFirstFrame": {
+            "nodeId": "image-6Q-o_9eq9iFot_1XaGEhR",
+            "title": "K05_教室门外窥课_master_v02.png",
+            "source": "permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+            "storageKey": "permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+            "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+            "mimeType": "image/png",
+            "width": 1672,
+            "height": 941
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-04-01",
+        "fromNodeId": "workflow-v21-shot-04-01",
+        "toNodeId": "workflow-v21-video-04-01"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-frame-04-01",
+        "fromNodeId": "image-6Q-o_9eq9iFot_1XaGEhR",
+        "toNodeId": "workflow-v21-video-04-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-04-02",
+        "nodeType": "text",
+        "title": "04-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 4570
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "04-02｜待补首帧 · 暂不运行\n原分镜3秒；生成请求4秒（成片回切3秒）\n参考：K05参考\n机位：手机与老师同框近景，固定\n画面与动作：小胖抽出被男主握着的左手取手机；照片和讲台女人可比对，核对后收手机。\n对白与声音：课堂声持续。\n待办：K05仍为门旁三人中景；取手机、手机照片与老师可比对的近景需派生，避免改用已取手机终态作为首帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-04-02",
+        "nodeType": "config",
+        "title": "04-02｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 4640
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-02，4秒单镜素材，原成片预算3秒。\n机位与景别：手机与老师同框近景，固定\n画面与动作：小胖抽出被男主握着的左手取手机；照片和讲台女人可比对，核对后收手机。\n对白与声音：课堂声持续。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-02，4秒单镜素材，原成片预算3秒。\n机位与景别：手机与老师同框近景，固定\n画面与动作：小胖抽出被男主握着的左手取手机；照片和讲台女人可比对，核对后收手机。\n对白与声音：课堂声持续。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-04-02",
+        "fromNodeId": "workflow-v21-shot-04-02",
+        "toNodeId": "workflow-v21-video-04-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-04-03",
+        "nodeType": "text",
+        "title": "04-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 5140
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "04-03｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K05参考\n机位：三人侧面中景，固定\n画面与动作：男主退向楼梯；小胖拉其胳膊、指最后一排，抬手准备推门。\n对白与声音：男主：『走吧。』小胖：『最后一排，就一会儿。』\n待办：需派生男主已松开小胖、准备退向楼梯的侧面中景；K05只作门与人物位置参考。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-04-03",
+        "nodeType": "config",
+        "title": "04-03｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 5210
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-03，6秒单镜素材，原成片预算6秒。\n机位与景别：三人侧面中景，固定\n画面与动作：男主退向楼梯；小胖拉其胳膊、指最后一排，抬手准备推门。\n对白与声音：男主：『走吧。』小胖：『最后一排，就一会儿。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-03，6秒单镜素材，原成片预算6秒。\n机位与景别：三人侧面中景，固定\n画面与动作：男主退向楼梯；小胖拉其胳膊、指最后一排，抬手准备推门。\n对白与声音：男主：『走吧。』小胖：『最后一排，就一会儿。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-04-03",
+        "fromNodeId": "workflow-v21-shot-04-03",
+        "toNodeId": "workflow-v21-video-04-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-04-04",
+        "nodeType": "text",
+        "title": "04-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 5710
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "04-04｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K05参考\n机位：门旁中景，固定\n画面与动作：小美松开小胖，挡住他推门的手，回身等男主；男主回到两人身旁，一起推门。\n对白与声音：小美：『一起进去，一起出来。』男主：『有动静就走。』\n待办：需派生小胖准备推门、小美尚未挡手、男主在退开位置的门旁中景，保留回返顺序。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-04-04",
+        "nodeType": "config",
+        "title": "04-04｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 5780
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-04，5秒单镜素材，原成片预算5秒。\n机位与景别：门旁中景，固定\n画面与动作：小美松开小胖，挡住他推门的手，回身等男主；男主回到两人身旁，一起推门。\n对白与声音：小美：『一起进去，一起出来。』男主：『有动静就走。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头04-04，5秒单镜素材，原成片预算5秒。\n机位与景别：门旁中景，固定\n画面与动作：小美松开小胖，挡住他推门的手，回身等男主；男主回到两人身旁，一起推门。\n对白与声音：小美：『一起进去，一起出来。』男主：『有动静就走。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-04-04",
+        "fromNodeId": "workflow-v21-shot-04-04",
+        "toNodeId": "workflow-v21-video-04-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-05",
+        "nodeType": "text",
+        "title": "05｜课堂逐渐失序",
+        "position": {
+          "x": 6950,
+          "y": 3820
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景05｜课堂逐渐失序\n10镜 · 原剪辑预算55秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-01",
+        "nodeType": "text",
+        "title": "05-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 4000
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-01｜待补首帧 · 暂不运行\n原分镜4秒；生成请求4秒\n参考：K06参考\n机位：教室后门广角中景，固定\n画面与动作：三人轻入、落座最后一排。小胖距后门一步，小美邻座，男主在小胖靠过道侧。\n对白与声音：正常讲课及错落的笔声、衣料声。\n待办：K06中三人已经落座，是入座后的状态；轻入后门、准备落座的广角起始帧缺失。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-01",
+        "nodeType": "config",
+        "title": "05-01｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 4070
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-01，4秒单镜素材，原成片预算4秒。\n机位与景别：教室后门广角中景，固定\n画面与动作：三人轻入、落座最后一排。小胖距后门一步，小美邻座，男主在小胖靠过道侧。\n对白与声音：正常讲课及错落的笔声、衣料声。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-01，4秒单镜素材，原成片预算4秒。\n机位与景别：教室后门广角中景，固定\n画面与动作：三人轻入、落座最后一排。小胖距后门一步，小美邻座，男主在小胖靠过道侧。\n对白与声音：正常讲课及错落的笔声、衣料声。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-01",
+        "fromNodeId": "workflow-v21-shot-05-01",
+        "toNodeId": "workflow-v21-video-05-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-02",
+        "nodeType": "text",
+        "title": "05-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 4570
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-02｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K06参考\n机位：最后一排中近景，固定\n画面与动作：小胖把手机立在桌沿、镜头朝讲台，启动录制，向男主扬下巴；老师在背景指向方程。\n对白与声音：老师：『这一步，先做什么？』学生：『移项。』\n待办：需派生手机尚未竖立/启动录制的后排中近景，桌沿手机状态按PRP01连续性核对。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-02",
+        "nodeType": "config",
+        "title": "05-02｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 4640
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-02，5秒单镜素材，原成片预算5秒。\n机位与景别：最后一排中近景，固定\n画面与动作：小胖把手机立在桌沿、镜头朝讲台，启动录制，向男主扬下巴；老师在背景指向方程。\n对白与声音：老师：『这一步，先做什么？』学生：『移项。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-02，5秒单镜素材，原成片预算5秒。\n机位与景别：最后一排中近景，固定\n画面与动作：小胖把手机立在桌沿、镜头朝讲台，启动录制，向男主扬下巴；老师在背景指向方程。\n对白与声音：老师：『这一步，先做什么？』学生：『移项。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-02",
+        "fromNodeId": "workflow-v21-shot-05-02",
+        "toNodeId": "workflow-v21-video-05-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-03",
+        "nodeType": "text",
+        "title": "05-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 5140
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-03｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K06参考\n机位：老师前排中景，轻跟随\n画面与动作：老师由讲台到前排检查作业，俯身指学生本子；课堂动作自然、互有先后。\n对白与声音：老师：『对，先移项。』接『移过去，符号要变。』\n待办：K06可参考正常课堂；老师位于前排、准备俯身检查作业的中景机位需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-03",
+        "nodeType": "config",
+        "title": "05-03｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 5210
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-03，6秒单镜素材，原成片预算6秒。\n机位与景别：老师前排中景，轻跟随\n画面与动作：老师由讲台到前排检查作业，俯身指学生本子；课堂动作自然、互有先后。\n对白与声音：老师：『对，先移项。』接『移过去，符号要变。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-03，6秒单镜素材，原成片预算6秒。\n机位与景别：老师前排中景，轻跟随\n画面与动作：老师由讲台到前排检查作业，俯身指学生本子；课堂动作自然、互有先后。\n对白与声音：老师：『对，先移项。』接『移过去，符号要变。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-03",
+        "fromNodeId": "workflow-v21-shot-05-03",
+        "toNodeId": "workflow-v21-video-05-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-04",
+        "nodeType": "text",
+        "title": "05-04｜首帧已选 · 可试做",
+        "position": {
+          "x": 6950,
+          "y": 5710
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-04｜首帧已选 · 可试做\n原分镜6秒；生成请求6秒\n参考：K06参考\n机位：后排看黑板的中远景，固定\n画面与动作：老师回到同一题，仍指『＋2』；男主前景抬眼，察觉再次讲同一步。\n对白与声音：老师再次问：『这一步，先做什么？』\n待办：首帧已选；视频提示词及动态效果仍需逐镜验收。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-04",
+        "nodeType": "config",
+        "title": "05-04｜视频 · 首帧已选",
+        "position": {
+          "x": 7630,
+          "y": 5780
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-04，6秒单镜素材，原成片预算6秒。\n机位与景别：后排看黑板的中远景，固定\n画面与动作：老师回到同一题，仍指『＋2』；男主前景抬眼，察觉再次讲同一步。\n对白与声音：老师再次问：『这一步，先做什么？』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-04，6秒单镜素材，原成片预算6秒。\n机位与景别：后排看黑板的中远景，固定\n画面与动作：老师回到同一题，仍指『＋2』；男主前景抬眼，察觉再次讲同一步。\n对白与声音：老师再次问：『这一步，先做什么？』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame",
+          "videoFirstFrame": {
+            "nodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+            "title": "K06_正常课堂_master_v01.png",
+            "source": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+            "storageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+            "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+            "mimeType": "image/png",
+            "width": 1672,
+            "height": 941
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-04",
+        "fromNodeId": "workflow-v21-shot-05-04",
+        "toNodeId": "workflow-v21-video-05-04"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-frame-05-04",
+        "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+        "toNodeId": "workflow-v21-video-05-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-05",
+        "nodeType": "text",
+        "title": "05-05｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 6280
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-05｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K07参考\n机位：斜侧多桌手部近景，固定\n画面与动作：笔记停在同一页；老师停下时所有笔尖同时离纸，待她开口才一起落下。第一次同步完整呈现。\n对白与声音：笔声骤停，留一拍安静；老师『先移项。』之后沙沙声同时恢复。\n待办：K07为同步停笔状态；本镜必须从仍在书写的同页同桌近景开始，停与恢复同镜呈现。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-05",
+        "nodeType": "config",
+        "title": "05-05｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 6350
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-05，5秒单镜素材，原成片预算5秒。\n机位与景别：斜侧多桌手部近景，固定\n画面与动作：笔记停在同一页；老师停下时所有笔尖同时离纸，待她开口才一起落下。第一次同步完整呈现。\n对白与声音：笔声骤停，留一拍安静；老师『先移项。』之后沙沙声同时恢复。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-05，5秒单镜素材，原成片预算5秒。\n机位与景别：斜侧多桌手部近景，固定\n画面与动作：笔记停在同一页；老师停下时所有笔尖同时离纸，待她开口才一起落下。第一次同步完整呈现。\n对白与声音：笔声骤停，留一拍安静；老师『先移项。』之后沙沙声同时恢复。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-05",
+        "fromNodeId": "workflow-v21-shot-05-05",
+        "toNodeId": "workflow-v21-video-05-05"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-06",
+        "nodeType": "text",
+        "title": "05-06｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 6850
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-06｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K08参考\n机位：最后一排两人中近景，固定\n画面与动作：男主碰小胖胳膊，催促；小胖端坐、看老师，没有回应。\n对白与声音：男主：『小胖，走了。』笔声持续。\n待办：K08中男主已到后门；本镜男主仍在后排碰小胖胳膊，需另派生两人中近景。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-06",
+        "nodeType": "config",
+        "title": "05-06｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 6920
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-06，6秒单镜素材，原成片预算6秒。\n机位与景别：最后一排两人中近景，固定\n画面与动作：男主碰小胖胳膊，催促；小胖端坐、看老师，没有回应。\n对白与声音：男主：『小胖，走了。』笔声持续。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-06，6秒单镜素材，原成片预算6秒。\n机位与景别：最后一排两人中近景，固定\n画面与动作：男主碰小胖胳膊，催促；小胖端坐、看老师，没有回应。\n对白与声音：男主：『小胖，走了。』笔声持续。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-06",
+        "fromNodeId": "workflow-v21-shot-05-06",
+        "toNodeId": "workflow-v21-video-05-06"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-07",
+        "nodeType": "text",
+        "title": "05-07｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 7420
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-07｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K07参考\n机位：学生多桌中景，固定\n画面与动作：老师再停，全班再停笔；她继续，所有笔尖再移动。第二次同步完整呈现。\n对白与声音：再次骤静；老师：『先移项。』笔声恢复。\n待办：K07为停笔状态且以手部为主；需派生多桌学生中景的书写起始帧，完成第二次停与动。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-07",
+        "nodeType": "config",
+        "title": "05-07｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 7490
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-07，5秒单镜素材，原成片预算5秒。\n机位与景别：学生多桌中景，固定\n画面与动作：老师再停，全班再停笔；她继续，所有笔尖再移动。第二次同步完整呈现。\n对白与声音：再次骤静；老师：『先移项。』笔声恢复。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-07，5秒单镜素材，原成片预算5秒。\n机位与景别：学生多桌中景，固定\n画面与动作：老师再停，全班再停笔；她继续，所有笔尖再移动。第二次同步完整呈现。\n对白与声音：再次骤静；老师：『先移项。』笔声恢复。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-07",
+        "fromNodeId": "workflow-v21-shot-05-07",
+        "toNodeId": "workflow-v21-video-05-07"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-08",
+        "nodeType": "text",
+        "title": "05-08｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 7990
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-08｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K08参考\n机位：男主与小胖近景，固定\n画面与动作：小胖随节奏点头；男主拉他衣袖，小胖手离桌后机械地放回，眼睛始终看老师。\n对白与声音：男主：『小胖。』小胖不回答。\n待办：K08中男主已到后门；本镜需他在小胖旁拉衣袖的近景，不能直接复用门口状态。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-08",
+        "nodeType": "config",
+        "title": "05-08｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 8060
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-08，6秒单镜素材，原成片预算6秒。\n机位与景别：男主与小胖近景，固定\n画面与动作：小胖随节奏点头；男主拉他衣袖，小胖手离桌后机械地放回，眼睛始终看老师。\n对白与声音：男主：『小胖。』小胖不回答。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-08，6秒单镜素材，原成片预算6秒。\n机位与景别：男主与小胖近景，固定\n画面与动作：小胖随节奏点头；男主拉他衣袖，小胖手离桌后机械地放回，眼睛始终看老师。\n对白与声音：男主：『小胖。』小胖不回答。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-08",
+        "fromNodeId": "workflow-v21-shot-05-08",
+        "toNodeId": "workflow-v21-video-05-08"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-09",
+        "nodeType": "text",
+        "title": "05-09｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 8560
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-09｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K08参考\n机位：后门与后排同框中景，固定\n画面与动作：男主起身退到后门半蹲伸手；小美摇头、拉小胖，朝男主做口型。\n对白与声音：『等一下』只有口型；无女主配音。\n待办：K08已有门口半蹲状态，是退到门后的状态；需派生男主尚未起身退门、小美摇头拉人的起始构图。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-09",
+        "nodeType": "config",
+        "title": "05-09｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 8630
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-09，6秒单镜素材，原成片预算6秒。\n机位与景别：后门与后排同框中景，固定\n画面与动作：男主起身退到后门半蹲伸手；小美摇头、拉小胖，朝男主做口型。\n对白与声音：『等一下』只有口型；无女主配音。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-09，6秒单镜素材，原成片预算6秒。\n机位与景别：后门与后排同框中景，固定\n画面与动作：男主起身退到后门半蹲伸手；小美摇头、拉小胖，朝男主做口型。\n对白与声音：『等一下』只有口型；无女主配音。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-09",
+        "fromNodeId": "workflow-v21-shot-05-09",
+        "toNodeId": "workflow-v21-video-05-09"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-05-10",
+        "nodeType": "text",
+        "title": "05-10｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 9130
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "05-10｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K08参考\n机位：后门方向中景，缓慢靠近\n画面与动作：老师检查到倒数第二排；小美仍拉不动小胖，男主左手扶门框、右侧探身。三者空间同框。\n对白与声音：笔声和老师脚步趋近，男主呼吸压低。\n待办：K08只作人物和空间母参考；倒数第二排、男主左扶门框右探身的专用起始构图尚未逐镜确认。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-05-10",
+        "nodeType": "config",
+        "title": "05-10｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 9200
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-10，6秒单镜素材，原成片预算6秒。\n机位与景别：后门方向中景，缓慢靠近\n画面与动作：老师检查到倒数第二排；小美仍拉不动小胖，男主左手扶门框、右侧探身。三者空间同框。\n对白与声音：笔声和老师脚步趋近，男主呼吸压低。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头05-10，6秒单镜素材，原成片预算6秒。\n机位与景别：后门方向中景，缓慢靠近\n画面与动作：老师检查到倒数第二排；小美仍拉不动小胖，男主左手扶门框、右侧探身。三者空间同框。\n对白与声音：笔声和老师脚步趋近，男主呼吸压低。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-05-10",
+        "fromNodeId": "workflow-v21-shot-05-10",
+        "toNodeId": "workflow-v21-video-05-10"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-06",
+        "nodeType": "text",
+        "title": "06｜拍醒与暴露",
+        "position": {
+          "x": 8600,
+          "y": 3820
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景06｜拍醒与暴露\n4镜 · 原剪辑预算20秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-06-01",
+        "nodeType": "text",
+        "title": "06-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 4000
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "06-01｜待补首帧 · 暂不运行\n原分镜4秒；生成请求4秒\n参考：K08参考\n机位：后门到小胖的中近景，固定\n画面与动作：男主从门边伸右手用力拍肩；小胖猛抬头、站起撞倒椅子。撞击时老师与全班停住。\n对白与声音：椅子撞击是明确触发点；讲课、笔声立即中断。\n待办：需从K08派生门边伸右手、拍肩前且椅子仍 upright 的中近景起始帧；K09不可用于拍醒前。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-06-01",
+        "nodeType": "config",
+        "title": "06-01｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 4070
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-01，4秒单镜素材，原成片预算4秒。\n机位与景别：后门到小胖的中近景，固定\n画面与动作：男主从门边伸右手用力拍肩；小胖猛抬头、站起撞倒椅子。撞击时老师与全班停住。\n对白与声音：椅子撞击是明确触发点；讲课、笔声立即中断。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-01，4秒单镜素材，原成片预算4秒。\n机位与景别：后门到小胖的中近景，固定\n画面与动作：男主从门边伸右手用力拍肩；小胖猛抬头、站起撞倒椅子。撞击时老师与全班停住。\n对白与声音：椅子撞击是明确触发点；讲课、笔声立即中断。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-06-01",
+        "fromNodeId": "workflow-v21-shot-06-01",
+        "toNodeId": "workflow-v21-video-06-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-06-02",
+        "nodeType": "text",
+        "title": "06-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 4570
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "06-02｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K09参考\n机位：低位后排中景，固定\n画面与动作：小胖冲门被椅腿绊倒；小美弯腰扶他。倒椅旁能见桌沿手机，仍录制。\n对白与声音：绊倒、衣料及扶人的声音；课堂保持静默。\n待办：K09中小胖已倒地、小美已弯腰扶人；冲门尚未被椅腿绊倒的低位首帧缺失。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-06-02",
+        "nodeType": "config",
+        "title": "06-02｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 4640
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-02，5秒单镜素材，原成片预算5秒。\n机位与景别：低位后排中景，固定\n画面与动作：小胖冲门被椅腿绊倒；小美弯腰扶他。倒椅旁能见桌沿手机，仍录制。\n对白与声音：绊倒、衣料及扶人的声音；课堂保持静默。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-02，5秒单镜素材，原成片预算5秒。\n机位与景别：低位后排中景，固定\n画面与动作：小胖冲门被椅腿绊倒；小美弯腰扶他。倒椅旁能见桌沿手机，仍录制。\n对白与声音：绊倒、衣料及扶人的声音；课堂保持静默。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-06-02",
+        "fromNodeId": "workflow-v21-shot-06-02",
+        "toNodeId": "workflow-v21-video-06-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-06-03",
+        "nodeType": "text",
+        "title": "06-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 5140
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "06-03｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K09参考\n机位：从后门看学生的中远景，固定\n画面与动作：全班同时回头，露出同样幅度的微笑；不同脸仍保持各自身份，座位间有人开始站起。\n对白与声音：保留轻微起身声，不加突然的大音效。\n待办：K09可参考暴露后转头前构图，K10是全班已经回头微笑的终态；先待逐镜核对/派生全班转头前的同机位首帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-06-03",
+        "nodeType": "config",
+        "title": "06-03｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 5210
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-03，6秒单镜素材，原成片预算6秒。\n机位与景别：从后门看学生的中远景，固定\n画面与动作：全班同时回头，露出同样幅度的微笑；不同脸仍保持各自身份，座位间有人开始站起。\n对白与声音：保留轻微起身声，不加突然的大音效。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-03，6秒单镜素材，原成片预算6秒。\n机位与景别：从后门看学生的中远景，固定\n画面与动作：全班同时回头，露出同样幅度的微笑；不同脸仍保持各自身份，座位间有人开始站起。\n对白与声音：保留轻微起身声，不加突然的大音效。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-06-03",
+        "fromNodeId": "workflow-v21-shot-06-03",
+        "toNodeId": "workflow-v21-video-06-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-06-04",
+        "nodeType": "text",
+        "title": "06-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 5710
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "06-04｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K10参考\n机位：后门中景，固定\n画面与动作：男主手僵住、缩回，转身冲出；小美和小胖仍在倒椅旁，未到门外。\n对白与声音：男主急促脚步先离开，扶人的衣料声留在室内。\n待办：K10可参考全班已回头的状态；需派生男主右手僵住尚未缩回的后门中景，保留扶人者尚在室内。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-06-04",
+        "nodeType": "config",
+        "title": "06-04｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 5780
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-04，5秒单镜素材，原成片预算5秒。\n机位与景别：后门中景，固定\n画面与动作：男主手僵住、缩回，转身冲出；小美和小胖仍在倒椅旁，未到门外。\n对白与声音：男主急促脚步先离开，扶人的衣料声留在室内。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头06-04，5秒单镜素材，原成片预算5秒。\n机位与景别：后门中景，固定\n画面与动作：男主手僵住、缩回，转身冲出；小美和小胖仍在倒椅旁，未到门外。\n对白与声音：男主急促脚步先离开，扶人的衣料声留在室内。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-06-04",
+        "fromNodeId": "workflow-v21-shot-06-04",
+        "toNodeId": "workflow-v21-video-06-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-07",
+        "nodeType": "text",
+        "title": "07｜奔向电梯",
+        "position": {
+          "x": 5300,
+          "y": 9920
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景07｜奔向电梯\n2镜 · 原剪辑预算11秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-07-01",
+        "nodeType": "text",
+        "title": "07-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 10100
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "07-01｜待补首帧 · 暂不运行\n原分镜7秒；生成请求7秒\n参考：K05参考\n机位：走廊中远景，从后门方向跟随\n画面与动作：男主从近处后门向远端电梯跑；回头抬手催促，继续跑，没有停下确认。\n对白与声音：背后教室内小美：『等我们！』男主：『快跟上！』\n待办：K05仍含三位同伴门外窥课；跑向电梯必须只留男主，需派生近后门至远电梯的逃跑起始帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-07-01",
+        "nodeType": "config",
+        "title": "07-01｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 10170
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头07-01，7秒单镜素材，原成片预算7秒。\n机位与景别：走廊中远景，从后门方向跟随\n画面与动作：男主从近处后门向远端电梯跑；回头抬手催促，继续跑，没有停下确认。\n对白与声音：背后教室内小美：『等我们！』男主：『快跟上！』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头07-01，7秒单镜素材，原成片预算7秒。\n机位与景别：走廊中远景，从后门方向跟随\n画面与动作：男主从近处后门向远端电梯跑；回头抬手催促，继续跑，没有停下确认。\n对白与声音：背后教室内小美：『等我们！』男主：『快跟上！』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "7",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-07-01",
+        "fromNodeId": "workflow-v21-shot-07-01",
+        "toNodeId": "workflow-v21-video-07-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-07-02",
+        "nodeType": "text",
+        "title": "07-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 10670
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "07-02｜待补首帧 · 暂不运行\n原分镜4秒；生成请求4秒\n参考：K11参考\n机位：电梯内部朝走廊的中景，固定\n画面与动作：四楼电梯开着；男主跨入并转向走廊。后方空着，没有小美和小胖。\n对白与声音：跑步转为急喘；门保持打开。\n待办：K11仍待用户确认；且本镜需男主尚未跨入电梯的内部朝走廊机位。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-07-02",
+        "nodeType": "config",
+        "title": "07-02｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 10740
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头07-02，4秒单镜素材，原成片预算4秒。\n机位与景别：电梯内部朝走廊的中景，固定\n画面与动作：四楼电梯开着；男主跨入并转向走廊。后方空着，没有小美和小胖。\n对白与声音：跑步转为急喘；门保持打开。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头07-02，4秒单镜素材，原成片预算4秒。\n机位与景别：电梯内部朝走廊的中景，固定\n画面与动作：四楼电梯开着；男主跨入并转向走廊。后方空着，没有小美和小胖。\n对白与声音：跑步转为急喘；门保持打开。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-07-02",
+        "fromNodeId": "workflow-v21-shot-07-02",
+        "toNodeId": "workflow-v21-video-07-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-08",
+        "nodeType": "text",
+        "title": "08｜等待与独逃",
+        "position": {
+          "x": 6950,
+          "y": 9920
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景08｜等待与独逃\n5镜 · 原剪辑预算22秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-08-01",
+        "nodeType": "text",
+        "title": "08-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 10100
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "08-01｜待补首帧 · 暂不运行\n原分镜8秒；生成请求8秒\n参考：K11参考\n机位：电梯门旁中近景，固定\n画面与动作：男主一直用右手按着开门键，探身看教室方向、喊人、等待；镜内走廊始终空着。\n对白与声音：男主：『小美！小胖！』停顿后『快点！』没有回答。\n待办：K11仍待用户确认，不能作为已批准可生成首帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-08-01",
+        "nodeType": "config",
+        "title": "08-01｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 10170
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-01，8秒单镜素材，原成片预算8秒。\n机位与景别：电梯门旁中近景，固定\n画面与动作：男主一直用右手按着开门键，探身看教室方向、喊人、等待；镜内走廊始终空着。\n对白与声音：男主：『小美！小胖！』停顿后『快点！』没有回答。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-01，8秒单镜素材，原成片预算8秒。\n机位与景别：电梯门旁中近景，固定\n画面与动作：男主一直用右手按着开门键，探身看教室方向、喊人、等待；镜内走廊始终空着。\n对白与声音：男主：『小美！小胖！』停顿后『快点！』没有回答。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "8",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-08-01",
+        "fromNodeId": "workflow-v21-shot-08-01",
+        "toNodeId": "workflow-v21-video-08-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-08-02",
+        "nodeType": "text",
+        "title": "08-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 10670
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "08-02｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K11参考\n机位：开门键与手部近景，固定\n画面与动作：右手手指持续压着；听到逼近声音后停一瞬，主动松开。门这时才开始关闭。\n对白与声音：教室方向椅子整齐推开、脚步渐近；不展示追逐者。\n待办：K11仍待确认；开门键与持续压住的右手手指特写还需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-08-02",
+        "nodeType": "config",
+        "title": "08-02｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 10740
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-02，6秒单镜素材，原成片预算6秒。\n机位与景别：开门键与手部近景，固定\n画面与动作：右手手指持续压着；听到逼近声音后停一瞬，主动松开。门这时才开始关闭。\n对白与声音：教室方向椅子整齐推开、脚步渐近；不展示追逐者。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-02，6秒单镜素材，原成片预算6秒。\n机位与景别：开门键与手部近景，固定\n画面与动作：右手手指持续压着；听到逼近声音后停一瞬，主动松开。门这时才开始关闭。\n对白与声音：教室方向椅子整齐推开、脚步渐近；不展示追逐者。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-08-02",
+        "fromNodeId": "workflow-v21-shot-08-02",
+        "toNodeId": "workflow-v21-video-08-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-08-03",
+        "nodeType": "text",
+        "title": "08-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 11240
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "08-03｜待补首帧 · 暂不运行\n原分镜4秒；生成请求4秒\n参考：K11参考\n机位：面对金属门的中近景，固定\n画面与动作：门合拢，只映出男主一人；他低头看刚才牵过同伴的手。\n对白与声音：逼近脚步被门隔断，留下电梯运行底声和呼吸。\n待办：K11仍待确认且为开门状态；金属门合拢及单人反射起始构图缺失。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-08-03",
+        "nodeType": "config",
+        "title": "08-03｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 11310
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-03，4秒单镜素材，原成片预算4秒。\n机位与景别：面对金属门的中近景，固定\n画面与动作：门合拢，只映出男主一人；他低头看刚才牵过同伴的手。\n对白与声音：逼近脚步被门隔断，留下电梯运行底声和呼吸。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-03，4秒单镜素材，原成片预算4秒。\n机位与景别：面对金属门的中近景，固定\n画面与动作：门合拢，只映出男主一人；他低头看刚才牵过同伴的手。\n对白与声音：逼近脚步被门隔断，留下电梯运行底声和呼吸。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-08-03",
+        "fromNodeId": "workflow-v21-shot-08-03",
+        "toNodeId": "workflow-v21-video-08-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-08-04",
+        "nodeType": "text",
+        "title": "08-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 11810
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "08-04｜待补首帧 · 暂不运行\n原分镜2秒；生成请求4秒（成片回切2秒）\n参考：K11参考\n机位：楼层指示特写，固定\n画面与动作：『4』切至『1』，用剪辑省略下降过程中的等待。\n对白与声音：电梯运行底声衔接。\n待办：K11仍待确认；楼层数字4切至1的指示特写需单独排版/派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-08-04",
+        "nodeType": "config",
+        "title": "08-04｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 11880
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-04，4秒单镜素材，原成片预算2秒。\n机位与景别：楼层指示特写，固定\n画面与动作：『4』切至『1』，用剪辑省略下降过程中的等待。\n对白与声音：电梯运行底声衔接。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-04，4秒单镜素材，原成片预算2秒。\n机位与景别：楼层指示特写，固定\n画面与动作：『4』切至『1』，用剪辑省略下降过程中的等待。\n对白与声音：电梯运行底声衔接。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-08-04",
+        "fromNodeId": "workflow-v21-shot-08-04",
+        "toNodeId": "workflow-v21-video-08-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-08-05",
+        "nodeType": "text",
+        "title": "08-05｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 12380
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "08-05｜待补首帧 · 暂不运行\n原分镜2秒；生成请求4秒（成片回切2秒）\n参考：K12参考\n机位：一楼门厅广角，固定\n画面与动作：电梯门已经打开；男主冲过短门厅、跑出楼体，出口与楼外夜色同时可见。\n对白与声音：跑步声进入楼外。\n待办：K12中男主已到出口；需派生电梯已经开门、男主尚未跑过短门厅的广角首帧。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-08-05",
+        "nodeType": "config",
+        "title": "08-05｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 12450
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-05，4秒单镜素材，原成片预算2秒。\n机位与景别：一楼门厅广角，固定\n画面与动作：电梯门已经打开；男主冲过短门厅、跑出楼体，出口与楼外夜色同时可见。\n对白与声音：跑步声进入楼外。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头08-05，4秒单镜素材，原成片预算2秒。\n机位与景别：一楼门厅广角，固定\n画面与动作：电梯门已经打开；男主冲过短门厅、跑出楼体，出口与楼外夜色同时可见。\n对白与声音：跑步声进入楼外。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-08-05",
+        "fromNodeId": "workflow-v21-shot-08-05",
+        "toNodeId": "workflow-v21-video-08-05"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-09",
+        "nodeType": "text",
+        "title": "09｜蚂蚁反水",
+        "position": {
+          "x": 8600,
+          "y": 9920
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景09｜蚂蚁反水\n4镜 · 原剪辑预算24秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-09-01",
+        "nodeType": "text",
+        "title": "09-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 10100
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "09-01｜待补首帧 · 暂不运行\n原分镜7秒；生成请求7秒\n参考：K14A参考\n机位：小卖部全景，轻跟随\n画面与动作：男主穿过校门进入暖光、人群旁，喘息、回望教学楼；四楼亮窗位于背景。\n对白与声音：买卖闲聊、塑料袋和零钱声恢复日常感。\n待办：K14A中男主已在暖光旁；穿过校门进入小卖部的全景起始构图需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-09-01",
+        "nodeType": "config",
+        "title": "09-01｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 10170
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-01，7秒单镜素材，原成片预算7秒。\n机位与景别：小卖部全景，轻跟随\n画面与动作：男主穿过校门进入暖光、人群旁，喘息、回望教学楼；四楼亮窗位于背景。\n对白与声音：买卖闲聊、塑料袋和零钱声恢复日常感。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-01，7秒单镜素材，原成片预算7秒。\n机位与景别：小卖部全景，轻跟随\n画面与动作：男主穿过校门进入暖光、人群旁，喘息、回望教学楼；四楼亮窗位于背景。\n对白与声音：买卖闲聊、塑料袋和零钱声恢复日常感。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "7",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-09-01",
+        "fromNodeId": "workflow-v21-shot-09-01",
+        "toNodeId": "workflow-v21-video-09-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-09-02",
+        "nodeType": "text",
+        "title": "09-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 10670
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "09-02｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K13参考\n机位：砖缝低位特写，固定\n画面与动作：顾客手指入画；蚂蚁从洞口涌出，爬向远离楼体的一侧。\n对白与声音：顾客甲：『反水了，反水了。』生活声仍在。\n待办：K13中蚂蚁群及顾客指尖已出现；手指入画和蚂蚁开始涌出的低位起始状态需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-09-02",
+        "nodeType": "config",
+        "title": "09-02｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 10740
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-02，5秒单镜素材，原成片预算5秒。\n机位与景别：砖缝低位特写，固定\n画面与动作：顾客手指入画；蚂蚁从洞口涌出，爬向远离楼体的一侧。\n对白与声音：顾客甲：『反水了，反水了。』生活声仍在。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-02，5秒单镜素材，原成片预算5秒。\n机位与景别：砖缝低位特写，固定\n画面与动作：顾客手指入画；蚂蚁从洞口涌出，爬向远离楼体的一侧。\n对白与声音：顾客甲：『反水了，反水了。』生活声仍在。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-09-02",
+        "fromNodeId": "workflow-v21-shot-09-02",
+        "toNodeId": "workflow-v21-video-09-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-09-03",
+        "nodeType": "text",
+        "title": "09-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 11240
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "09-03｜待补首帧 · 暂不运行\n原分镜7秒；生成请求7秒\n参考：K14A参考\n机位：男主肩后中景，固定\n画面与动作：顾客乙蹲看、抬手指四楼；男主顺着指向抬头。\n对白与声音：顾客乙：『上回四楼出事，蚂蚁也这么往外爬。』\n待办：K14A为男主正面母画面；肩后看顾客蹲看、指四楼的中景首帧缺失。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-09-03",
+        "nodeType": "config",
+        "title": "09-03｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 11310
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-03，7秒单镜素材，原成片预算7秒。\n机位与景别：男主肩后中景，固定\n画面与动作：顾客乙蹲看、抬手指四楼；男主顺着指向抬头。\n对白与声音：顾客乙：『上回四楼出事，蚂蚁也这么往外爬。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-03，7秒单镜素材，原成片预算7秒。\n机位与景别：男主肩后中景，固定\n画面与动作：顾客乙蹲看、抬手指四楼；男主顺着指向抬头。\n对白与声音：顾客乙：『上回四楼出事，蚂蚁也这么往外爬。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "7",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-09-03",
+        "fromNodeId": "workflow-v21-shot-09-03",
+        "toNodeId": "workflow-v21-video-09-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-09-04",
+        "nodeType": "text",
+        "title": "09-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 8600,
+          "y": 11810
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "09-04｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K14A参考\n机位：男主近景，固定\n画面与动作：男主喘息变慢，嘴唇动却无声，盯住教学楼；两位同伴仍没出现。\n对白与声音：柜台买卖照常，保留男主的呼吸。\n待办：K14A可参考男主独自恐惧的正常状态；嘴唇无声、面向教学楼的专用近景需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-09-04",
+        "nodeType": "config",
+        "title": "09-04｜视频 · 待补首帧",
+        "position": {
+          "x": 9280,
+          "y": 11880
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-04，5秒单镜素材，原成片预算5秒。\n机位与景别：男主近景，固定\n画面与动作：男主喘息变慢，嘴唇动却无声，盯住教学楼；两位同伴仍没出现。\n对白与声音：柜台买卖照常，保留男主的呼吸。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头09-04，5秒单镜素材，原成片预算5秒。\n机位与景别：男主近景，固定\n画面与动作：男主喘息变慢，嘴唇动却无声，盯住教学楼；两位同伴仍没出现。\n对白与声音：柜台买卖照常，保留男主的呼吸。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-09-04",
+        "fromNodeId": "workflow-v21-shot-09-04",
+        "toNodeId": "workflow-v21-video-09-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-10",
+        "nodeType": "text",
+        "title": "10｜重逢与返回选择",
+        "position": {
+          "x": 5300,
+          "y": 13170
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景10｜重逢与返回选择\n6镜 · 原剪辑预算44秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-10-01",
+        "nodeType": "text",
+        "title": "10-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 13350
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "10-01｜待补首帧 · 暂不运行\n原分镜8秒；生成请求8秒\n参考：K14B参考\n机位：暖光区三人中景，固定\n画面与动作：小胖先跑到、停下弯腰，搭男主肩；小美随后停下抓衣袖。两人的停步、喘息不同。\n对白与声音：小胖：『你……跑得也太快了。』喘息各有先后。\n待办：K14B中两人已到男主身边；先后跑到、停步的进入动作需从未靠近的起始帧开始，不能以重逢后画面代替。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-10-01",
+        "nodeType": "config",
+        "title": "10-01｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 13420
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-01，8秒单镜素材，原成片预算8秒。\n机位与景别：暖光区三人中景，固定\n画面与动作：小胖先跑到、停下弯腰，搭男主肩；小美随后停下抓衣袖。两人的停步、喘息不同。\n对白与声音：小胖：『你……跑得也太快了。』喘息各有先后。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-01，8秒单镜素材，原成片预算8秒。\n机位与景别：暖光区三人中景，固定\n画面与动作：小胖先跑到、停下弯腰，搭男主肩；小美随后停下抓衣袖。两人的停步、喘息不同。\n对白与声音：小胖：『你……跑得也太快了。』喘息各有先后。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "8",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-10-01",
+        "fromNodeId": "workflow-v21-shot-10-01",
+        "toNodeId": "workflow-v21-video-10-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-10-02",
+        "nodeType": "text",
+        "title": "10-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 13920
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "10-02｜待补首帧 · 暂不运行\n原分镜7秒；生成请求7秒\n参考：K14B参考\n机位：三人中近景，固定\n画面与动作：小胖抬头感谢；男主检查他的胳膊，再看小美的脸。小美红眼圈、摇头。\n对白与声音：小胖：『幸亏你拍我那一下。』男主：『没事吧？你们没事吧？』\n待办：K14B可参考正常重逢身份与状态；感谢前、检查胳膊和小美脸的三人中近景需逐镜派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-10-02",
+        "nodeType": "config",
+        "title": "10-02｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 13990
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-02，7秒单镜素材，原成片预算7秒。\n机位与景别：三人中近景，固定\n画面与动作：小胖抬头感谢；男主检查他的胳膊，再看小美的脸。小美红眼圈、摇头。\n对白与声音：小胖：『幸亏你拍我那一下。』男主：『没事吧？你们没事吧？』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-02，7秒单镜素材，原成片预算7秒。\n机位与景别：三人中近景，固定\n画面与动作：小胖抬头感谢；男主检查他的胳膊，再看小美的脸。小美红眼圈、摇头。\n对白与声音：小胖：『幸亏你拍我那一下。』男主：『没事吧？你们没事吧？』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "7",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-10-02",
+        "fromNodeId": "workflow-v21-shot-10-02",
+        "toNodeId": "workflow-v21-video-10-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-10-03",
+        "nodeType": "text",
+        "title": "10-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 14490
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "10-03｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K14B参考\n机位：两人腰部以上近景，固定\n画面与动作：小美左手由男主右袖滑下，握其右手；男主低头后回握，没有松开。\n对白与声音：喘息渐缓，生活声照常；无对白。\n待办：K14B保留尚未握手的重逢参考，K15为握手后的状态；左手从右袖滑向右手的两人近景起始帧需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-10-03",
+        "nodeType": "config",
+        "title": "10-03｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 14560
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-03，5秒单镜素材，原成片预算5秒。\n机位与景别：两人腰部以上近景，固定\n画面与动作：小美左手由男主右袖滑下，握其右手；男主低头后回握，没有松开。\n对白与声音：喘息渐缓，生活声照常；无对白。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-03，5秒单镜素材，原成片预算5秒。\n机位与景别：两人腰部以上近景，固定\n画面与动作：小美左手由男主右袖滑下，握其右手；男主低头后回握，没有松开。\n对白与声音：喘息渐缓，生活声照常；无对白。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-10-03",
+        "fromNodeId": "workflow-v21-shot-10-03",
+        "toNodeId": "workflow-v21-video-10-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-10-04",
+        "nodeType": "text",
+        "title": "10-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 15060
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "10-04｜待补首帧 · 暂不运行\n原分镜9秒；生成请求9秒\n参考：K15参考\n机位：三人中景，固定\n画面与动作：小胖摸衣兜、裤兜，发现空了，回指四楼并准备返回。男主尚站在亮处。\n对白与声音：小胖：『手机落教室了，还录着呢。』接『陪我们到门口，我进去拿。』\n待办：K15起始状态可用，原图为1619×971；需派生16:9首帧后选择。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-10-04",
+        "nodeType": "config",
+        "title": "10-04｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 15130
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-04，9秒单镜素材，原成片预算9秒。\n机位与景别：三人中景，固定\n画面与动作：小胖摸衣兜、裤兜，发现空了，回指四楼并准备返回。男主尚站在亮处。\n对白与声音：小胖：『手机落教室了，还录着呢。』接『陪我们到门口，我进去拿。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-04，9秒单镜素材，原成片预算9秒。\n机位与景别：三人中景，固定\n画面与动作：小胖摸衣兜、裤兜，发现空了，回指四楼并准备返回。男主尚站在亮处。\n对白与声音：小胖：『手机落教室了，还录着呢。』接『陪我们到门口，我进去拿。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "9",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-10-04",
+        "fromNodeId": "workflow-v21-shot-10-04",
+        "toNodeId": "workflow-v21-video-10-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-10-05",
+        "nodeType": "text",
+        "title": "10-05｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 15630
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "10-05｜待补首帧 · 暂不运行\n原分镜7秒；生成请求7秒\n参考：K15参考\n机位：三人侧面中景，固定\n画面与动作：男主用空着的左手拦小胖，退半步；小美回头看男主，轻声请求。\n对白与声音：男主：『不回去。明天再说。』小美：『别再让我们俩回去了。』\n待办：K15为正面母画面；男主左手拦返回、退半步的侧面中景起始构图需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-10-05",
+        "nodeType": "config",
+        "title": "10-05｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 15700
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-05，7秒单镜素材，原成片预算7秒。\n机位与景别：三人侧面中景，固定\n画面与动作：男主用空着的左手拦小胖，退半步；小美回头看男主，轻声请求。\n对白与声音：男主：『不回去。明天再说。』小美：『别再让我们俩回去了。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-05，7秒单镜素材，原成片预算7秒。\n机位与景别：三人侧面中景，固定\n画面与动作：男主用空着的左手拦小胖，退半步；小美回头看男主，轻声请求。\n对白与声音：男主：『不回去。明天再说。』小美：『别再让我们俩回去了。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "7",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-10-05",
+        "fromNodeId": "workflow-v21-shot-10-05",
+        "toNodeId": "workflow-v21-video-10-05"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-10-06",
+        "nodeType": "text",
+        "title": "10-06｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 5300,
+          "y": 16200
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "10-06｜待补首帧 · 暂不运行\n原分镜8秒；生成请求8秒\n参考：K15参考\n机位：暖光边缘三人中景，固定\n画面与动作：小美到小胖身侧，两人面朝楼体等候，牵手拉直；男主看手、回望顾客，放下拦人的手，主动跟上。\n对白与声音：留选择停顿；男主：『……就到门口。』三人离开暖光。\n待办：需派生暖光边缘两人等候、男主尚未放下拦人的左手及迈步的起始帧；K16是已开始返回的后续状态。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-10-06",
+        "nodeType": "config",
+        "title": "10-06｜视频 · 待补首帧",
+        "position": {
+          "x": 5980,
+          "y": 16270
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-06，8秒单镜素材，原成片预算8秒。\n机位与景别：暖光边缘三人中景，固定\n画面与动作：小美到小胖身侧，两人面朝楼体等候，牵手拉直；男主看手、回望顾客，放下拦人的手，主动跟上。\n对白与声音：留选择停顿；男主：『……就到门口。』三人离开暖光。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头10-06，8秒单镜素材，原成片预算8秒。\n机位与景别：暖光边缘三人中景，固定\n画面与动作：小美到小胖身侧，两人面朝楼体等候，牵手拉直；男主看手、回望顾客，放下拦人的手，主动跟上。\n对白与声音：留选择停顿；男主：『……就到门口。』三人离开暖光。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "8",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-10-06",
+        "fromNodeId": "workflow-v21-shot-10-06",
+        "toNodeId": "workflow-v21-video-10-06"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-11",
+        "nodeType": "text",
+        "title": "11｜同步与转头反转",
+        "position": {
+          "x": 6950,
+          "y": 13170
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景11｜同步与转头反转\n4镜 · 原剪辑预算26秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-11-01",
+        "nodeType": "text",
+        "title": "11-01｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 13350
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "11-01｜待补首帧 · 暂不运行\n原分镜8秒；生成请求8秒\n参考：K16参考\n机位：三人背面中景，轻跟随后停机\n画面与动作：小胖和小美在前，男主在小美左后半步、右手被她左手牵着。两人脚步、喘息逐渐完全同步。\n对白与声音：小卖部声音渐远；两轮同拍吸气、呼气及脚步清晰。\n待办：K16起始状态可用，原图为1620×971；需派生16:9首帧后选择。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-11-01",
+        "nodeType": "config",
+        "title": "11-01｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 13420
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-01，8秒单镜素材，原成片预算8秒。\n机位与景别：三人背面中景，轻跟随后停机\n画面与动作：小胖和小美在前，男主在小美左后半步、右手被她左手牵着。两人脚步、喘息逐渐完全同步。\n对白与声音：小卖部声音渐远；两轮同拍吸气、呼气及脚步清晰。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-01，8秒单镜素材，原成片预算8秒。\n机位与景别：三人背面中景，轻跟随后停机\n画面与动作：小胖和小美在前，男主在小美左后半步、右手被她左手牵着。两人脚步、喘息逐渐完全同步。\n对白与声音：小卖部声音渐远；两轮同拍吸气、呼气及脚步清晰。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "8",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-11-01",
+        "fromNodeId": "workflow-v21-shot-11-01",
+        "toNodeId": "workflow-v21-video-11-01"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-11-02",
+        "nodeType": "text",
+        "title": "11-02｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 13920
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "11-02｜待补首帧 · 暂不运行\n原分镜6秒；生成请求6秒\n参考：K16参考\n机位：男主肩后看两人背面的中景，固定\n画面与动作：男主停下问；两人不回头，同时答，随后喘息同时停止。\n对白与声音：男主：『你们刚才怎么出来的？』两人同声：『跟着你出来的。』\n待办：K16起始状态可用，原图为1620×971；需派生16:9首帧后选择。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-11-02",
+        "nodeType": "config",
+        "title": "11-02｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 13990
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-02，6秒单镜素材，原成片预算6秒。\n机位与景别：男主肩后看两人背面的中景，固定\n画面与动作：男主停下问；两人不回头，同时答，随后喘息同时停止。\n对白与声音：男主：『你们刚才怎么出来的？』两人同声：『跟着你出来的。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-02，6秒单镜素材，原成片预算6秒。\n机位与景别：男主肩后看两人背面的中景，固定\n画面与动作：男主停下问；两人不回头，同时答，随后喘息同时停止。\n对白与声音：男主：『你们刚才怎么出来的？』两人同声：『跟着你出来的。』\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "6",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-11-02",
+        "fromNodeId": "workflow-v21-shot-11-02",
+        "toNodeId": "workflow-v21-video-11-02"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-11-03",
+        "nodeType": "text",
+        "title": "11-03｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 14490
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "11-03｜待补首帧 · 暂不运行\n原分镜5秒；生成请求5秒\n参考：K16参考\n机位：牵手侧面近景，固定\n画面与动作：男主抽手，小美骤然握紧；第二次抽手和追问同时发生，仍无法挣脱。\n对白与声音：男主：『怎么没进电梯？』两人无回应。\n待办：K16是背面中景母画面；牵手侧面近景及第一次抽手前的受力状态需派生。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-11-03",
+        "nodeType": "config",
+        "title": "11-03｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 14560
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-03，5秒单镜素材，原成片预算5秒。\n机位与景别：牵手侧面近景，固定\n画面与动作：男主抽手，小美骤然握紧；第二次抽手和追问同时发生，仍无法挣脱。\n对白与声音：男主：『怎么没进电梯？』两人无回应。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-03，5秒单镜素材，原成片预算5秒。\n机位与景别：牵手侧面近景，固定\n画面与动作：男主抽手，小美骤然握紧；第二次抽手和追问同时发生，仍无法挣脱。\n对白与声音：男主：『怎么没进电梯？』两人无回应。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "5",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-11-03",
+        "fromNodeId": "workflow-v21-shot-11-03",
+        "toNodeId": "workflow-v21-video-11-03"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-11-04",
+        "nodeType": "text",
+        "title": "11-04｜待补首帧 · 暂不运行",
+        "position": {
+          "x": 6950,
+          "y": 15060
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "11-04｜待补首帧 · 暂不运行\n原分镜7秒；生成请求7秒\n参考：K16起始参考／K17终态参考\n机位：男主肩后两人腰部以上中景，固定\n画面与动作：同一构图保持肩膀、身体朝楼体；两人只有头同步后转180°，完成后露课堂同款微笑。牵手不松开。\n对白与声音：完成转头后两人同声：『还差你一个。』留短暂停顿。\n待办：K16起始状态可用，原图为1620×971；需派生16:9首帧后选择。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-11-04",
+        "nodeType": "config",
+        "title": "11-04｜视频 · 待补首帧",
+        "position": {
+          "x": 7630,
+          "y": 15130
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-04，7秒单镜素材，原成片预算7秒。\n机位与景别：男主肩后两人腰部以上中景，固定\n画面与动作：同一构图保持肩膀、身体朝楼体；两人只有头同步后转180°，完成后露课堂同款微笑。牵手不松开。\n对白与声音：完成转头后两人同声：『还差你一个。』留短暂停顿。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。\n\n已确认表演执行：0.0–0.8秒承接抽手失败，三人已停，男主右手与小美左手仍相握。0.8–3.8秒两人只转头180°，同起同止，肩膀和身体仍朝楼体，尚未微笑。3.8–4.4秒头停稳，再闭唇微笑并凝视男主。4.4–6.2秒两人同声说“还差你一个”，保留各自声线；男主在“你”字时肩背轻紧，短吸气卡住，手脚不移。6.2–7.0秒保持闭唇微笑、牵手及未完成的呼吸。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头11-04，7秒单镜素材，原成片预算7秒。\n机位与景别：男主肩后两人腰部以上中景，固定\n画面与动作：同一构图保持肩膀、身体朝楼体；两人只有头同步后转180°，完成后露课堂同款微笑。牵手不松开。\n对白与声音：完成转头后两人同声：『还差你一个。』留短暂停顿。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。\n\n已确认表演执行：0.0–0.8秒承接抽手失败，三人已停，男主右手与小美左手仍相握。0.8–3.8秒两人只转头180°，同起同止，肩膀和身体仍朝楼体，尚未微笑。3.8–4.4秒头停稳，再闭唇微笑并凝视男主。4.4–6.2秒两人同声说“还差你一个”，保留各自声线；男主在“你”字时肩背轻紧，短吸气卡住，手脚不移。6.2–7.0秒保持闭唇微笑、牵手及未完成的呼吸。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "7",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_last"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-11-04",
+        "fromNodeId": "workflow-v21-shot-11-04",
+        "toNodeId": "workflow-v21-video-11-04"
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-scene-12",
+        "nodeType": "text",
+        "title": "12｜四楼亮窗",
+        "position": {
+          "x": 8600,
+          "y": 13170
+        },
+        "width": 1510,
+        "height": 145,
+        "metadata": {
+          "content": "场景12｜四楼亮窗\n1镜 · 原剪辑预算3秒\n左：分镜与待办；右：单镜视频配置。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-shot-12-01",
+        "nodeType": "text",
+        "title": "12-01｜首帧已选 · 可试做",
+        "position": {
+          "x": 8600,
+          "y": 13350
+        },
+        "width": 620,
+        "height": 475,
+        "metadata": {
+          "content": "12-01｜首帧已选 · 可试做\n原分镜3秒；生成请求4秒（成片回切3秒）\n参考：K01参考\n机位：四楼窗户远景，固定\n画面与动作：其余窗漆黑，四楼同一扇窗仍亮；在灯未熄灭时结束。\n对白与声音：楼外夜间底声，直接结束。\n待办：首帧已选；视频提示词及动态效果仍需逐镜验收。\n视频提示词为分镜草稿，运行前逐镜核对。"
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "workflow-v21-video-12-01",
+        "nodeType": "config",
+        "title": "12-01｜视频 · 首帧已选",
+        "position": {
+          "x": 9280,
+          "y": 13420
+        },
+        "width": 340,
+        "height": 226,
+        "metadata": {
+          "prompt": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头12-01，4秒单镜素材，原成片预算3秒。\n机位与景别：四楼窗户远景，固定\n画面与动作：其余窗漆黑，四楼同一扇窗仍亮；在灯未熄灭时结束。\n对白与声音：楼外夜间底声，直接结束。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "composerContent": "写实校园恐怖，横屏16:9。沿用已确认参考图中的人物身份、体型、发型、校服、灯光、学校结构与真实材质；面部表情自然可信，人物与物件接触合理。保持角色本人的左右手、手机阶段、后门与电梯轴线；正常阶段不提前出现异常微笑。\n\n镜头12-01，4秒单镜素材，原成片预算3秒。\n机位与景别：四楼窗户远景，固定\n画面与动作：其余窗漆黑，四楼同一扇窗仍亮；在灯未熄灭时结束。\n对白与声音：楼外夜间底声，直接结束。\n\n动作、对白及顺序严格采用以上已批准分镜；不新增台词、人物、道具、剧情或表演。保持同一镜头和真实空间，不自行镜像场景。",
+          "content": "",
+          "generationMode": "video",
+          "model": "minimax-h3",
+          "size": "16:9",
+          "sizeLocked": true,
+          "vquality": "1080P",
+          "seconds": "4",
+          "count": 1,
+          "generateAudio": "true",
+          "watermark": "false",
+          "status": "idle",
+          "configDetailsOpen": true,
+          "videoReferenceMode": "first_frame",
+          "videoFirstFrame": {
+            "nodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+            "title": "K01_教学楼入口_master_v01.png",
+            "source": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+            "storageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+            "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+            "mimeType": "image/png",
+            "width": 1672,
+            "height": 941
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-text-12-01",
+        "fromNodeId": "workflow-v21-shot-12-01",
+        "toNodeId": "workflow-v21-video-12-01"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "workflow-v21-link-frame-12-01",
+        "fromNodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+        "toNodeId": "workflow-v21-video-12-01"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1945 @@
+{
+  "id": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "nodes": [
+    {
+      "id": "image-7zy37CGE6VQJoAeJbTk7L",
+      "type": "image",
+      "title": "CHR01_男主_master_v01.png",
+      "width": 640,
+      "height": 640,
+      "metadata": {
+        "bytes": 2049752,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+        "naturalWidth": 1024,
+        "naturalHeight": 1024
+      },
+      "position": {
+        "x": -1479.6619718309857,
+        "y": 798.4826291079811
+      }
+    },
+    {
+      "id": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "type": "image",
+      "title": "CHR02_小美_master_v01.png",
+      "width": 640,
+      "height": 426.6666666666667,
+      "metadata": {
+        "bytes": 2084478,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png",
+        "naturalWidth": 1536,
+        "naturalHeight": 1024
+      },
+      "position": {
+        "x": -691.8309859154929,
+        "y": 906.1746478873239
+      }
+    },
+    {
+      "id": "image-d9KrIBHWeVLaV8nCikGNi",
+      "type": "image",
+      "title": "CHR03_小胖_master_v01.png",
+      "width": 640,
+      "height": 426.6666666666667,
+      "metadata": {
+        "bytes": 2065244,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png",
+        "naturalWidth": 1536,
+        "naturalHeight": 1024
+      },
+      "position": {
+        "x": 96,
+        "y": 905.5774647887325
+      }
+    },
+    {
+      "id": "image-cEQZxmRh81W9uU8XVMBm4",
+      "type": "image",
+      "title": "CHR04_女老师_master_v01.png",
+      "width": 640,
+      "height": 426.6666666666667,
+      "metadata": {
+        "bytes": 2167786,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png",
+        "naturalWidth": 1536,
+        "naturalHeight": 1024
+      },
+      "position": {
+        "x": 883.8309859154929,
+        "y": 904.980281690141
+      }
+    },
+    {
+      "id": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "type": "image",
+      "title": "ENV01_四楼走廊_master_v01.png",
+      "width": 640,
+      "height": 274.40000000000003,
+      "metadata": {
+        "bytes": 2041585,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png",
+        "naturalWidth": 1600,
+        "naturalHeight": 686
+      },
+      "position": {
+        "x": -1479.6619718309857,
+        "y": 1961.3896713615025
+      }
+    },
+    {
+      "id": "image-G1WtNKS9cJmwQY8A8DaRp",
+      "type": "image",
+      "title": "ENV02_亡师教室_master_v01.png",
+      "width": 640,
+      "height": 360,
+      "metadata": {
+        "bytes": 2108245,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png",
+        "naturalWidth": 1600,
+        "naturalHeight": 900
+      },
+      "position": {
+        "x": -691.8309859154929,
+        "y": 1959.5267605633803
+      }
+    },
+    {
+      "id": "image-tFGd1LegTupCOaPk6-Laf",
+      "type": "image",
+      "title": "ENV03_校门小卖部_master_v01.png",
+      "width": 640,
+      "height": 384,
+      "metadata": {
+        "bytes": 2171298,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png",
+        "naturalWidth": 1600,
+        "naturalHeight": 960
+      },
+      "position": {
+        "x": 96,
+        "y": 1957.9154929577467
+      }
+    },
+    {
+      "id": "image-H-qoZi2K9Pa8gbxUEP3z4",
+      "type": "image",
+      "title": "PRP01_手机_master_v01.png",
+      "width": 640,
+      "height": 426.6666666666667,
+      "metadata": {
+        "bytes": 2594144,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png",
+        "storageKey": "permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png",
+        "naturalWidth": 1536,
+        "naturalHeight": 1024
+      },
+      "position": {
+        "x": 883.8309859154929,
+        "y": 1954.0431924882632
+      }
+    },
+    {
+      "id": "text-JfR_MPGNV1HXLmApnTtUa",
+      "type": "text",
+      "title": "Note",
+      "width": 3008.571428571429,
+      "height": 348.57142857142856,
+      "metadata": {
+        "status": "idle",
+        "content": "上排：CHR01 男主｜CHR02 小美｜CHR03 小胖｜CHR04 女老师\n下排：ENV01 四楼走廊｜ENV02 亡师教室｜ENV03 校门小卖部｜PRP01 手机\n图像资产 v01 · 写实校园恐怖 · 人物外貌与场景视觉已确认",
+        "fontSize": 32
+      },
+      "position": {
+        "x": -1484.2857142857144,
+        "y": 1508.5714285714287
+      }
+    },
+    {
+      "id": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "type": "image",
+      "title": "K01_教学楼入口_master_v01.png",
+      "width": 640,
+      "height": 360,
+      "metadata": {
+        "bytes": 2175020,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+        "freeResize": false,
+        "storageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+        "naturalWidth": 1600,
+        "naturalHeight": 900
+      },
+      "position": {
+        "x": -1475.0511458210021,
+        "y": 2598.6459508573403
+      }
+    },
+    {
+      "id": "image-UveBHtZUAlonTR9P5spVV",
+      "type": "image",
+      "title": "K02_楼梯劝阻_master_v01.png",
+      "width": 640,
+      "height": 360,
+      "metadata": {
+        "bytes": 1978124,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "naturalWidth": 1600,
+        "naturalHeight": 900
+      },
+      "position": {
+        "x": -688.3844791543353,
+        "y": 2598.6459508573403
+      }
+    },
+    {
+      "id": "image-AduMtLfgd2iD7YbSeM3gL",
+      "type": "image",
+      "title": "K06_正常课堂_master_v01.png",
+      "width": 640,
+      "height": 360,
+      "metadata": {
+        "bytes": 2038021,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+        "naturalWidth": 1600,
+        "naturalHeight": 900
+      },
+      "position": {
+        "x": 98.28218751233146,
+        "y": 2598.6459508573403
+      }
+    },
+    {
+      "id": "text-lb9mjPMXyNE18MH-lJhz-",
+      "type": "text",
+      "title": "Note",
+      "width": 340,
+      "height": 240,
+      "metadata": {
+        "status": "idle",
+        "content": "首批关键帧 v02 · 已确认\n从左到右：K01 教学楼入口｜K02 楼梯劝阻｜K06 正常课堂\n正常状态母画面；基础参考资产 v01 已确认。",
+        "fontSize": 14
+      },
+      "position": {
+        "x": -1474.0646330034142,
+        "y": 2351.465721230948
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-guide",
+      "type": "text",
+      "title": "工作流 v01｜使用顺序",
+      "width": 1150,
+      "height": 360,
+      "metadata": {
+        "status": "success",
+        "content": "亡师课堂 · 制作工作流 v01\n已确认：基础资产 8 张＋K01 / K02 / K06 母画面。\n左下：剩余 14 项关键帧的图片入口；右侧：首批 3 个镜头。\n连线把图片与文字直接传给生成配置。点配置的生成按钮后，平台自动创建结果节点。\n01-01 / 05-03 先出首帧，再连接并在视频配置选首帧；02-02 已选 K02。\nK17 等 K16 成图后补参考。本轮仅搭流程，未启动生成。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": 1800,
+        "y": 2070
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K03",
+      "type": "text",
+      "title": "K03｜男主与小美意外牵手 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -1480,
+        "y": 3360
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K03-image",
+      "type": "config",
+      "title": "K03｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": -800,
+        "y": 3450
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K04",
+      "type": "text",
+      "title": "K04｜换手后的三人链 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K04｜换手后的三人链\n覆盖镜头：03-04～06\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–03＋K02\n关键要求：小美左手—小胖右手，小胖左手—男主右手；手机已收起。交手过程补独立状态。\n当前制作已换手的三人链终态；不把多人交手全过程塞入一张图。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -60,
+        "y": 3360
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K04-image",
+      "type": "config",
+      "title": "K04｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 620,
+        "y": 3450
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K05",
+      "type": "text",
+      "title": "K05｜四楼后门与窥课 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K05｜四楼后门与窥课\n覆盖镜头：04-01～04、07-01\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV01–02＋CHR01–04＋PRP01\n关键要求：门旁三人、门内正常课堂；后门与远端电梯位置固定。逃跑镜仅保留男主。\n当前制作门外三人窥看正常课堂；男主独自逃跑的状态另派生。以 K06 固定门内桌位、学生与老师。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -1480,
+        "y": 3950
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K05-image",
+      "type": "config",
+      "title": "K05｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": -800,
+        "y": 4040
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K07",
+      "type": "text",
+      "title": "K07｜两轮同步书写 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K07｜两轮同步书写\n覆盖镜头：05-05、05-07\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06 桌位与纸笔细节\n关键要求：各自留在原页；停笔和落笔分别准备状态，方程固定。两轮都不出现鬼笑。\n当前制作一轮停笔起始状态，学生仍正常、不同脸，无鬼笑。落笔状态与第二轮另派生，保持原页与方程。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -60,
+        "y": 3950
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K07-image",
+      "type": "config",
+      "title": "K07｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 620,
+        "y": 4040
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K08",
+      "type": "text",
+      "title": "K08｜小胖失神与老师逼近 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K08｜小胖失神与老师逼近\n覆盖镜头：05-06、05-08～10\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06＋CHR01–04\n关键要求：小胖端坐，小美拉他；男主已在后门，老师到倒数第二排。\n当前制作老师已到倒数第二排、小胖失神、小美拉他、男主在后门的状态。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -1480,
+        "y": 4540
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K08-image",
+      "type": "config",
+      "title": "K08｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": -800,
+        "y": 4630
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K09",
+      "type": "text",
+      "title": "K09｜倒椅、扶人和后门 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K09｜倒椅、扶人和后门\n覆盖镜头：06-01～02、06-04\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06＋CHR01–03＋PRP01\n关键要求：椅倒在过道，小美扶小胖，手机留桌沿；男主与两人的出口距离可辨。\n当前制作椅倒、小美扶小胖、男主已先到后门的状态；手机仍在桌沿。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -60,
+        "y": 4540
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K09-image",
+      "type": "config",
+      "title": "K09｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 620,
+        "y": 4630
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K10",
+      "type": "text",
+      "title": "K10｜全班回头同笑 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K10｜全班回头同笑\n覆盖镜头：06-03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06 中同一批学生\n关键要求：仍是各自不同的脸；表情幅度一致，桌位不变，从后门方向看全班。\n当前制作全班回头同笑的终态；人数、不同学生身份、桌位沿用 K06。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -1480,
+        "y": 5130
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K10-image",
+      "type": "config",
+      "title": "K10｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": -800,
+        "y": 5220
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K11",
+      "type": "text",
+      "title": "K11｜四楼电梯等待 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K11｜四楼电梯等待\n覆盖镜头：07-02、08-01～04\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV01＋CHR01；补电梯内部\n关键要求：开门键与右手明确，门外空走廊；补闭门单人反射及楼层指示状态。\n当前先制作电梯开门等待的状态：仅男主，右手持续按开门键，外面空走廊。闭门反射与数字特写另派生。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -60,
+        "y": 5130
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K11-image",
+      "type": "config",
+      "title": "K11｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 620,
+        "y": 5220
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K12",
+      "type": "text",
+      "title": "K12｜一楼门厅逃出 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K12｜一楼门厅逃出\n覆盖镜头：08-05\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：教学楼外观与 ENV01 材质＋CHR01\n关键要求：补短门厅、电梯口和楼外出口关系；楼层是一楼。\n一楼短门厅，已打开的电梯口、楼外出口与男主同框；手机不在男主手中。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -1480,
+        "y": 5720
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K12-image",
+      "type": "config",
+      "title": "K12｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": -800,
+        "y": 5810
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K13",
+      "type": "text",
+      "title": "K13｜蚂蚁涌出砖缝 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K13｜蚂蚁涌出砖缝\n覆盖镜头：09-02\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV03 地砖细节\n关键要求：洞口及蚂蚁移动方向清楚，远离楼体；顾客指尖可在边缘。\n砖缝低位特写，蚂蚁从洞口向远离楼体的方向涌出；不加入同伴或死亡画面。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -60,
+        "y": 5720
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K13-image",
+      "type": "config",
+      "title": "K13｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 620,
+        "y": 5810
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K14",
+      "type": "text",
+      "title": "K14｜暖光、人群与重逢 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K14｜暖光、人群与重逢\n覆盖镜头：09-01、09-03～04、10-01～02\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV03＋CHR01–03\n关键要求：先做男主在人群旁的母画面，重逢再加入两人；两人喘息、停步有差异。\n当前先做男主在人群旁的母画面，同伴尚未出现。重逢加入两人、分别喘息和停步的状态另派生。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -1480,
+        "y": 6310
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K14-image",
+      "type": "config",
+      "title": "K14｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": -800,
+        "y": 6400
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K15",
+      "type": "text",
+      "title": "K15｜第二次牵手与返回选择 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K15｜第二次牵手与返回选择\n覆盖镜头：10-03～06\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV03＋CHR01–03\n关键要求：小美左手握男主右手；男主起初留在灯下，左手拦人，后主动迈步。\n当前做小美左手握男主右手、男主仍在暖光中的母画面。袖口滑下、拒绝和主动迈步分别派生。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -60,
+        "y": 6310
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K15-image",
+      "type": "config",
+      "title": "K15｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 620,
+        "y": 6400
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K16",
+      "type": "text",
+      "title": "K16｜返走正常背面与握紧 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K16｜返走正常背面与握紧\n覆盖镜头：11-01～03、11-04 起始\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–03＋ENV03 延伸道路\n关键要求：两人在前、男主在后，小美仍握男主右手；背面构图能同时看清肩膀和头。\n当前做两人在前、男主在后、头仍朝前的正常背面起始画面；小美左手仍握男主右手。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -1480,
+        "y": 6900
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K16-image",
+      "type": "config",
+      "title": "K16｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": -800,
+        "y": 6990
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-K17",
+      "type": "text",
+      "title": "K17｜转头完成的异常终态 · 待制作",
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "status": "success",
+        "content": "K17｜转头完成的异常终态\n覆盖镜头：11-04 末尾\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K16＋CHR02–03 同一身份\n关键要求：肩膀、身体仍朝楼体，只有头后转180°；同笑，牵手不松。与起始帧机位一致。\n前置：先完成并确认 K16，将其实际图片直接接入本配置，再生成。复制 K16 的机位、距离、衣服和握手；身体肩膀朝楼体，只有头后转 180°。当前已连基础身份与场景，尚缺 K16 实际图。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": -60,
+        "y": 6900
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-K17-image",
+      "type": "config",
+      "title": "待 K16 图片｜K17｜关键帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 620,
+        "y": 6990
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-01-01-video",
+      "type": "text",
+      "title": "01-01｜视频镜头要求",
+      "width": 590,
+      "height": 350,
+      "metadata": {
+        "status": "success",
+        "content": "01-01｜3 秒\n机位：远景，固定\n画面与动作：教学楼窗口陆续熄灭，仅四楼一窗亮着；放学学生散去。\n对白与声音：校园生活底声渐弱。\n来源：已确认分镜 v01（保留原文）。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": 1800,
+        "y": 3130
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-01-01-image",
+      "type": "text",
+      "title": "01-01｜先派生首帧",
+      "width": 590,
+      "height": 360,
+      "metadata": {
+        "status": "success",
+        "content": "沿用 K01 与 ENV03 的同一四层楼体、入口和四楼亮窗。为 01-01 派生起始状态：除固定的四楼暖窗外，仍有少数普通教室窗亮着，供视频逐次熄灯；远处放学学生朝离开教学楼的方向散去。入口通道空出，三位主角围手机的近景不在此图。夜晚，远景固定，16:9。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": 1800,
+        "y": 2630
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-01-01-image",
+      "type": "config",
+      "title": "01-01｜镜头首帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 2480,
+        "y": 2690
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-01-01-video",
+      "type": "config",
+      "title": "01-01｜视频 · 待首帧",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "16:9",
+        "count": 1,
+        "prompt": "依据连接的已确认分镜文字和所选首帧制作该镜头，保持角色身份、空间轴线及动作顺序。",
+        "status": "idle",
+        "content": "",
+        "seconds": "3",
+        "sizeLocked": true,
+        "generationMode": "video",
+        "composerContent": "",
+        "configDetailsOpen": true,
+        "videoReferenceMode": "first_frame"
+      },
+      "position": {
+        "x": 2480,
+        "y": 3190
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-02-02-video",
+      "type": "text",
+      "title": "02-02｜视频镜头要求",
+      "width": 590,
+      "height": 350,
+      "metadata": {
+        "status": "success",
+        "content": "02-02｜4 秒\n机位：侧面中景，固定\n画面与动作：小胖绕过去；男主停一拍仍跟上，小美紧随。同学留在下方看他们。\n对白与声音：小胖：『看一眼就走。』脚步上行。\n来源：已确认分镜 v01（保留原文）。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": 1800,
+        "y": 4180
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-02-02-ready",
+      "type": "text",
+      "title": "02-02｜首帧已选",
+      "width": 590,
+      "height": 270,
+      "metadata": {
+        "status": "success",
+        "content": "02-02 · 直接使用已确认 K02\n小胖已踏上台阶，继续绕过劝阻；男主和小美跟上。\n右下视频配置已选择 K02 作为首帧。\n该配置本轮未运行；对白和后期声音仍按分镜处理。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": 1800,
+        "y": 3680
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-02-02-video",
+      "type": "config",
+      "title": "02-02｜视频 · 首帧已选",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "16:9",
+        "count": 1,
+        "prompt": "依据连接的已确认分镜文字和所选首帧制作该镜头，保持角色身份、空间轴线及动作顺序。",
+        "status": "idle",
+        "content": "",
+        "seconds": "4",
+        "sizeLocked": true,
+        "generationMode": "video",
+        "composerContent": "",
+        "videoFirstFrame": {
+          "title": "K02_楼梯劝阻_master_v01.png",
+          "width": 1600,
+          "height": 900,
+          "nodeId": "image-UveBHtZUAlonTR9P5spVV",
+          "source": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+          "mimeType": "image/png",
+          "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+          "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+          "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png"
+        },
+        "configDetailsOpen": true,
+        "videoReferenceMode": "first_frame"
+      },
+      "position": {
+        "x": 2480,
+        "y": 4240
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-05-03-video",
+      "type": "text",
+      "title": "05-03｜视频镜头要求",
+      "width": 590,
+      "height": 350,
+      "metadata": {
+        "status": "success",
+        "content": "05-03｜6 秒\n机位：老师前排中景，轻跟随\n画面与动作：老师由讲台到前排检查作业，俯身指学生本子；课堂动作自然、互有先后。\n对白与声音：老师：『对，先移项。』接『移过去，符号要变。』\n来源：已确认分镜 v01（保留原文）。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": 1800,
+        "y": 5230
+      }
+    },
+    {
+      "id": "text-film-workflow-v01-05-03-image",
+      "type": "text",
+      "title": "05-03｜先派生首帧",
+      "width": 590,
+      "height": 360,
+      "metadata": {
+        "status": "success",
+        "content": "沿用 K06 的同一老师、背景学生、黑板、讲台、窗及桌位，派生老师与前排学生的中景首帧：老师刚由讲台到前排旁，尚未完成俯身指本子。后续视频才执行检查作业和讲解。课堂动作自然、有先后；不出现同步停笔、失神、回头或鬼笑。CHR04 只代表同一个老师。16:9。",
+        "fontSize": 16
+      },
+      "position": {
+        "x": 1800,
+        "y": 4730
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-05-03-image",
+      "type": "config",
+      "title": "05-03｜镜头首帧图片",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "1600x900",
+        "count": 1,
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "status": "idle",
+        "content": "",
+        "sizeLocked": true,
+        "generationMode": "image",
+        "composerContent": "",
+        "configDetailsOpen": true
+      },
+      "position": {
+        "x": 2480,
+        "y": 4790
+      }
+    },
+    {
+      "id": "config-film-workflow-v01-05-03-video",
+      "type": "config",
+      "title": "05-03｜视频 · 待首帧",
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "size": "16:9",
+        "count": 1,
+        "prompt": "依据连接的已确认分镜文字和所选首帧制作该镜头，保持角色身份、空间轴线及动作顺序。",
+        "status": "idle",
+        "content": "",
+        "seconds": "6",
+        "sizeLocked": true,
+        "generationMode": "video",
+        "composerContent": "",
+        "configDetailsOpen": true,
+        "videoReferenceMode": "first_frame"
+      },
+      "position": {
+        "x": 2480,
+        "y": 5290
+      }
+    },
+    {
+      "id": "image-6Q-o_9eq9iFot_1XaGEhR",
+      "type": "image",
+      "title": "K05_教室门外窥课_master_v02.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 1949250,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+        "naturalWidth": 1672,
+        "sourcePrompt": "第一张是唯一编辑底图，第二张仅提供同一组学生的现场实拍质感，保持第一张的完整门外窥课画面，只提高真实摄影感。\n【更改】人物皮肤保持自然细小纹理和肤色层次，头发由真实松散发丝构成，耳廓、颈部与侧脸细节符合现有身份，表情是克制的警觉与好奇。校服呈现织物、真实缝线以及身体前倾和握手造成的受力皱褶。校舍墙漆、门框木纹、金属门锁、水磨石、课桌木面呈现实物质感与适量日常磨损。光线只由画面已有冷白走廊灯、夜间环境光和暖白教室灯构成，门框遮挡和接触阴影合理，反光符合材料，暗部有层次，暖光中的肤色自然。整张像真实学校实地拍摄、未经美颜的电影静帧，细节清晰但柔和自然。\n【精确保留】三人身份、体型、发型、校服、机位、景别、三分法构图和全部站位；从画面左到右男主、小胖、小美，三人都在原教室后门外，面朝课堂。小美左手握小胖右手，小胖左手握男主右手，两处握手与手机收兜状态不变，手腕保持原来的干净状态。后门开度、门框、走廊纵深、远端电梯和左侧楼梯完全保留。讲台上的女老师保持同一脸型、低发髻、灰开衫和浅色上衣；学生位置、正常举手、课桌行列、后排空座及黑板原有内容全部保持，课堂尚未出现诡异回头或怪笑。只输出单张横向照片，不增加文字和物件，不新增主角，不改脸型，不添加光晕、厚颗粒或锐化轮廓。",
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 4600,
+        "y": 4000.0000000000005
+      }
+    },
+    {
+      "id": "image-EA4ttbdWalhfbQNXB_TTy",
+      "type": "image",
+      "title": "ENV04_折返楼梯_用户背景_v01.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 2804822,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-172912-cb76caa9-354c-438a-ad61-34ce8203236e.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-172912-cb76caa9-354c-438a-ad61-34ce8203236e.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-172912-cb76caa9-354c-438a-ad61-34ce8203236e.png",
+        "naturalWidth": 1672,
+        "sourcePrompt": "用户提供的固定背景原图。楼梯、扶手、平台、窗墙灯位置固定。",
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 4600,
+        "y": 6100
+      }
+    },
+    {
+      "id": "image-U2wvrmmTpiqkeXHmwadZb",
+      "type": "image",
+      "title": "K03_初次牵手_master_v04.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 3276268,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+        "naturalWidth": 1672,
+        "sourcePrompt": "用户固定背景ENV04 v01 + 恢复的原版人物像素，透明人物遮罩合成；保持原身份、表情、牵手，楼梯结构不重生成。",
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 3200,
+        "y": 6100
+      }
+    },
+    {
+      "id": "image-PIxsEiaPNbxJllhuyMM72",
+      "type": "image",
+      "title": "K04_三人牵手链_master_v05.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 3141545,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+        "naturalWidth": 1672,
+        "sourcePrompt": "用户固定背景ENV04 v01 + 恢复的原版人物像素，透明人物遮罩合成；保持原身份、表情、牵手，楼梯结构不重生成。",
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 3900,
+        "y": 6100
+      }
+    },
+    {
+      "id": "text-background-fixed-v08",
+      "type": "text",
+      "title": "固定背景替换 v08 · K03/K04/K05 已确认",
+      "width": 1340,
+      "height": 230,
+      "metadata": {
+        "status": "success",
+        "content": "固定背景替换 v08 · K03/K04 已确认\n用户确认：2026-10-12「这次可以」。\n左：K03 v04 初次牵手｜中：K04 v05 三人手链｜右：用户固定背景 ENV04 v01。\n后续镜头沿用这两张母图与固定背景。K05沿用v02，2026-10-13已确认。\n旧楼梯修订已撤回；原制作配置未运行，无视频输出。",
+        "fontSize": 20
+      },
+      "position": {
+        "x": 3200,
+        "y": 5800
+      }
+    },
+    {
+      "id": "image-5zL_ArGI5IUVyua3fDBLK",
+      "type": "image",
+      "title": "K07_同步停笔_master_v01.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 1879716,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-200930-9fbde5ff-166f-45a9-bd89-2fe898b3a790.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-200930-9fbde5ff-166f-45a9-bd89-2fe898b3a790.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-200930-9fbde5ff-166f-45a9-bd89-2fe898b3a790.png",
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 3200,
+        "y": 6800
+      }
+    },
+    {
+      "id": "image-eDM6j-3ZMixaquSfHXkYp",
+      "type": "image",
+      "title": "K08_小胖失神与老师逼近_master_v01.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 3361889,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-201048-a48e909c-02b3-471f-85cd-8a549bba9d04.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-201048-a48e909c-02b3-471f-85cd-8a549bba9d04.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-201048-a48e909c-02b3-471f-85cd-8a549bba9d04.png",
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 3900,
+        "y": 6800
+      }
+    },
+    {
+      "id": "image-l6Ja16_CM_UouAoIDO09I",
+      "type": "image",
+      "title": "K09_倒椅后扶人_master_v01.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 2099899,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-201152-4f493530-0767-4425-90fc-2c0d37f6b787.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-201152-4f493530-0767-4425-90fc-2c0d37f6b787.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-201152-4f493530-0767-4425-90fc-2c0d37f6b787.png",
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 4600,
+        "y": 6800
+      }
+    },
+    {
+      "id": "text-classroom-keyframes-v09",
+      "type": "text",
+      "title": "教室异常关键帧 v09 · 已确认",
+      "width": 2040,
+      "height": 240,
+      "metadata": {
+        "status": "success",
+        "content": "教室异常关键帧 v09 · 已确认\n用户确认：2026-10-12「确认，继续下一步」。本次确认范围仅 K07/K08/K09。\n从左到右：K07 同步停笔｜K08 小胖失神与老师逼近｜K09 倒椅后扶人\n沿用同一教室、最后一排和后门；手机始终留在原桌沿，学生尚未回头鬼笑。\n三张内置工具实际 PNG 已上传并关联对应制作配置。静态关键帧已确认；两轮同步与逃离动作后续制作。\n此前清理9张旧图副本、4条旧说明及16个本地弃稿；已确认素材与合成人物源图保留。尚无视频输出。",
+        "fontSize": 20
+      },
+      "position": {
+        "x": 3200,
+        "y": 6500
+      }
+    },
+    {
+      "id": "image-ofmEpTPoCdFvhWz_Y3eGp",
+      "type": "image",
+      "title": "K11_四楼电梯等待_master_v01.png",
+      "width": 640,
+      "height": 426.6666666666667,
+      "metadata": {
+        "bytes": 1859436,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-213548-730a0ced-18bf-4e0a-985d-47add5fb306e.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-213548-730a0ced-18bf-4e0a-985d-47add5fb306e.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-213548-730a0ced-18bf-4e0a-985d-47add5fb306e.png",
+        "naturalWidth": 1536,
+        "naturalHeight": 1024
+      },
+      "position": {
+        "x": 3200,
+        "y": 7700
+      }
+    },
+    {
+      "id": "image-o0Khtj98haC-kmxyBpnOX",
+      "type": "image",
+      "title": "K10_全班回头同笑_master_v01.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "size": "16:9",
+        "bytes": 2114395,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png",
+        "sizeLocked": true,
+        "storageKey": "permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png",
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 2500,
+        "y": 7700
+      }
+    },
+    {
+      "id": "809SHrVFEDdZAwtDpJgQN",
+      "type": "image",
+      "title": "局部修改这张全班回头剧照中的普通学生，三分法构图。\n【更改】让每",
+      "width": 340,
+      "height": 240,
+      "metadata": {
+        "size": "16:9",
+        "count": 1,
+        "model": "tt-image-2",
+        "prompt": "局部修改这张全班回头剧照中的普通学生，三分法构图。\n【更改】让每个普通学生有不同的真人面孔。原先相似的四名男生分别改为：中左宽额头细眉；老师右后方椭圆脸短平头；中央远排高颧骨长鼻窄脸；右远排方下颌浓眉短寸头。左侧两名女生分别是圆脸细眼和长脸宽眼，保持各自原发型。其他可见学生也保持各自独立的脸。所有普通学生的嘴角僵硬地同幅度上扬，紧闭的唇停成不自然的微笑，眼睛冷冷盯着后门，眼周不带笑意，像脸上的笑被固定住，五官仍符合真人解剖。头肩回转角度保持。\n【精确保留】男主、小美、小胖、女老师的整个人像与表情、手机和倒椅、其他所有背景、桌位、构图和照明。只改普通学生的脸与诡异微笑。",
+        "status": "needs_review",
+        "quality": "auto",
+        "imageTask": {
+          "id": "a0ec4490-1800-48c0-aef6-768b804a837c",
+          "kind": "edit",
+          "model": "tt-image-2"
+        },
+        "references": [
+          "permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png"
+        ],
+        "isBatchRoot": false,
+        "errorDetails": "上游提交结果不确定，未取得可查询的任务 ID；为避免重复生成和扣费，系统已停止自动重试。",
+        "sourcePrompt": "局部修改这张全班回头剧照中的普通学生，三分法构图。\n【更改】让每个普通学生有不同的真人面孔。原先相似的四名男生分别改为：中左宽额头细眉；老师右后方椭圆脸短平头；中央远排高颧骨长鼻窄脸；右远排方下颌浓眉短寸头。左侧两名女生分别是圆脸细眼和长脸宽眼，保持各自原发型。其他可见学生也保持各自独立的脸。所有普通学生的嘴角僵硬地同幅度上扬，紧闭的唇停成不自然的微笑，眼睛冷冷盯着后门，眼周不带笑意，像脸上的笑被固定住，五官仍符合真人解剖。头肩回转角度保持。\n【精确保留】男主、小美、小胖、女老师的整个人像与表情、手机和倒椅、其他所有背景、桌位、构图和照明。只改普通学生的脸与诡异微笑。",
+        "generationType": "edit",
+        "batchUsesReferenceImages": true
+      },
+      "position": {
+        "x": 4600,
+        "y": 7700
+      }
+    },
+    {
+      "id": "text-classroom-escape-v10-partial",
+      "type": "text",
+      "title": "逃离段关键帧 v10 · K05已确认，K11待确认",
+      "width": 1340,
+      "height": 240,
+      "metadata": {
+        "status": "success",
+        "content": "逃离段关键帧 v10 · K10 已采用\n用户确认：2026-10-12「我决定不改了，就用这张回头的照片，继续下一步」。本次确认仅 K10。\nK10 全班回头同笑：采用内置首稿，已确认；K11 四楼电梯等待：已完成，仍待人工确认。K05 v02 已确认（2026-10-13）。\n原 VOZEB 编辑节点仍 needs_review：上游提交结果不确定，未取得可查询任务 ID，原未决任务历史与元数据保留；不重试、不伪造新输出。\n继续制作 K12 一楼门厅逃出与 K13 蚂蚁涌出砖缝。原 19 个配置保持 idle，无视频输出。",
+        "fontSize": 20
+      },
+      "position": {
+        "x": 3200,
+        "y": 7400
+      }
+    },
+    {
+      "id": "image-JU1OV522crt74noW980rM",
+      "type": "image",
+      "title": "K12_一楼门厅逃出_master_v01.png",
+      "width": 640,
+      "height": 360.1913875598086,
+      "metadata": {
+        "bytes": 2202957,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-234330-45f29bba-135b-4ce0-8226-a8e651d23dfe.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-234330-45f29bba-135b-4ce0-8226-a8e651d23dfe.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-234330-45f29bba-135b-4ce0-8226-a8e651d23dfe.png",
+        "naturalWidth": 1672,
+        "naturalHeight": 941
+      },
+      "position": {
+        "x": 3200,
+        "y": 8500
+      }
+    },
+    {
+      "id": "image-CFEvlMEPjJj3rNj6a3uWP",
+      "type": "image",
+      "title": "K13_蚂蚁涌出砖缝_master_v01.png",
+      "width": 640,
+      "height": 383.84187770228533,
+      "metadata": {
+        "bytes": 2354885,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-234412-e3dde395-873a-4d37-930c-383b00256443.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-234412-e3dde395-873a-4d37-930c-383b00256443.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-234412-e3dde395-873a-4d37-930c-383b00256443.png",
+        "naturalWidth": 1619,
+        "naturalHeight": 971
+      },
+      "position": {
+        "x": 3900,
+        "y": 8500
+      }
+    },
+    {
+      "id": "text-aftermath-keyframes-v11",
+      "type": "text",
+      "title": "校门前段关键帧 v11 · 已确认",
+      "width": 1340,
+      "height": 240,
+      "metadata": {
+        "status": "success",
+        "content": "校门前段关键帧 v11 · 已确认\n用户确认：2026-10-13「可以，整体进度如何」。本次确认仅 K12/K13。\n从左到右：K12 一楼门厅逃出｜K13 第三版贴地蚁潮。静态母图已确认，动作后续制作。\n已有 13 项关键帧母图：12项已确认，K05 v02 已确认，K11 仍待确认；K14–K17 尚未制作。\n原 VOZEB 未决编辑记录保留，无视频输出。\n本次用户确认：2026-10-13「K5确认，然后继续下一步，k11暂时还不确认」。",
+        "fontSize": 20
+      },
+      "position": {
+        "x": 3200,
+        "y": 8200
+      }
+    },
+    {
+      "id": "image-QCgFXTuXnks2_FSVOgzqz",
+      "type": "image",
+      "title": "K14A_男主独自到小卖部_master_v01.png",
+      "width": 640,
+      "height": 383.6049382716049,
+      "metadata": {
+        "bytes": 2071459,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/13/images/20261013-103032-29a3b504-83a1-489f-8f1e-6157306d28e5.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/13/images/20261013-103032-29a3b504-83a1-489f-8f1e-6157306d28e5.png",
+        "storageKey": "permanent/2026/10/13/images/20261013-103032-29a3b504-83a1-489f-8f1e-6157306d28e5.png",
+        "naturalWidth": 1620,
+        "naturalHeight": 971
+      },
+      "position": {
+        "x": 3200,
+        "y": 9350
+      }
+    },
+    {
+      "id": "image-ID0tJye_1iUk04i3qXA14",
+      "type": "image",
+      "title": "K14B_小卖部三人重逢_master_v01.png",
+      "width": 640,
+      "height": 383.6049382716049,
+      "metadata": {
+        "bytes": 1940291,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/13/images/20261013-103132-0b180a2e-7a95-4e43-a5de-cadfea0fe54b.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/13/images/20261013-103132-0b180a2e-7a95-4e43-a5de-cadfea0fe54b.png",
+        "storageKey": "permanent/2026/10/13/images/20261013-103132-0b180a2e-7a95-4e43-a5de-cadfea0fe54b.png",
+        "naturalWidth": 1620,
+        "naturalHeight": 971
+      },
+      "position": {
+        "x": 3900,
+        "y": 9350
+      }
+    },
+    {
+      "id": "text-reunion-keyframes-v12",
+      "type": "text",
+      "title": "小卖部重逢关键帧 v12 · 已确认",
+      "width": 1340,
+      "height": 240,
+      "metadata": {
+        "status": "success",
+        "content": "小卖部重逢关键帧 v12 · 已确认\n用户确认：2026-10-13「k14确认」。确认范围：K14A 独处、K14B 三人重逢。\n两张共属 K14 一项母图任务；静态关键帧已确认，动作随后制作。\n现有14项母图任务：13项已确认，仅K11继续待确认；K15–K17尚未制作。\n原VOZEB未决编辑记录与19个idle配置保留，无视频输出。",
+        "fontSize": 20
+      },
+      "position": {
+        "x": 3200,
+        "y": 9050
+      }
+    },
+    {
+      "id": "image-grBam7fzzY_DC3ByRhqZD",
+      "type": "image",
+      "title": "K15_第二次牵手_master_v01.png",
+      "width": 960,
+      "height": 575.762816553428,
+      "metadata": {
+        "bytes": 1961453,
+        "status": "success",
+        "content": "/api/reference-assets/permanent/2026/10/13/images/20261013-131841-9d2ef623-f255-45b5-af46-d172529c2269.png",
+        "mimeType": "image/png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/13/images/20261013-131841-9d2ef623-f255-45b5-af46-d172529c2269.png",
+        "storageKey": "permanent/2026/10/13/images/20261013-131841-9d2ef623-f255-45b5-af46-d172529c2269.png",
+        "naturalWidth": 1619,
+        "naturalHeight": 971
+      },
+      "position": {
+        "x": 3200,
+        "y": 10200
+      }
+    },
+    {
+      "id": "text-handhold-keyframe-v13",
+      "type": "text",
+      "title": "第二次牵手关键帧 v13 · 已确认",
+      "width": 960,
+      "height": 240,
+      "metadata": {
+        "status": "success",
+        "content": "第二次牵手关键帧 v13 · 已确认\n用户确认：2026-10-13「确认，继续下一步」。确认范围仅K15第二次牵手静态母图。\nK15牵手静态图已确认，动作后续制作；K14A/B已确认，两张只计K14一项任务。K11继续待确认。\n现有15项母图任务：14项已确认，仅K11待确认；K16/K17尚未制作，当前关键帧PNG16张。\n原19个配置保持idle，VOZEB未决编辑仍needs_review，任务元数据与历史保留；无视频输出。",
+        "fontSize": 20
+      },
+      "position": {
+        "x": 3200,
+        "y": 9900
+      }
+    },
+    {
+      "id": "image-pKmbKXQUcHMCl8zL1bEA0",
+      "type": "image",
+      "title": "K16_返走正常背面_master_v01.png",
+      "position": {
+        "x": 3200,
+        "y": 11300
+      },
+      "width": 960,
+      "height": 575.4074074074074,
+      "metadata": {
+        "content": "/api/reference-assets/permanent/2026/10/13/images/20261013-135027-e8d39973-ed15-4989-aa51-747ecc5c6f08.png",
+        "storageKey": "permanent/2026/10/13/images/20261013-135027-e8d39973-ed15-4989-aa51-747ecc5c6f08.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/13/images/20261013-135027-e8d39973-ed15-4989-aa51-747ecc5c6f08.png",
+        "status": "success",
+        "naturalWidth": 1620,
+        "naturalHeight": 971,
+        "bytes": 2109099,
+        "mimeType": "image/png"
+      }
+    },
+    {
+      "id": "text-return-keyframe-v14",
+      "type": "text",
+      "title": "返走背面关键帧 v14 · 待人工确认",
+      "position": {
+        "x": 3200,
+        "y": 11000
+      },
+      "width": 960,
+      "height": 240,
+      "metadata": {
+        "content": "返走背面关键帧 v14 · 待人工确认\nK16：沿用已确认K15人物与牵手关系，三人朝教学楼返走的正常背面静态母图。此图待人工确认，握紧及同步动作后续制作。\n小胖和小美在前，男主在小美左后半步；男主右手—小美左手相握，头与肩膀均正常朝前。\nK15已确认；K11继续待确认，K17本轮未制作。\n现有16项母图任务：14项已确认，K11/K16待确认，K17尚未制作；当前关键帧PNG17张。\n原19个配置保持idle，VOZEB未决编辑仍needs_review，任务元数据与历史保留；无视频输出。",
+        "status": "success",
+        "fontSize": 20
+      }
+    }
+  ],
+  "title": "亡师课堂｜角色与场景参考",
+  "viewport": {
+    "x": -1870,
+    "y": -6540,
+    "k": 0.6
+  },
+  "createdAt": "2026-10-08T04:15:35.191Z",
+  "updatedAt": "2026-10-13T05:53:44.165Z",
+  "connections": [
+    {
+      "id": "conn-film-workflow-v01-001",
+      "toNodeId": "config-film-workflow-v01-K03-image",
+      "fromNodeId": "text-film-workflow-v01-K03"
+    },
+    {
+      "id": "conn-film-workflow-v01-002",
+      "toNodeId": "config-film-workflow-v01-K03-image",
+      "fromNodeId": "image-UveBHtZUAlonTR9P5spVV"
+    },
+    {
+      "id": "conn-film-workflow-v01-003",
+      "toNodeId": "config-film-workflow-v01-K03-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-004",
+      "toNodeId": "config-film-workflow-v01-K03-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-005",
+      "toNodeId": "config-film-workflow-v01-K04-image",
+      "fromNodeId": "text-film-workflow-v01-K04"
+    },
+    {
+      "id": "conn-film-workflow-v01-006",
+      "toNodeId": "config-film-workflow-v01-K04-image",
+      "fromNodeId": "image-UveBHtZUAlonTR9P5spVV"
+    },
+    {
+      "id": "conn-film-workflow-v01-007",
+      "toNodeId": "config-film-workflow-v01-K04-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-008",
+      "toNodeId": "config-film-workflow-v01-K04-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-009",
+      "toNodeId": "config-film-workflow-v01-K04-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-010",
+      "toNodeId": "config-film-workflow-v01-K05-image",
+      "fromNodeId": "text-film-workflow-v01-K05"
+    },
+    {
+      "id": "conn-film-workflow-v01-011",
+      "toNodeId": "config-film-workflow-v01-K05-image",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL"
+    },
+    {
+      "id": "conn-film-workflow-v01-012",
+      "toNodeId": "config-film-workflow-v01-K05-image",
+      "fromNodeId": "image-Hm9qg4eRaUgCWheYKcAxk"
+    },
+    {
+      "id": "conn-film-workflow-v01-013",
+      "toNodeId": "config-film-workflow-v01-K05-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-014",
+      "toNodeId": "config-film-workflow-v01-K05-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-015",
+      "toNodeId": "config-film-workflow-v01-K05-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-016",
+      "toNodeId": "config-film-workflow-v01-K07-image",
+      "fromNodeId": "text-film-workflow-v01-K07"
+    },
+    {
+      "id": "conn-film-workflow-v01-017",
+      "toNodeId": "config-film-workflow-v01-K07-image",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL"
+    },
+    {
+      "id": "conn-film-workflow-v01-018",
+      "toNodeId": "config-film-workflow-v01-K08-image",
+      "fromNodeId": "text-film-workflow-v01-K08"
+    },
+    {
+      "id": "conn-film-workflow-v01-019",
+      "toNodeId": "config-film-workflow-v01-K08-image",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL"
+    },
+    {
+      "id": "conn-film-workflow-v01-020",
+      "toNodeId": "config-film-workflow-v01-K08-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-021",
+      "toNodeId": "config-film-workflow-v01-K08-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-022",
+      "toNodeId": "config-film-workflow-v01-K08-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-023",
+      "toNodeId": "config-film-workflow-v01-K08-image",
+      "fromNodeId": "image-cEQZxmRh81W9uU8XVMBm4"
+    },
+    {
+      "id": "conn-film-workflow-v01-024",
+      "toNodeId": "config-film-workflow-v01-K09-image",
+      "fromNodeId": "text-film-workflow-v01-K09"
+    },
+    {
+      "id": "conn-film-workflow-v01-025",
+      "toNodeId": "config-film-workflow-v01-K09-image",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL"
+    },
+    {
+      "id": "conn-film-workflow-v01-026",
+      "toNodeId": "config-film-workflow-v01-K09-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-027",
+      "toNodeId": "config-film-workflow-v01-K09-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-028",
+      "toNodeId": "config-film-workflow-v01-K09-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-029",
+      "toNodeId": "config-film-workflow-v01-K09-image",
+      "fromNodeId": "image-H-qoZi2K9Pa8gbxUEP3z4"
+    },
+    {
+      "id": "conn-film-workflow-v01-030",
+      "toNodeId": "config-film-workflow-v01-K10-image",
+      "fromNodeId": "text-film-workflow-v01-K10"
+    },
+    {
+      "id": "conn-film-workflow-v01-031",
+      "toNodeId": "config-film-workflow-v01-K10-image",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL"
+    },
+    {
+      "id": "conn-film-workflow-v01-032",
+      "toNodeId": "config-film-workflow-v01-K11-image",
+      "fromNodeId": "text-film-workflow-v01-K11"
+    },
+    {
+      "id": "conn-film-workflow-v01-033",
+      "toNodeId": "config-film-workflow-v01-K11-image",
+      "fromNodeId": "image-Hm9qg4eRaUgCWheYKcAxk"
+    },
+    {
+      "id": "conn-film-workflow-v01-034",
+      "toNodeId": "config-film-workflow-v01-K11-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-035",
+      "toNodeId": "config-film-workflow-v01-K12-image",
+      "fromNodeId": "text-film-workflow-v01-K12"
+    },
+    {
+      "id": "conn-film-workflow-v01-036",
+      "toNodeId": "config-film-workflow-v01-K12-image",
+      "fromNodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ"
+    },
+    {
+      "id": "conn-film-workflow-v01-037",
+      "toNodeId": "config-film-workflow-v01-K12-image",
+      "fromNodeId": "image-Hm9qg4eRaUgCWheYKcAxk"
+    },
+    {
+      "id": "conn-film-workflow-v01-038",
+      "toNodeId": "config-film-workflow-v01-K12-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-039",
+      "toNodeId": "config-film-workflow-v01-K13-image",
+      "fromNodeId": "text-film-workflow-v01-K13"
+    },
+    {
+      "id": "conn-film-workflow-v01-040",
+      "toNodeId": "config-film-workflow-v01-K13-image",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf"
+    },
+    {
+      "id": "conn-film-workflow-v01-041",
+      "toNodeId": "config-film-workflow-v01-K14-image",
+      "fromNodeId": "text-film-workflow-v01-K14"
+    },
+    {
+      "id": "conn-film-workflow-v01-042",
+      "toNodeId": "config-film-workflow-v01-K14-image",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf"
+    },
+    {
+      "id": "conn-film-workflow-v01-043",
+      "toNodeId": "config-film-workflow-v01-K14-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-044",
+      "toNodeId": "config-film-workflow-v01-K14-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-045",
+      "toNodeId": "config-film-workflow-v01-K14-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-046",
+      "toNodeId": "config-film-workflow-v01-K15-image",
+      "fromNodeId": "text-film-workflow-v01-K15"
+    },
+    {
+      "id": "conn-film-workflow-v01-047",
+      "toNodeId": "config-film-workflow-v01-K15-image",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf"
+    },
+    {
+      "id": "conn-film-workflow-v01-048",
+      "toNodeId": "config-film-workflow-v01-K15-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-049",
+      "toNodeId": "config-film-workflow-v01-K15-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-050",
+      "toNodeId": "config-film-workflow-v01-K15-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-051",
+      "toNodeId": "config-film-workflow-v01-K16-image",
+      "fromNodeId": "text-film-workflow-v01-K16"
+    },
+    {
+      "id": "conn-film-workflow-v01-052",
+      "toNodeId": "config-film-workflow-v01-K16-image",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf"
+    },
+    {
+      "id": "conn-film-workflow-v01-053",
+      "toNodeId": "config-film-workflow-v01-K16-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-054",
+      "toNodeId": "config-film-workflow-v01-K16-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-055",
+      "toNodeId": "config-film-workflow-v01-K16-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-056",
+      "toNodeId": "config-film-workflow-v01-K17-image",
+      "fromNodeId": "text-film-workflow-v01-K17"
+    },
+    {
+      "id": "conn-film-workflow-v01-057",
+      "toNodeId": "config-film-workflow-v01-K17-image",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf"
+    },
+    {
+      "id": "conn-film-workflow-v01-058",
+      "toNodeId": "config-film-workflow-v01-K17-image",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L"
+    },
+    {
+      "id": "conn-film-workflow-v01-059",
+      "toNodeId": "config-film-workflow-v01-K17-image",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0"
+    },
+    {
+      "id": "conn-film-workflow-v01-060",
+      "toNodeId": "config-film-workflow-v01-K17-image",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi"
+    },
+    {
+      "id": "conn-film-workflow-v01-061",
+      "toNodeId": "config-film-workflow-v01-01-01-image",
+      "fromNodeId": "text-film-workflow-v01-01-01-image"
+    },
+    {
+      "id": "conn-film-workflow-v01-062",
+      "toNodeId": "config-film-workflow-v01-01-01-image",
+      "fromNodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ"
+    },
+    {
+      "id": "conn-film-workflow-v01-063",
+      "toNodeId": "config-film-workflow-v01-01-01-image",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf"
+    },
+    {
+      "id": "conn-film-workflow-v01-064",
+      "toNodeId": "config-film-workflow-v01-01-01-video",
+      "fromNodeId": "text-film-workflow-v01-01-01-video"
+    },
+    {
+      "id": "conn-film-workflow-v01-065",
+      "toNodeId": "config-film-workflow-v01-02-02-video",
+      "fromNodeId": "text-film-workflow-v01-02-02-video"
+    },
+    {
+      "id": "conn-film-workflow-v01-066",
+      "toNodeId": "config-film-workflow-v01-02-02-video",
+      "fromNodeId": "image-UveBHtZUAlonTR9P5spVV"
+    },
+    {
+      "id": "conn-film-workflow-v01-067",
+      "toNodeId": "config-film-workflow-v01-05-03-image",
+      "fromNodeId": "text-film-workflow-v01-05-03-image"
+    },
+    {
+      "id": "conn-film-workflow-v01-068",
+      "toNodeId": "config-film-workflow-v01-05-03-image",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL"
+    },
+    {
+      "id": "conn-film-workflow-v01-069",
+      "toNodeId": "config-film-workflow-v01-05-03-image",
+      "fromNodeId": "image-cEQZxmRh81W9uU8XVMBm4"
+    },
+    {
+      "id": "conn-film-workflow-v01-070",
+      "toNodeId": "config-film-workflow-v01-05-03-video",
+      "fromNodeId": "text-film-workflow-v01-05-03-video"
+    },
+    {
+      "id": "conn-realism-v04-K05",
+      "toNodeId": "image-6Q-o_9eq9iFot_1XaGEhR",
+      "fromNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "id": "conn-background-fixed-v08-K03",
+      "toNodeId": "image-U2wvrmmTpiqkeXHmwadZb",
+      "fromNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "id": "conn-background-fixed-v08-K04",
+      "toNodeId": "image-PIxsEiaPNbxJllhuyMM72",
+      "fromNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "id": "conn-classroom-v09-K07-result",
+      "toNodeId": "image-5zL_ArGI5IUVyua3fDBLK",
+      "fromNodeId": "config-film-workflow-v01-K07-image"
+    },
+    {
+      "id": "conn-classroom-v09-K08-result",
+      "toNodeId": "image-eDM6j-3ZMixaquSfHXkYp",
+      "fromNodeId": "config-film-workflow-v01-K08-image"
+    },
+    {
+      "id": "conn-classroom-v09-K09-result",
+      "toNodeId": "image-l6Ja16_CM_UouAoIDO09I",
+      "fromNodeId": "config-film-workflow-v01-K09-image"
+    },
+    {
+      "id": "nvKta2XWJszLRSIRVPUGq",
+      "toNodeId": "809SHrVFEDdZAwtDpJgQN",
+      "fromNodeId": "image-o0Khtj98haC-kmxyBpnOX"
+    },
+    {
+      "id": "conn-escape-v10-K11-result",
+      "toNodeId": "image-ofmEpTPoCdFvhWz_Y3eGp",
+      "fromNodeId": "config-film-workflow-v01-K11-image"
+    },
+    {
+      "id": "conn-aftermath-v11-K10-accepted-result",
+      "toNodeId": "image-o0Khtj98haC-kmxyBpnOX",
+      "fromNodeId": "config-film-workflow-v01-K10-image"
+    },
+    {
+      "id": "conn-aftermath-v11-K12-result",
+      "toNodeId": "image-JU1OV522crt74noW980rM",
+      "fromNodeId": "config-film-workflow-v01-K12-image"
+    },
+    {
+      "id": "conn-aftermath-v11-K13-result",
+      "toNodeId": "image-CFEvlMEPjJj3rNj6a3uWP",
+      "fromNodeId": "config-film-workflow-v01-K13-image"
+    },
+    {
+      "id": "conn-reunion-v12-K14A-result",
+      "toNodeId": "image-QCgFXTuXnks2_FSVOgzqz",
+      "fromNodeId": "config-film-workflow-v01-K14-image"
+    },
+    {
+      "id": "conn-reunion-v12-K14B-result",
+      "toNodeId": "image-ID0tJye_1iUk04i3qXA14",
+      "fromNodeId": "config-film-workflow-v01-K14-image"
+    },
+    {
+      "id": "conn-handhold-v13-K15-result",
+      "toNodeId": "image-grBam7fzzY_DC3ByRhqZD",
+      "fromNodeId": "config-film-workflow-v01-K15-image"
+    },
+    {
+      "id": "conn-return-v14-K16-result",
+      "fromNodeId": "config-film-workflow-v01-K16-image",
+      "toNodeId": "image-pKmbKXQUcHMCl8zL1bEA0"
+    }
+  ],
+  "activeChatId": null,
+  "chatSessions": [],
+  "showImageInfo": false,
+  "backgroundMode": "lines",
+  "creativeConversationId": "conversation-TcgU81pJjPjOfMF1w4rgu"
+}

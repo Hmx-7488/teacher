@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "rootReportedActualReopen": true,
+  "navigationPerformed": true,
+  "navigationPerformedAt": "2026-10-14T08:34:41.433Z",
+  "navigationMethod": "reload",
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "canonicalURL": "http://localhost:3002/canvas/canvas-WDJgOmkLjskTb1IL1TzNW",
+  "saveProofPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/completion-v25-server-save-observed.json",
+  "saveProofSHA256": "4390A86B9ADE857C4C59EB801C66CA3E7D2FF2DE32740AAEF5611A0349AFDBBD",
+  "readbackResultPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/completion-v25/native-sync/results/5d36cd8c-84c2-45b7-af85-5d20964cf7e4.json",
+  "readbackResultSHA256": "8B1AEEA953192D45157796BF582CB5B56529CAE70A256D79B9BBC9120BD412EF",
+  "finalArchivePath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/completion-v25/final-native-completion-v25.zip",
+  "finalArchiveSHA256": "F98CEF948E684E19C3ECA6AE5147B86C36D47CC380123F7120168FB57ABA0B0B",
+  "counts": {
+    "nodes": 254,
+    "connections": 196
+  }
+}

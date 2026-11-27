@@ -1,0 +1,50 @@
+{
+  "version": "firstframes-v24-root-visible-QA",
+  "reviewer": "/root",
+  "evidenceType": "root personally viewed images; observations communicated directly to manifest_sync_finalize_v24",
+  "recordedBy": "/root/manifest_sync_finalize_v24",
+  "humanApproval": false,
+  "scope": "This ledger records root's reported visual checks separately from original image calls. It does not invent saved tool results or user approval.",
+  "images": [
+    {
+      "shotId": "01-02",
+      "filename": "FF_01-02_v02.png",
+      "visualChecks": [
+        "root已亲自查看并选择修正版：本镜动作起态、身份参考、手部与手机状态可用于当前制作检查"
+      ],
+      "limitations": ["屏幕文字与后续点击动态仍须在出片验收中核对"]
+    },
+    {
+      "shotId": "03-01",
+      "filename": "FF_03-01_v01.png",
+      "visualChecks": [
+        "root已亲自查看：本镜动作起态、人物身份、手部关系、手机状态与原楼梯几何可用于当前制作检查"
+      ],
+      "limitations": ["为静态首帧制作核对，后续动态连戏仍须验收"]
+    },
+    {
+      "shotId": "03-04",
+      "filename": "FF_03-04_v01.png",
+      "visualChecks": [
+        "root已亲自查看：本镜动作起态、人物身份、手部关系、手机状态与原楼梯几何可用于当前制作检查"
+      ],
+      "limitations": ["为静态首帧制作核对，后续动态交手过程仍须验收"]
+    },
+    {
+      "shotId": "04-02",
+      "filename": "FF_04-02_v01.png",
+      "visualChecks": [
+        "root已亲自查看：本镜动作起态、人物身份、手部关系、手机状态与门外空间几何可用于当前制作检查"
+      ],
+      "limitations": ["为静态首帧制作核对，后续动态取手机与松手过程仍须验收"]
+    },
+    {
+      "shotId": "03-05",
+      "filename": "FF_03-05_v03.png",
+      "visualChecks": [
+        "root已亲自查看并选择v03：动作起态、人物身份、手部关系、手机状态和原楼梯几何可用于当前制作检查"
+      ],
+      "limitations": ["小美注视对象仍有静态判断歧义，必须在动态试片核对，不声称眼线已100%准确"]
+    }
+  ]
+}

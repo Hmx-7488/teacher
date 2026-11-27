@@ -1,0 +1,35 @@
+{
+  "version": "v11",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "userText": "可以，整体进度如何",
+  "scope": [
+    "K12",
+    "K13"
+  ],
+  "notIncluded": [
+    "K05",
+    "K11"
+  ],
+  "selectedAssets": [
+    {
+      "id": "K12",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K12_一楼门厅逃出_master_v01.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2202957,
+      "sha256": "F95AF7D039CCD34642C4414F886B20244CE91E5A450068AAB895B8F42C2E6512",
+      "status": "已确认"
+    },
+    {
+      "id": "K13",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K13_蚂蚁涌出砖缝_master_v01.png",
+      "width": 1619,
+      "height": 971,
+      "bytes": 2354885,
+      "sha256": "A648EBB508839C48552909297CBA6BAE24ACD429E71C20434CB881A9CA31AF98",
+      "status": "已确认"
+    }
+  ],
+  "pixelsChanged": false
+}

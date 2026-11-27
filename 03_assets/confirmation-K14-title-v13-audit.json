@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "K14Confirmed": true,
+  "K11Confirmed": false,
+  "K14ContentPreserved": true,
+  "titleCorrected": true,
+  "protectedOtherNodesUnchanged": 71,
+  "protectedEdgesUnchanged": 83,
+  "initialSHA256": "b2f2e2071a401d7dbdac98bc8c6685104bf015881c7f87cb4352d01804685531",
+  "snapshotSHA256": "04326c89c9e832e54ac38e262e7c60e4e2fee2f97a98556f2a189f00a1550de4",
+  "counts": {
+    "nodes": 72,
+    "connections": 83,
+    "images": 25,
+    "configs": 19,
+    "texts": 28,
+    "videos": 0,
+    "successImages": 24,
+    "reviewImages": 1
+  }
+}

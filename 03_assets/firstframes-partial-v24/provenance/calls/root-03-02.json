@@ -1,0 +1,10 @@
+{
+  "shotId": "03-02",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-81b4a2c2-b92f-458f-84a4-205107713d71.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_03-02_v01.png",
+  "prompt": "以所附照片为唯一底图，派生03-02刚要意外牵手之前的一瞬间。相机略靠近两位主角形成腰部以上侧面中近景，保留两人完整头部和中央两只手；男主本人右手靠近小美本人左手，两只手之间清楚留一两厘米空隙，尚未触碰，五指自然放松。男主继续望向左上方楼梯，小美目前目视前方、正常中性表情，没有低头或微笑。所有面孔、发型、校服、个人左右、身体朝上行方向、左上方小胖背面及右手唯一黑手机保持同一身份与状态；原背景的上行台阶、折返栏杆、窗口、灰绿墙和壁灯不改结构。三分法构图，真实皮肤布料与照明，一张宽幅16:9尽可能高清摄影剧照。",
+  "refs": [
+    "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_03-01_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate"
+}

@@ -1,0 +1,15 @@
+{
+  "shotId": "06-04",
+  "role": "first",
+  "prompt": "编辑输入K10，生成06-04专用起幅，单张横向近16:9写实电影照。保持原教室、所有人脸校服、夜窗黑板灯光、倒椅和桌沿原手机不变。右前景门口男主停住看教室，左手扶门框，右臂向室内半伸、右手完整清晰可见，刚拍过小胖肩膀尚未缩回；不要已经逃跑。小胖仍在原地面、小美弯腰扶他。老师与全班保持已回头的原笑脸，其中中间偏远处的一位学生臀部刚离椅准备起身，尚未走动。其他人座位不变。只改男主手臂起态和这一名学生轻微起身，其余保持输入原图。摄影机固定后门看室内，人物身体不翻转，双手解剖自然，无多余手，无新增角色，无字幕水印。",
+  "references": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K10_全班回头同笑_master_v01.png"
+  ],
+  "tool": "built-in imagegen",
+  "status": "failed_no_output",
+  "attempts": 1,
+  "error": "image generation failed: network error: error sending request",
+  "sourcePath": null,
+  "localPath": null,
+  "actualPromptAvailable": true
+}

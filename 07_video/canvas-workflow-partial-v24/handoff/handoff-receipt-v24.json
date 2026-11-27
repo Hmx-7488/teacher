@@ -1,0 +1,37 @@
+{
+  "pass": true,
+  "batchComplete": false,
+  "kind": "actual-focus-only-handoff",
+  "allNodesUnchanged": 252,
+  "allConnectionsUnchanged": 194,
+  "noGenerationRequested": true,
+  "missingFirstFrameShot": "06-04",
+  "K11Confirmed": false,
+  "files": [
+    {
+      "file": "focus-ops-v24.json",
+      "bytes": 349,
+      "sha256": "3f86df315e7216ca0035d33ee8b6f68f4bfd499ea9f81e1ecb844dcdbd99ffbe"
+    },
+    {
+      "file": "focus-audit-v24.json",
+      "bytes": 550,
+      "sha256": "7f3b81afa45df6175bd47f91a26b6d5f0ce506fb0d26108966830690bacc02a6"
+    },
+    {
+      "file": "focus-snapshot-v24.json",
+      "bytes": 324263,
+      "sha256": "8d160615824e8d0a427657fcafadab3e652bec46157693ff7196171dca319aa7"
+    },
+    {
+      "file": "focus-apply-result-v24.json",
+      "bytes": 339100,
+      "sha256": "23c94602eb5d09784dcdd5ceb29c6a41ecab289ee57e1a289978da42fca31ce6"
+    },
+    {
+      "file": "06-04-supplement-handoff-v24.jpg",
+      "bytes": 96869,
+      "sha256": "210647b3a62ae47357b4b5ffba59958f7fc6d470d89e5b94a7d8df9c01d8f297"
+    }
+  ]
+}

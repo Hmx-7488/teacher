@@ -1,0 +1,64 @@
+{
+  "pass": true,
+  "complete": true,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "baselineSHA256": "5ed638b53a8eed1cb6c1db2645a92eadbcf30728fec745294beb85dc1f0ec763",
+  "snapshotSHA256": "f7d00b3ca127f5833d737cce590d0f2d9d77361c6c7d5a04be8075d57df65349",
+  "counts": {
+    "nodes": 62,
+    "connections": 76,
+    "images": 18,
+    "configs": 19,
+    "texts": 25,
+    "videos": 0
+  },
+  "protectedNodesUnchanged": 58,
+  "protectedConnectionsUnchanged": 73,
+  "changedProtectedNodes": [],
+  "changedProtectedEdges": [],
+  "deletedNodeIds": [
+    "image-QRX8EttI8LGsYc-19Q37o",
+    "image-Op3ZDTt3aKk1uFIXllzpC",
+    "image-rOculKEZEAYUJ1XmRbdKU",
+    "text-keyframes-batch02-v03",
+    "image-vChyah9O7g1kAKTtbT2qJ",
+    "image-Wx-BMUs0ZXzFLQgJjulVw",
+    "text-realism-revision-v04",
+    "image-ehhM_bUYbJPYHkGoUVOP2",
+    "image-Bd9QlbTknrq9LkLolPxRC",
+    "text-stairs-local-v05",
+    "text-stairs-restored-v07",
+    "image-i11Al8VXuvapmlePn8GwZ",
+    "image-Qj7gqlJUadn5P_FLDtJkd"
+  ],
+  "deletedConnectionIds": [
+    "conn-keyframes-batch02-v03-K03-result",
+    "conn-keyframes-batch02-v03-K04-result",
+    "conn-keyframes-batch02-v03-K05-result",
+    "conn-realism-v04-K03",
+    "conn-realism-v04-K04",
+    "conn-stairs-local-v05-K03",
+    "conn-stairs-local-v05-K04",
+    "conn-stairs-restored-v07-K03",
+    "conn-stairs-restored-v07-K04"
+  ],
+  "addedNodeIds": [
+    "image-5zL_ArGI5IUVyua3fDBLK",
+    "image-eDM6j-3ZMixaquSfHXkYp",
+    "image-l6Ja16_CM_UouAoIDO09I",
+    "text-classroom-keyframes-v09"
+  ],
+  "addedConnectionIds": [
+    "conn-classroom-v09-K07-result",
+    "conn-classroom-v09-K08-result",
+    "conn-classroom-v09-K09-result"
+  ],
+  "plan": {
+    "newImages": {
+      "K09": "image-l6Ja16_CM_UouAoIDO09I",
+      "K07": "image-5zL_ArGI5IUVyua3fDBLK",
+      "K08": "image-eDM6j-3ZMixaquSfHXkYp"
+    },
+    "noteId": "text-classroom-keyframes-v09"
+  }
+}

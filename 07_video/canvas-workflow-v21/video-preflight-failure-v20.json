@@ -1,0 +1,44 @@
+{
+  "version": "v20",
+  "shotId": "02-02",
+  "requested": {
+    "model": "minimax-h3",
+    "size": "16:9",
+    "resolution": "1080P",
+    "seconds": 4,
+    "generateAudio": true,
+    "watermark": false,
+    "firstFrame": "K02_楼梯劝阻_master_v01.png"
+  },
+  "actual": {
+    "canvasSubmissionCount": 1,
+    "resultNodeId": "L-2uir9-QZFoD-ZQWFbXE",
+    "status": "error",
+    "error": "当前渠道无法读取站内参考素材，请联系管理员检查站点部署地址",
+    "httpStatus": 400,
+    "localVideoTaskId": null,
+    "upstreamTaskId": null,
+    "videoOutputCount": 0,
+    "actualFee": null
+  },
+  "evidence": {
+    "route": "/api/video-generation-tasks",
+    "logLatestLocalTime": "2026-10-13 20:28:07",
+    "preflightBeforeCreateTask": true,
+    "before": {
+      "nodes": 81,
+      "connections": 90
+    },
+    "after": {
+      "nodes": 82,
+      "connections": 91
+    },
+    "changedExistingNodes": [
+      "config-film-workflow-v01-02-02-video"
+    ],
+    "oldPngMediaPreserved": 28,
+    "newPngMedia": 0
+  },
+  "actualSubmittedPrompt": "夜间学校楼梯，一镜到底。完全沿用所选首帧中的四名高中生、脸、体型、校服、楼梯、栏杆、窗和灯光。戴眼镜的小胖在画面左侧台阶上，劝阻同学在中央平台，瘦高男主在右侧，小美在男主身旁。小胖的手机始终握在原来的右手。三人此时尚未牵手。\n摄影机固定在首帧机位，保持自然透视和四人可辨的构图，不推拉、不摇移、不切镜。画面左侧的台阶逐级通向左上方。三人每次抬脚都落在更高一级的台阶上，身体重心随之上升，脚底与台阶真实接触；不是下楼，不穿过栏杆。\n0 至 1.5 秒：小胖半侧回头对中央的同学自然说“看一眼就走。”，随后把目光转回上方楼梯，继续抬脚上一级台阶。手机仍在右手，衣料随身体转动轻微牵动。1.5 至 2.4 秒：男主迟疑半拍，目光跟向楼上，转身从同学身侧走向上行台阶。小美看向男主，准备跟上。2.4 至 4 秒：男主踏上更高的台阶，小美紧随其后；小胖始终在前，男主居中，小美在后，三人继续向左上方走。同学留在下方平台，目光追随他们，原抬起的手自然放低，不加入三人。\n保持首帧的冷白荧光灯、灰绿墙面和夜间窗景，人物面部可辨，衣料纹理稳定，表情自然克制，各自眨眼和呼吸有先后。全程保持同一四个人，不换脸、不增人，栏杆和台阶结构不变。\n仅小胖说“看一眼就走。”，只有他说话时口型随台词变化，其余三人不说话。保留与落脚对应的脚步声、轻微衣料声和室内环境底声，无配乐、旁白或字幕。\n\n【文本1】\n02-02｜4 秒\n机位：侧面中景，固定\n画面与动作：小胖绕过去；男主停一拍仍跟上，小美紧随。同学留在下方看他们。\n对白与声音：小胖：『看一眼就走。』脚步上行。\n来源：已确认分镜 v01（保留原文）。",
+  "next": "用户提供 H3 接入文档，图片支持data内联；正在核对最小适配修复，未再次生成。"
+}

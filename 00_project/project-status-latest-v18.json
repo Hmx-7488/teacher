@@ -1,0 +1,37 @@
+{
+  "stage": "07-acting",
+  "status": "11-04表演v01已确认",
+  "userText": "确认，下一步做什么",
+  "approvedActingShots": [
+    "11-04"
+  ],
+  "pendingMotherTasks": [
+    "K11"
+  ],
+  "K17Confirmed": true,
+  "nextSuggestedStage": "08-cinedance",
+  "nextScope": "11-04",
+  "nextStageExecuted": false,
+  "videoOutputs": 0,
+  "audioOutputs": 0,
+  "confirmationFile": "04_performance/acting-approval-v01-v17.json",
+  "canvasChangedThisTurn": true,
+  "lastAction": "TT生图配置尺寸修正，已保存并导出核验",
+  "lastActionUserText": "修正，需要什么信息跟我说",
+  "imageParameterCorrection": {
+    "size": "1536x864",
+    "requestedAspectRatio": "16:9",
+    "changedConfigurations": 16,
+    "qualityUnchanged": true,
+    "allOtherNodeFieldsUnchanged": true,
+    "mediaByteIdenticalCount": 27,
+    "videoConfigurationCount": 3,
+    "generationSubmitted": false,
+    "applicationCodeChanged": false,
+    "verificationFile": "03_assets/canvas-size-correction-v18-verification.json",
+    "mediaVerificationFile": "03_assets/canvas-size-media-verification-v18.json",
+    "savedCanvas": "03_assets/canvas-size-correction-v18.zip",
+    "sourcePixelGuarantee": false,
+    "modelParameterSync": "部分按模型能力档案联动，精确自定义尺寸未完整联动TT校验"
+  }
+}

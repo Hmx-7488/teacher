@@ -1,0 +1,97 @@
+{
+  "connections": 70,
+  "nodes": 53,
+  "zipSha256": "5F8791AEFD518F6436C67091B65860A8B652600C6CD7C0B2E0D66A50C5A31E38",
+  "zipPath": "C:\\Users\\21599\\Downloads\\20261012-030109-1db6f2fb.zip",
+  "images": [
+    {
+      "matches": true,
+      "sha256": "8D3C2EDC79A755986B0FBDC0B771D32F7E68B2AD301263193774BB59C753BED8",
+      "archiveBytes": 2049752,
+      "storageKey": "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+      "nodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "title": "CHR01_男主_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "311C89E1A3EFE802ADCA6BA20237C226DF30E8CF06337A7EDA8CC6C6DE7AC73C",
+      "archiveBytes": 2084478,
+      "storageKey": "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png",
+      "nodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "title": "CHR02_小美_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "F1A01EBDAFB1FEEC8EB63B5654003DAB64A5E5A4805D11541AB2F27AD828282E",
+      "archiveBytes": 2065244,
+      "storageKey": "permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png",
+      "nodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "title": "CHR03_小胖_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "7E739C8A841FBD62DFA515A76C7988E37B1345B0FC2DA7ED99F3320597B17649",
+      "archiveBytes": 2167786,
+      "storageKey": "permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png",
+      "nodeId": "image-cEQZxmRh81W9uU8XVMBm4",
+      "title": "CHR04_女老师_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "8D7876922B0BE0B214A2348C0DD9845A4D6CC3EFBE587EA27E6D66D65FFDDED5",
+      "archiveBytes": 2041585,
+      "storageKey": "permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png",
+      "nodeId": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "title": "ENV01_四楼走廊_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "245459FFDF71FABF42C23ED240AECD47C52CD5861F969A5A4608A36111936443",
+      "archiveBytes": 2108245,
+      "storageKey": "permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png",
+      "nodeId": "image-G1WtNKS9cJmwQY8A8DaRp",
+      "title": "ENV02_亡师教室_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "F215AF4CCAD701F92292CB6B331A3C1940F0F17478438207A888720BB8D59C4C",
+      "archiveBytes": 2171298,
+      "storageKey": "permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png",
+      "nodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "title": "ENV03_校门小卖部_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "C79FB35AAE3384C5576800221B407E49D6C9E2EE2E1467A7D4D75F31F589A575",
+      "archiveBytes": 2594144,
+      "storageKey": "permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png",
+      "nodeId": "image-H-qoZi2K9Pa8gbxUEP3z4",
+      "title": "PRP01_手机_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935",
+      "archiveBytes": 2175020,
+      "storageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+      "nodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "title": "K01_教学楼入口_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A",
+      "archiveBytes": 1978124,
+      "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+      "nodeId": "image-UveBHtZUAlonTR9P5spVV",
+      "title": "K02_楼梯劝阻_master_v01.png"
+    },
+    {
+      "matches": true,
+      "sha256": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE",
+      "archiveBytes": 2038021,
+      "storageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+      "nodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "title": "K06_正常课堂_master_v01.png"
+    }
+  ],
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW"
+}

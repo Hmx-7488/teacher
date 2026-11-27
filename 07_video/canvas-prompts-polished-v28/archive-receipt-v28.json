@@ -1,0 +1,410 @@
+{
+  "kind": "actual-prompt-polish-v28-production-archive",
+  "pass": true,
+  "productionWritesPerformed": true,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "evidenceReadAt": "2026-10-14T12:18:30.322Z",
+  "precedingStatusFile": "00_project/project-status-latest-prompt-fill-v26.json",
+  "precedingStatusSHA256": "28863A7B2D8B3FF1AF5B32E7C11B814B5E47AD87886525AAB56C74D6A98004AC",
+  "canonicalPromptFile": "03_assets/firstframes-completion-v25/video-prompts-reviewed-completion-v25.json",
+  "canonicalPromptFileSHA256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164",
+  "sourceSnapshotFileSHA256": "D3C911C76FE467C3D8BDE052C7AA691346E83525C91EC0BD34AF4E5A63D3C5E9",
+  "sourceGraphSHA256": "ddde620114cdc658f47212ceeb99fb690854edf4c6261a4756d4f81186d85df6",
+  "sourceArchiveSHA256": "B78048473885E7F94B26011DB04256205814B2CEE127AE688DF4469C2543086B",
+  "sourceArchiveHeader": {
+    "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+    "title": "亡师课堂｜角色与场景参考",
+    "imageSizePresent": false
+  },
+  "finalGraphSHA256": "264b12ed5d4c6aec6c062b8831b165ead632aa296ffc5fac6a69e560da41fc9d",
+  "finalArchiveSHA256": "15C8BA864DB36B7C13F19B1E51FDD4473D2F1FE479651C40C865E043D93E7956",
+  "finalArchiveHeader": {
+    "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+    "title": "亡师课堂｜角色与场景参考",
+    "imageSizePresent": false
+  },
+  "applyCallbackEvidence": {
+    "mode": "known-apply-callback-header-anomaly-with-independent-persistence-verification",
+    "requestId": "3f3ef4f8-ac70-4972-b6c6-0d4e274152a4",
+    "originalCallbackFileSHA256": "83DE1B5701BFE2ED12836100C3A44A4FDF80E6152B35CCCF8821C93F1C133AF0",
+    "originalCallbackError": "Actual apply callback failed protection: Project title and image-size setting are protected",
+    "originalCallbackBytesPreserved": true,
+    "headerProtectionPassed": false,
+    "observedCallbackHeader": {
+      "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+      "title": "未命名画布",
+      "imageSize": "1:1"
+    },
+    "expectedHeader": {
+      "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+      "title": "亡师课堂｜角色与场景参考",
+      "imageSize": "auto"
+    },
+    "applyGraphOnlyAudit": {
+      "pass": true,
+      "scope": "nodes-and-connections-only",
+      "headerProtectionPassed": false,
+      "originalCallbackErrorRetained": true,
+      "counts": {
+        "nodes": 256,
+        "connections": 147
+      },
+      "appliedTargetNodes": 105,
+      "updatedNodes": 105,
+      "protectedNodesUnchanged": 151,
+      "protectedEdgesUnchanged": 147,
+      "noGenerationRequested": true
+    },
+    "independentNativeReadHeader": {
+      "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+      "title": "亡师课堂｜角色与场景参考",
+      "imageSize": "auto"
+    },
+    "independentNativeReadAudit": {
+      "pass": true,
+      "syncComplete": true,
+      "counts": {
+        "nodes": 256,
+        "connections": 147,
+        "images": 78,
+        "texts": 98,
+        "configs": 73,
+        "videos": 7
+      },
+      "baselineSHA256": "9b87dd7b36bb55906a72001643acd3dc843e3d8a1877dbafdafb4a1e0502e3c7",
+      "snapshotSHA256": "ac630bbbd006f8e674a26f6d045ede6f4b06c5b2182016e20f02a7ef547439eb",
+      "planSHA256": "4dfb4187d7b7ef09fe0407676b647f4497da8ac444a2b680a3a302e0f4914aa6",
+      "promptFileSHA256": "E67EEF6A57DB746E3B089ED50846278F26C8CEFB53AC1B0861A05C663DBC345E",
+      "updatedNodes": 105,
+      "appliedTargetNodes": 105,
+      "updatedVideoConfigs": 52,
+      "updatedShotTexts": 52,
+      "indexContentAppended": true,
+      "protectedNodesUnchanged": 151,
+      "protectedEdgesUnchanged": 147,
+      "selectedFirstFrames": 47,
+      "selectedTailFrames": 1,
+      "K11Confirmed": false,
+      "blockedConfigIds": [
+        "workflow-v21-video-07-02",
+        "workflow-v21-video-08-01",
+        "workflow-v21-video-08-02",
+        "workflow-v21-video-08-03",
+        "workflow-v21-video-08-04"
+      ],
+      "allMediaAndVideoHistoryUnchanged": true,
+      "allConfigStatusesAndParametersUnchanged": true,
+      "noGenerationRequested": true
+    },
+    "finalNativeZIPHeader": {
+      "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+      "title": "亡师课堂｜角色与场景参考",
+      "imageSizePresent": false
+    },
+    "independentReadAndZIPVerified": true,
+    "hardReopenAndSaveProofRequiredAtArchive": true
+  },
+  "independentHardReopenAndSaveProofVerified": true,
+  "counts": {
+    "nodes": 256,
+    "connections": 147,
+    "updatedVideoConfigs": 52,
+    "updatedShotTexts": 52,
+    "updatedIndexNodes": 1,
+    "totalUpdatedNodes": 105,
+    "selectedFirstFrames": 47,
+    "selectedTailFrames": 1,
+    "mediaFiles": 78,
+    "videoNodes": 7,
+    "videoMediaFiles": 3
+  },
+  "noGenerationRequested": true,
+  "newVideoOutputs": 0,
+  "K11Confirmed": false,
+  "selectionPending": 5,
+  "dynamicAcceptancePending": true,
+  "overallProjectComplete": false,
+  "entries": [
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\source-native-read.json",
+      "destination": "07_video/canvas-prompts-polished-v28/source-native-read-v28.json",
+      "bytes": 480680,
+      "sha256": "D3C911C76FE467C3D8BDE052C7AA691346E83525C91EC0BD34AF4E5A63D3C5E9"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\source-native-v28.zip",
+      "destination": "07_video/canvas-prompts-polished-v28/source-native-v28.zip",
+      "bytes": 184106537,
+      "sha256": "B78048473885E7F94B26011DB04256205814B2CEE127AE688DF4469C2543086B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\native-sync\\policy.json",
+      "destination": "07_video/canvas-prompts-polished-v28/policy-v28.json",
+      "bytes": 312190,
+      "sha256": "4E17EA7F42FCAB0C5B99F3FF1FD01311665D72C8FF17B25419E73DCF8DDC74CB"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\native-sync\\sync-ops-polish-v28.json",
+      "destination": "07_video/canvas-prompts-polished-v28/ops-v28.json",
+      "bytes": 189425,
+      "sha256": "325D3410F3C1CE6DD81B33DD9AC9D785B022B3332E5C64EC6F01D59DB4CEE4EF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\native-sync\\registered-plan-v28.json",
+      "destination": "07_video/canvas-prompts-polished-v28/registered-plan-v28.json",
+      "bytes": 449905,
+      "sha256": "9191E375E85530BA0E21A710309611C158E27047D6423C1A306201F594290838"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\native-sync\\results\\3f3ef4f8-ac70-4972-b6c6-0d4e274152a4.json",
+      "destination": "07_video/canvas-prompts-polished-v28/apply-result-v28.json",
+      "bytes": 456904,
+      "sha256": "83DE1B5701BFE2ED12836100C3A44A4FDF80E6152B35CCCF8821C93F1C133AF0"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\native-sync\\results\\98b617d4-57b3-458d-91a6-3076fed663e8.json",
+      "destination": "07_video/canvas-prompts-polished-v28/hard-reopened-readback-v28.json",
+      "bytes": 456826,
+      "sha256": "6271A2A3D7100229BF6815D28887F5A676409976220142CB7DB74231907BB009"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\server-save-observed.json",
+      "destination": "07_video/canvas-prompts-polished-v28/server-save200-v28.json",
+      "bytes": 320,
+      "sha256": "0F1D8F72728A393E3BE564C84B0D0F639F25B378589BF0CB06D5AD784E38B01B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\hard-reopen-proof.json",
+      "destination": "07_video/canvas-prompts-polished-v28/actual-hard-reopen-proof-v28.json",
+      "bytes": 634,
+      "sha256": "FC0057D14DBE9B50B35BC28458EB112A05635294C1B8F6F5696E6BAC0833A616"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\canvas-prompts-polished-v28.zip",
+      "destination": "07_video/canvas-prompts-polished-v28/canvas-prompts-polished-v28.zip",
+      "bytes": 184082683,
+      "sha256": "15C8BA864DB36B7C13F19B1E51FDD4473D2F1FE479651C40C865E043D93E7956"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\polish-v28\\prompt-editor-v28.jpg",
+      "destination": "07_video/canvas-prompts-polished-v28/prompt-editor-v28.jpg",
+      "bytes": 76109,
+      "sha256": "D4874F15C71018F2A81B409129BF55289206C99EB05E92960C128BADFA01854F"
+    },
+    {
+      "kind": "content",
+      "destination": "06_prompts/video-prompts-polished-v28.json",
+      "bytes": 124374,
+      "sha256": "E67EEF6A57DB746E3B089ED50846278F26C8CEFB53AC1B0861A05C663DBC345E"
+    },
+    {
+      "kind": "content",
+      "destination": "06_prompts/cinedance-polished-v28.md",
+      "bytes": 79935,
+      "sha256": "D5F50F446CE4943563335457DC83CB1546B3A57CE6C7CEB7E6CD6564011286CD"
+    },
+    {
+      "kind": "content",
+      "destination": "06_prompts/creative-review-v28.json",
+      "bytes": 26339,
+      "sha256": "A59A273844D0850DD8C6C6B1AB124004A5C842AA3C1DBB0B77F21BCE7D830444"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-polished-v28/verification-v28.json",
+      "bytes": 44803,
+      "sha256": "1A35C39005D8044BE043EC680350214C22D80EC8B76C535EBDC8F1F3BAFA8EFC"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-polished-v28/source-project-v28.json",
+      "bytes": 466471,
+      "sha256": "58FA7BB8F0D40E1C84FDF470FA18CACDC3A4CF9A987DD9CDCA8D86125C0DB111"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-polished-v28/final-project-v28.json",
+      "bytes": 442617,
+      "sha256": "6ACDDF5E70DFC7AD01A6D43C3DAEE92674CAC6E077FE4166E575E45B60E38455"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-polished-v28/canonical-prompts-v25-reference.json",
+      "bytes": 111220,
+      "sha256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-polished-v28/preceding-status-full-v26.json",
+      "bytes": 11024,
+      "sha256": "28863A7B2D8B3FF1AF5B32E7C11B814B5E47AD87886525AAB56C74D6A98004AC"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/status-prompt-polish-v28.json",
+      "bytes": 9880,
+      "sha256": "BD0419A02483577AA2C9BF25367F74CA5AAB58671F40CDE667C9822A23E97430"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/project-status-before-prompt-polish-v28.md",
+      "bytes": 22260,
+      "sha256": "26793C1DBDD6C5B018E16719DF85E150E04205811BE8723C0C390F902F8DAEA7"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/project-status.md",
+      "bytes": 23114,
+      "sha256": "729E57B3F81AB0C06A4F2AF7F0F35D2B7174C5FEDE5C8B555E81BED51BE3A499",
+      "mutable": true,
+      "expectedBeforeSHA256": "26793C1DBDD6C5B018E16719DF85E150E04205811BE8723C0C390F902F8DAEA7"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/routing-before-prompt-polish-v28.md",
+      "bytes": 14689,
+      "sha256": "6CEB0A00744002C8CB84E27B425D18357093F3498A7329BFA6404085257C8858"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/routing.md",
+      "bytes": 15543,
+      "sha256": "67B05C83D526F58D5A62A9DC72E1AF8A927FF27B6D668342A9F49365E81F2368",
+      "mutable": true,
+      "expectedBeforeSHA256": "6CEB0A00744002C8CB84E27B425D18357093F3498A7329BFA6404085257C8858"
+    }
+  ],
+  "readback": [
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/source-native-read-v28.json",
+      "bytes": 480680,
+      "sha256": "D3C911C76FE467C3D8BDE052C7AA691346E83525C91EC0BD34AF4E5A63D3C5E9"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/source-native-v28.zip",
+      "bytes": 184106537,
+      "sha256": "B78048473885E7F94B26011DB04256205814B2CEE127AE688DF4469C2543086B"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/policy-v28.json",
+      "bytes": 312190,
+      "sha256": "4E17EA7F42FCAB0C5B99F3FF1FD01311665D72C8FF17B25419E73DCF8DDC74CB"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/ops-v28.json",
+      "bytes": 189425,
+      "sha256": "325D3410F3C1CE6DD81B33DD9AC9D785B022B3332E5C64EC6F01D59DB4CEE4EF"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/registered-plan-v28.json",
+      "bytes": 449905,
+      "sha256": "9191E375E85530BA0E21A710309611C158E27047D6423C1A306201F594290838"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/apply-result-v28.json",
+      "bytes": 456904,
+      "sha256": "83DE1B5701BFE2ED12836100C3A44A4FDF80E6152B35CCCF8821C93F1C133AF0"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/hard-reopened-readback-v28.json",
+      "bytes": 456826,
+      "sha256": "6271A2A3D7100229BF6815D28887F5A676409976220142CB7DB74231907BB009"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/server-save200-v28.json",
+      "bytes": 320,
+      "sha256": "0F1D8F72728A393E3BE564C84B0D0F639F25B378589BF0CB06D5AD784E38B01B"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/actual-hard-reopen-proof-v28.json",
+      "bytes": 634,
+      "sha256": "FC0057D14DBE9B50B35BC28458EB112A05635294C1B8F6F5696E6BAC0833A616"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/canvas-prompts-polished-v28.zip",
+      "bytes": 184082683,
+      "sha256": "15C8BA864DB36B7C13F19B1E51FDD4473D2F1FE479651C40C865E043D93E7956"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/prompt-editor-v28.jpg",
+      "bytes": 76109,
+      "sha256": "D4874F15C71018F2A81B409129BF55289206C99EB05E92960C128BADFA01854F"
+    },
+    {
+      "destination": "06_prompts/video-prompts-polished-v28.json",
+      "bytes": 124374,
+      "sha256": "E67EEF6A57DB746E3B089ED50846278F26C8CEFB53AC1B0861A05C663DBC345E"
+    },
+    {
+      "destination": "06_prompts/cinedance-polished-v28.md",
+      "bytes": 79935,
+      "sha256": "D5F50F446CE4943563335457DC83CB1546B3A57CE6C7CEB7E6CD6564011286CD"
+    },
+    {
+      "destination": "06_prompts/creative-review-v28.json",
+      "bytes": 26339,
+      "sha256": "A59A273844D0850DD8C6C6B1AB124004A5C842AA3C1DBB0B77F21BCE7D830444"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/verification-v28.json",
+      "bytes": 44803,
+      "sha256": "1A35C39005D8044BE043EC680350214C22D80EC8B76C535EBDC8F1F3BAFA8EFC"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/source-project-v28.json",
+      "bytes": 466471,
+      "sha256": "58FA7BB8F0D40E1C84FDF470FA18CACDC3A4CF9A987DD9CDCA8D86125C0DB111"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/final-project-v28.json",
+      "bytes": 442617,
+      "sha256": "6ACDDF5E70DFC7AD01A6D43C3DAEE92674CAC6E077FE4166E575E45B60E38455"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/canonical-prompts-v25-reference.json",
+      "bytes": 111220,
+      "sha256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164"
+    },
+    {
+      "destination": "07_video/canvas-prompts-polished-v28/preceding-status-full-v26.json",
+      "bytes": 11024,
+      "sha256": "28863A7B2D8B3FF1AF5B32E7C11B814B5E47AD87886525AAB56C74D6A98004AC"
+    },
+    {
+      "destination": "00_project/status-prompt-polish-v28.json",
+      "bytes": 9880,
+      "sha256": "BD0419A02483577AA2C9BF25367F74CA5AAB58671F40CDE667C9822A23E97430"
+    },
+    {
+      "destination": "00_project/history/project-status-before-prompt-polish-v28.md",
+      "bytes": 22260,
+      "sha256": "26793C1DBDD6C5B018E16719DF85E150E04205811BE8723C0C390F902F8DAEA7"
+    },
+    {
+      "destination": "00_project/project-status.md",
+      "bytes": 23114,
+      "sha256": "729E57B3F81AB0C06A4F2AF7F0F35D2B7174C5FEDE5C8B555E81BED51BE3A499"
+    },
+    {
+      "destination": "00_project/history/routing-before-prompt-polish-v28.md",
+      "bytes": 14689,
+      "sha256": "6CEB0A00744002C8CB84E27B425D18357093F3498A7329BFA6404085257C8858"
+    },
+    {
+      "destination": "00_project/routing.md",
+      "bytes": 15543,
+      "sha256": "67B05C83D526F58D5A62A9DC72E1AF8A927FF27B6D668342A9F49365E81F2368"
+    }
+  ]
+}

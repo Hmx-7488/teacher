@@ -1,0 +1,9 @@
+{
+  "phase": "restore-v24",
+  "status": 200,
+  "observedAt": "2026-10-14T07:03:08.469Z",
+  "startOffset": 357389,
+  "endOffset": 362489,
+  "line": " PATCH /api/canvas/projects/canvas-WDJgOmkLjskTb1IL1TzNW 200 in 55ms (next.js: 11ms, proxy.ts: 5ms, application-code: 39ms)",
+  "notice": "HTTP save acknowledgment only; final remote reload/graph proof is still required."
+}

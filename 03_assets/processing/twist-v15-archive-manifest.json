@@ -1,0 +1,113 @@
+{
+  "version": "v15",
+  "archivedAt": "2026-10-13T07:43:02.663Z",
+  "actualUiExportVerified": true,
+  "connectionNonceExcluded": true,
+  "files": [
+    {
+      "file": "03_assets/canvas-twist-v15.json",
+      "bytes": 78764,
+      "sha256": "C1B14E0A02941788B0CCC476DAA5CA2464EE160854CD8999AD89073C8E8147A3"
+    },
+    {
+      "file": "03_assets/canvas-twist-v15-verification.json",
+      "bytes": 20509,
+      "sha256": "22E954EE268144CBAC9BD9B54D8FD195018B3C986144AB835ECF4891D0A77336"
+    },
+    {
+      "file": "03_assets/canvas-twist-v15-audit.json",
+      "bytes": 954,
+      "sha256": "4AF1678B30BDE611DDD55CA1BB51839E5F093D47D24E8577E0AC1B716625663E"
+    },
+    {
+      "file": "03_assets/canvas-twist-v15-snapshot.json",
+      "bytes": 78599,
+      "sha256": "0FD1D31764808901FC6AAF7DA909B98CD58C917EBB98864DAEF96F3A4A53379C"
+    },
+    {
+      "file": "03_assets/canvas-twist-v15.png",
+      "bytes": 87208,
+      "sha256": "B5F63D6E4165EB9685CCBB1536C518C3C721C66CF2C33EB69E9CB792BD485072"
+    },
+    {
+      "file": "03_assets/confirmation-K16-v15-audit.json",
+      "bytes": 491,
+      "sha256": "B59F1EDAB2234A72BD25E617D7D8369B09AC080177621DD343A757C58812DD63"
+    },
+    {
+      "file": "03_assets/confirm-K16-v15-ops.json",
+      "bytes": 783,
+      "sha256": "47A095A25956BE0923131947D221BF4F1A7EF90D38322129251AAD32FB4C4BF9"
+    },
+    {
+      "file": "03_assets/layout-twist-v15-ops.json",
+      "bytes": 1779,
+      "sha256": "CCAA97E97FE623A476A883D48CC848CDF98730AF64E30D9E1C5C8BB55D50529F"
+    },
+    {
+      "file": "00_project/history/canvas-before-K16-confirmation-v15.json",
+      "bytes": 76822,
+      "sha256": "C7667EAAF5350ED4ED88B6BA9DA555CECA447E2B6D9ABCBBE0F9D5D6C56C0D27"
+    },
+    {
+      "file": "00_project/history/canvas-before-twist-v15.json",
+      "bytes": 76676,
+      "sha256": "0F4B6A8BDED6AF09F97EDA9D5BFC9758476DCAF6484F4D5C89575B49DC7C4A95"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/bridge-helper.mjs",
+      "bytes": 14788,
+      "sha256": "A8AB784E790EF07B28DB6324D83AD040D2FFCF909EF02C99B273795BB0C91249"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/core.mjs",
+      "bytes": 9963,
+      "sha256": "FCBE8304D11C4CBD22D86B7AB5C9EB032D6ECE020A290EED98A28384373BCCE7"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/policy.json",
+      "bytes": 18909,
+      "sha256": "C65618840EA52CC02343CF661C588A09BA0D0C62C34838EC8C22B3DD5825C96F"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/policy-frozen-v15.json",
+      "bytes": 19524,
+      "sha256": "5305B505129077891286C8A1F950CB936C3065B91DBFABA7E0F26087F46B6991"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/verify-twist-v15.mjs",
+      "bytes": 8051,
+      "sha256": "D9A9EB8A7B711E9F161FE0AB363B6C6234D6C8CF0B7EB0E7A4644AC494FE19F7"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/verification-spec-v15.json",
+      "bytes": 489,
+      "sha256": "82C3595A2297E32EBF5E1DA529081255B80B834ED6FF029416AB77462F727C5A"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/prepare-layout-v15.mjs",
+      "bytes": 1780,
+      "sha256": "AC69362729AA085B0F7A1102632B7533919057428759F776A1215041A7B40856"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/plan.json",
+      "bytes": 105,
+      "sha256": "4BFBD6864A48E76CC0597854C1B545693286548B9CEFA3C59F94334710AB9117"
+    },
+    {
+      "file": "03_assets/processing/twist-v15-tools/README.md",
+      "bytes": 2236,
+      "sha256": "D1A3B6CFF8F89FB8FA56B51155E435B73B1EE27F7C0409F484D8E7D75868E9D0"
+    },
+    {
+      "file": "03_assets/canvas-twist-v15.zip",
+      "bytes": 60726317,
+      "sha256": "2EAE257A17F73518509A4ADCA2F8CC690E8D4AB79F5B642FBDBA3C174F7000F8"
+    },
+    {
+      "file": "03_assets/images/K17_转头异常终态_master_v01.png",
+      "bytes": 2015235,
+      "sha256": "F9DC8761384CB898E1CD695C86C656CC0B617D193396E4C433A71CD37862A7E4"
+    }
+  ]
+}

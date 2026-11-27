@@ -1,0 +1,46 @@
+{
+  "stage": "06-assets",
+  "version": "v14",
+  "status": "K16静态母图待人工确认",
+  "K15Confirmed": true,
+  "K11Confirmed": false,
+  "productionCounts": {
+    "plannedMotherTasks": 17,
+    "motherTasksWithImages": 16,
+    "approvedMotherTasks": 14,
+    "pendingMotherTasks": [
+      "K11",
+      "K16"
+    ],
+    "unmadeMotherTasks": [
+      "K17"
+    ],
+    "currentSelectedKeyframePngFiles": 17,
+    "videoOutputs": 0
+  },
+  "canvasVerification": {
+    "pass": true,
+    "verifiedAt": "2026-10-13T05:56:53.913Z",
+    "exportZip": "03_assets/canvas-return-v14.zip",
+    "proofScreenshot": "03_assets/canvas-return-v14.png",
+    "report": "03_assets/canvas-return-v14-verification.json",
+    "exactMediaHashes": 26,
+    "liveGraphMatchesExport": true,
+    "counts": {
+      "nodes": 76,
+      "connections": 85,
+      "images": 27,
+      "configs": 19,
+      "texts": 30,
+      "videos": 0,
+      "successImages": 26,
+      "reviewImages": 1
+    },
+    "protectedNodesUnchanged": 74,
+    "protectedEdgesUnchanged": 84,
+    "K15Confirmed": true,
+    "K11Confirmed": false,
+    "assetsStageComplete": false
+  },
+  "historyPreserved": true
+}

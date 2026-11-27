@@ -1,0 +1,131 @@
+{
+  "files": [
+    {
+      "bytes": 62473607,
+      "sha256": "F5425B0F4BB87FAA29CCC96507F07C0812162344553247A015D35B2BFD72EF0B",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\canvas-workflow-v21.zip",
+      "source": "C:\\Users\\21599\\Downloads\\20261013-222426-1db6f2fb.zip"
+    },
+    {
+      "bytes": 154923,
+      "sha256": "B58D51AA9663C789F298CE9DB8DB71D99CCBC39B10AD95850D17920B5A41B158",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\shot-workflow-plan-v21.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-video-test-v20\\shot-workflow-plan-v21.json"
+    },
+    {
+      "bytes": 20527,
+      "sha256": "50550283099E10EF5D2B65375CE284B6FFFF771EC49D4FC6BC714BD2DF1395F3",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\workflow-v21-shot-index.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\workflow-v21-shot-index.json"
+    },
+    {
+      "bytes": 6329,
+      "sha256": "BA0BCC8C0F50A5B069AFBBB13820A69600989E553121D488534E478B3C09A2B1",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\canvas-workflow-v21-audit.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\canvas-workflow-v21-audit.json"
+    },
+    {
+      "bytes": 20110,
+      "sha256": "2D940FDAF939076073CBC42525E9767E23EFDC3F267AF9117D6589CC26B33007",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\canvas-workflow-v21-verification.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\canvas-workflow-v21-verification.json"
+    },
+    {
+      "bytes": 278252,
+      "sha256": "D14D5F36973803902C7649D3933BA14B007B6A72B3F642BB0A4BB104847BE912",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\canvas-workflow-v21-project.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\canvas-workflow-v21-project.json"
+    },
+    {
+      "bytes": 278088,
+      "sha256": "FB5A114891DD00E65163FE2B858A4A535F0568D223551B0DCA0BE58CEA44F09D",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\canvas-workflow-v21-snapshot.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\canvas-workflow-v21-snapshot.json"
+    },
+    {
+      "bytes": 191803,
+      "sha256": "6125D2EDB6EE702618511B94DFF7EB7CEA2607E6F2BAE85D97181FD55A3AC73D",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\workflow-v21-ops.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\workflow-v21-ops.json"
+    },
+    {
+      "bytes": 3257,
+      "sha256": "92B7B083149A46C1ED29FBB56EEDF7F44740DC45A923CF1F0126CA2C2AF790B5",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\native-media-proof-v21.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\native-media-proof-v21.json"
+    },
+    {
+      "bytes": 47723,
+      "sha256": "5FB08519E8CF70CBDFD9C7CF8C9B512A5C588FC61AA86CD4DB144E335585B127",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\canvas-workflow-k02-v21.png",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\canvas-workflow-k02-v21.png"
+    },
+    {
+      "bytes": 94172,
+      "sha256": "8FA89ED033B5E45AC427DD216874C18C197CB751681F1AD383B6544A90D7B39C",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\baseline-live-v21.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\baseline-live-v21.json"
+    },
+    {
+      "bytes": 4211,
+      "sha256": "379E370E7E0F7C6CB95D2077EA9A930FAB60178814444AEC5199D1EE8B458A9F",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\baseline-audit-v21.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\baseline-audit-v21.json"
+    },
+    {
+      "bytes": 370115,
+      "sha256": "3B83E80566068AA4958D5989415583B897B754DD9E8537D6A2D5ADD3639B5521",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\registered-plan-v21.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-canvas-workflow-v21\\registered-plan-v21.json"
+    },
+    {
+      "bytes": 3170,
+      "sha256": "33289D46C8717BC5845CCD017400027A0004E7AF926F704DD48C9E328BDEEA87",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\video-preflight-failure-v20.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-video-test-v20\\video-preflight-failure-v20.json"
+    },
+    {
+      "bytes": 2340,
+      "sha256": "CADF0E8E1B94B1C2CFAFAB7AF6D0F1F53B08126670B12EBC776F2DF918220A47",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\video-test-v20-request.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-video-test-v20\\video-test-v20-request.json"
+    },
+    {
+      "bytes": 1785,
+      "sha256": "2475867E8CDB0012DE55B3AF8F483F03B0B67CBBE0CDE3F6606DA1BC64B055B3",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\h3-reference-inline-fix-v20.json",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-video-test-v20\\h3-reference-inline-fix-v20.json"
+    },
+    {
+      "bytes": 64572,
+      "sha256": "E8B05DFC35B1B39D31C3F0C1F140954804287B866C67ACB20BFC06B1E15EA8C9",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\canvas-video-preflight-v20.png",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-video-test-v20\\canvas-video-preflight-v20.png"
+    },
+    {
+      "bytes": 69298,
+      "sha256": "C4E63697958FC083680C51A1E1D20340CA0B0F4AE78517140E2C8FC9C28F6A29",
+      "target": "E:\\develop\\AIGC\\亡师课堂\\07_video\\canvas-workflow-v21\\h3-reference-rule-persisted-v20.png",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-video-test-v20\\h3-reference-rule-persisted-v20.png"
+    }
+  ],
+  "originalEdgesRetained": 91,
+  "connections": 149,
+  "mediaHashesRetained": 28,
+  "originalStatusV19Retained": {
+    "path": "E:\\develop\\AIGC\\亡师课堂\\00_project\\project-status-latest-v19.json",
+    "sha256": "56732278F41DB4010A0CE1A1F0E52F35E546626FF6227042417618639A371568"
+  },
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "connectionNonceExcluded": true,
+  "version": "v21",
+  "originalNodesRetained": 83,
+  "nodes": 200,
+  "historicalMarkdownSavedBeforeAppend": true,
+  "kind": "actual-native-canvas-preparation-archive",
+  "successfulVideoOutputs": 0,
+  "machineStatus": {
+    "sha256": "E3001A6BD2A99DD60A1EA1CB8F6F127D87E0F22DDABCA6C4E0515B52E86D1519",
+    "target": "E:\\develop\\AIGC\\亡师课堂\\00_project\\project-status-latest-v21.json"
+  }
+}

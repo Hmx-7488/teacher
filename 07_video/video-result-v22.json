@@ -1,0 +1,21 @@
+{
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "shotId": "02-02",
+  "model": "minimax-h3",
+  "requested": {"resolution": "2K", "ratio": "16:9", "duration": 4, "firstFrame": "K02_楼梯劝阻_master_v01.png"},
+  "userSubmittedPaidGeneration": true,
+  "actualCanvasCreateStatusCode": 200,
+  "generatedVideoNodeId": "JxPjxaBI9y0kyagffh7jV",
+  "correctedVideoNodeId": "video-_Bk5INxq9R-9PYfQZAUq2",
+  "result": "success",
+  "actualVideoOutputsGenerated": 1,
+  "actualChargeAmount": null,
+  "raw": {"file": "02-02_K02_2K_raw_v01.mp4", "width": 2560, "height": 1440, "sampleAspectRatio": "63:64", "displayAspectRatio": "7:4", "fps": 24, "durationSeconds": 4.458333, "bytes": 8155148, "audio": {"codec": "aac", "sampleRate": 32000, "channels": 2}},
+  "standard16x9": {"file": "02-02_K02_2K_16x9_v01.mp4", "width": 2560, "height": 1440, "sampleAspectRatio": "1:1", "displayAspectRatio": "16:9", "durationSeconds": 4.458333, "bytes": 8154509, "reencoded": false, "cropped": false, "decodedVideoAndAudioRowsCompared": 246, "decodedVideoAndAudioIdentical": true, "rawOriginalPreserved": true},
+  "visualReview": {"sampleTimesSeconds": [0, 1, 2, 3, 4], "threeStudentsAscend": true, "warningStudentRemainsOnLanding": true, "noObviousIdentityOrBackgroundChangeInSamples": true, "phoneRightHandVisibleInFirstTwoSamples": true, "phoneLaterOccluded": true, "dialogueNotVerifiedByFrameReview": true, "userApprovalPending": true},
+  "priorFailures": [{"nodeId": "F3TXZ3qs03AaF12cSxaip", "stage": "local-reference-preflight", "message": "当前渠道无法读取站内参考素材，请联系管理员检查站点部署地址"}, {"nodeId": "lZfTMxT1o5PZwhe4k2-X9", "stage": "provider-route-rejection", "message": "无可用渠道分组：当前参数组合暂无支持的渠道分组（该渠道不支持首帧 / 首尾帧），请调整后重试"}],
+  "providerSources": ["https://akc.kk0606.com/api/pricing?model=206", "https://akc.kk0606.com/apidoc#model/minimax-h3"],
+  "providerCapabilityFinding": "正常线路中MC-H3特价提供1080P但明确不支持首帧/首尾帧；其他正常线路提供768P和2K，1080P不支持。2K首帧试片实际生成成功。",
+  "otherShotsNotGenerated": true,
+  "K11StillPending": true
+}

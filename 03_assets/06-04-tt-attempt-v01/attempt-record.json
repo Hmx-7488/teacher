@@ -1,0 +1,44 @@
+{
+  "kind": "actual-VOZEB-TT-image-attempt",
+  "version": "06-04-tt-attempt-v01",
+  "observedAt": "2026-10-14T07:52:06.925Z",
+  "shotId": "06-04",
+  "humanSubmitted": true,
+  "localTaskId": "fef3bff1-e32d-4308-9cd7-bf46fcb9873b",
+  "resultNodeId": "eGcRaALMaGT8bzDcVjsjE",
+  "status": "needs_review",
+  "upstreamTaskId": null,
+  "upstreamTaskIdKnown": false,
+  "providerAccepted": "unknown",
+  "providerBilling": "unknown",
+  "outputImage": null,
+  "videoFirstFrameSelected": false,
+  "params": {
+    "model": "tt-image-2",
+    "size": "1920x1088",
+    "quality": "high",
+    "count": 1,
+    "generationType": "edit",
+    "references": [
+      "permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png"
+    ]
+  },
+  "evidence": {
+    "httpSubmit": "POST /api/ai/system/own-zhihu-openai/images/edits 502 in 70s (next.js: 8.3s, proxy.ts: 28ms, application-code: 61s)",
+    "proxyError": "System API proxy request failed fetch failed",
+    "httpRecover": "POST /api/image-tasks/fef3bff1-e32d-4308-9cd7-bf46fcb9873b 409 in 72ms (next.js: 20ms, proxy.ts: 6ms, application-code: 45ms)",
+    "visibleRecoverMessage": "原任务没有保存上游任务 ID，无法安全追回结果"
+  },
+  "agentActions": {
+    "newGenerationSubmitted": false,
+    "existingTaskRecoveryChecks": 1
+  },
+  "projectState": {
+    "selectedFirstFrames": 46,
+    "totalShots": 52,
+    "K11Confirmed": false,
+    "batchComplete": false,
+    "newVideoOutputs": 0
+  },
+  "nextStep": "核对中转站本次调用记录是否受理、扣费及已有任务编号/结果；未核清前不重新提交。"
+}

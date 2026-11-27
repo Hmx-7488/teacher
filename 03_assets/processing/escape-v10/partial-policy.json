@@ -1,0 +1,377 @@
+{
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "referenceFile": "E:/develop/AIGC/VOZEB/.tmp-film-escape/designated-v09.json",
+  "referenceNodeIds": [
+    "image-7zy37CGE6VQJoAeJbTk7L",
+    "image-d2iVM0dbO9BIpNo-U4gH0",
+    "image-d9KrIBHWeVLaV8nCikGNi",
+    "image-cEQZxmRh81W9uU8XVMBm4",
+    "image-Hm9qg4eRaUgCWheYKcAxk",
+    "image-G1WtNKS9cJmwQY8A8DaRp",
+    "image-tFGd1LegTupCOaPk6-Laf",
+    "image-H-qoZi2K9Pa8gbxUEP3z4",
+    "text-JfR_MPGNV1HXLmApnTtUa",
+    "image-8Y9LPfxOD0tkjJd_XlDbZ",
+    "image-UveBHtZUAlonTR9P5spVV",
+    "image-AduMtLfgd2iD7YbSeM3gL",
+    "text-lb9mjPMXyNE18MH-lJhz-",
+    "text-film-workflow-v01-guide",
+    "text-film-workflow-v01-K03",
+    "config-film-workflow-v01-K03-image",
+    "text-film-workflow-v01-K04",
+    "config-film-workflow-v01-K04-image",
+    "text-film-workflow-v01-K05",
+    "config-film-workflow-v01-K05-image",
+    "text-film-workflow-v01-K07",
+    "config-film-workflow-v01-K07-image",
+    "text-film-workflow-v01-K08",
+    "config-film-workflow-v01-K08-image",
+    "text-film-workflow-v01-K09",
+    "config-film-workflow-v01-K09-image",
+    "text-film-workflow-v01-K10",
+    "config-film-workflow-v01-K10-image",
+    "text-film-workflow-v01-K11",
+    "config-film-workflow-v01-K11-image",
+    "text-film-workflow-v01-K12",
+    "config-film-workflow-v01-K12-image",
+    "text-film-workflow-v01-K13",
+    "config-film-workflow-v01-K13-image",
+    "text-film-workflow-v01-K14",
+    "config-film-workflow-v01-K14-image",
+    "text-film-workflow-v01-K15",
+    "config-film-workflow-v01-K15-image",
+    "text-film-workflow-v01-K16",
+    "config-film-workflow-v01-K16-image",
+    "text-film-workflow-v01-K17",
+    "config-film-workflow-v01-K17-image",
+    "text-film-workflow-v01-01-01-video",
+    "text-film-workflow-v01-01-01-image",
+    "config-film-workflow-v01-01-01-image",
+    "config-film-workflow-v01-01-01-video",
+    "text-film-workflow-v01-02-02-video",
+    "text-film-workflow-v01-02-02-ready",
+    "config-film-workflow-v01-02-02-video",
+    "text-film-workflow-v01-05-03-video",
+    "text-film-workflow-v01-05-03-image",
+    "config-film-workflow-v01-05-03-image",
+    "config-film-workflow-v01-05-03-video",
+    "image-6Q-o_9eq9iFot_1XaGEhR",
+    "image-EA4ttbdWalhfbQNXB_TTy",
+    "image-U2wvrmmTpiqkeXHmwadZb",
+    "image-PIxsEiaPNbxJllhuyMM72",
+    "text-background-fixed-v08",
+    "image-5zL_ArGI5IUVyua3fDBLK",
+    "image-eDM6j-3ZMixaquSfHXkYp",
+    "image-l6Ja16_CM_UouAoIDO09I",
+    "text-classroom-keyframes-v09"
+  ],
+  "referenceConnectionIds": [
+    "conn-film-workflow-v01-001",
+    "conn-film-workflow-v01-002",
+    "conn-film-workflow-v01-003",
+    "conn-film-workflow-v01-004",
+    "conn-film-workflow-v01-005",
+    "conn-film-workflow-v01-006",
+    "conn-film-workflow-v01-007",
+    "conn-film-workflow-v01-008",
+    "conn-film-workflow-v01-009",
+    "conn-film-workflow-v01-010",
+    "conn-film-workflow-v01-011",
+    "conn-film-workflow-v01-012",
+    "conn-film-workflow-v01-013",
+    "conn-film-workflow-v01-014",
+    "conn-film-workflow-v01-015",
+    "conn-film-workflow-v01-016",
+    "conn-film-workflow-v01-017",
+    "conn-film-workflow-v01-018",
+    "conn-film-workflow-v01-019",
+    "conn-film-workflow-v01-020",
+    "conn-film-workflow-v01-021",
+    "conn-film-workflow-v01-022",
+    "conn-film-workflow-v01-023",
+    "conn-film-workflow-v01-024",
+    "conn-film-workflow-v01-025",
+    "conn-film-workflow-v01-026",
+    "conn-film-workflow-v01-027",
+    "conn-film-workflow-v01-028",
+    "conn-film-workflow-v01-029",
+    "conn-film-workflow-v01-030",
+    "conn-film-workflow-v01-031",
+    "conn-film-workflow-v01-032",
+    "conn-film-workflow-v01-033",
+    "conn-film-workflow-v01-034",
+    "conn-film-workflow-v01-035",
+    "conn-film-workflow-v01-036",
+    "conn-film-workflow-v01-037",
+    "conn-film-workflow-v01-038",
+    "conn-film-workflow-v01-039",
+    "conn-film-workflow-v01-040",
+    "conn-film-workflow-v01-041",
+    "conn-film-workflow-v01-042",
+    "conn-film-workflow-v01-043",
+    "conn-film-workflow-v01-044",
+    "conn-film-workflow-v01-045",
+    "conn-film-workflow-v01-046",
+    "conn-film-workflow-v01-047",
+    "conn-film-workflow-v01-048",
+    "conn-film-workflow-v01-049",
+    "conn-film-workflow-v01-050",
+    "conn-film-workflow-v01-051",
+    "conn-film-workflow-v01-052",
+    "conn-film-workflow-v01-053",
+    "conn-film-workflow-v01-054",
+    "conn-film-workflow-v01-055",
+    "conn-film-workflow-v01-056",
+    "conn-film-workflow-v01-057",
+    "conn-film-workflow-v01-058",
+    "conn-film-workflow-v01-059",
+    "conn-film-workflow-v01-060",
+    "conn-film-workflow-v01-061",
+    "conn-film-workflow-v01-062",
+    "conn-film-workflow-v01-063",
+    "conn-film-workflow-v01-064",
+    "conn-film-workflow-v01-065",
+    "conn-film-workflow-v01-066",
+    "conn-film-workflow-v01-067",
+    "conn-film-workflow-v01-068",
+    "conn-film-workflow-v01-069",
+    "conn-film-workflow-v01-070",
+    "conn-realism-v04-K05",
+    "conn-background-fixed-v08-K03",
+    "conn-background-fixed-v08-K04",
+    "conn-classroom-v09-K07-result",
+    "conn-classroom-v09-K08-result",
+    "conn-classroom-v09-K09-result"
+  ],
+  "referenceImages": [
+    {
+      "id": "image-7zy37CGE6VQJoAeJbTk7L",
+      "title": "CHR01_男主_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png"
+    },
+    {
+      "id": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "title": "CHR02_小美_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png"
+    },
+    {
+      "id": "image-d9KrIBHWeVLaV8nCikGNi",
+      "title": "CHR03_小胖_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png"
+    },
+    {
+      "id": "image-cEQZxmRh81W9uU8XVMBm4",
+      "title": "CHR04_女老师_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png"
+    },
+    {
+      "id": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "title": "ENV01_四楼走廊_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png"
+    },
+    {
+      "id": "image-G1WtNKS9cJmwQY8A8DaRp",
+      "title": "ENV02_亡师教室_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png"
+    },
+    {
+      "id": "image-tFGd1LegTupCOaPk6-Laf",
+      "title": "ENV03_校门小卖部_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png"
+    },
+    {
+      "id": "image-H-qoZi2K9Pa8gbxUEP3z4",
+      "title": "PRP01_手机_master_v01.png",
+      "storageKey": "permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png"
+    },
+    {
+      "id": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "title": "K01_教学楼入口_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png"
+    },
+    {
+      "id": "image-UveBHtZUAlonTR9P5spVV",
+      "title": "K02_楼梯劝阻_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png"
+    },
+    {
+      "id": "image-AduMtLfgd2iD7YbSeM3gL",
+      "title": "K06_正常课堂_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png"
+    },
+    {
+      "id": "image-6Q-o_9eq9iFot_1XaGEhR",
+      "title": "K05_教室门外窥课_master_v02.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png"
+    },
+    {
+      "id": "image-EA4ttbdWalhfbQNXB_TTy",
+      "title": "ENV04_折返楼梯_用户背景_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-172912-cb76caa9-354c-438a-ad61-34ce8203236e.png"
+    },
+    {
+      "id": "image-U2wvrmmTpiqkeXHmwadZb",
+      "title": "K03_初次牵手_master_v04.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png"
+    },
+    {
+      "id": "image-PIxsEiaPNbxJllhuyMM72",
+      "title": "K04_三人牵手链_master_v05.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png"
+    },
+    {
+      "id": "image-5zL_ArGI5IUVyua3fDBLK",
+      "title": "K07_同步停笔_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-200930-9fbde5ff-166f-45a9-bd89-2fe898b3a790.png"
+    },
+    {
+      "id": "image-eDM6j-3ZMixaquSfHXkYp",
+      "title": "K08_小胖失神与老师逼近_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-201048-a48e909c-02b3-471f-85cd-8a549bba9d04.png"
+    },
+    {
+      "id": "image-l6Ja16_CM_UouAoIDO09I",
+      "title": "K09_倒椅后扶人_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-201152-4f493530-0767-4425-90fc-2c0d37f6b787.png"
+    }
+  ],
+  "expectedBaseline": {
+    "nodes": 62,
+    "connections": 76,
+    "images": 18,
+    "configs": 19,
+    "texts": 25,
+    "videos": 0
+  },
+  "expectedComplete": {
+    "nodes": 65,
+    "connections": 78,
+    "images": 20,
+    "configs": 19,
+    "texts": 26,
+    "videos": 0
+  },
+  "newSources": {
+    "K11": "config-film-workflow-v01-K11-image"
+  },
+  "defaultNewNoteId": "text-classroom-escape-v10-partial",
+  "approval": {
+    "noteId": "text-classroom-keyframes-v09",
+    "title": "教室异常关键帧 v09 · 已确认",
+    "content": "教室异常关键帧 v09 · 已确认\n用户确认：2026-10-12「确认，继续下一步」。本次确认范围仅 K07/K08/K09。\n从左到右：K07 同步停笔｜K08 小胖失神与老师逼近｜K09 倒椅后扶人\n沿用同一教室、最后一排和后门；手机始终留在原桌沿，学生尚未回头鬼笑。\n三张内置工具实际 PNG 已上传并关联对应制作配置。静态关键帧已确认；两轮同步与逃离动作后续制作。\n此前清理9张旧图副本、4条旧说明及16个本地弃稿；已确认素材与合成人物源图保留。尚无视频输出。"
+  },
+  "partial": true,
+  "resumeBaselineFile": "E:/develop/AIGC/VOZEB/.tmp-film-escape/confirmed-baseline-live.json",
+  "resumeApprovalFile": "E:/develop/AIGC/VOZEB/.tmp-film-escape/approval-baseline-live.json",
+  "resumeBaselineSHA256": "5db525cf27e6bbecd85b57b24feb033039cd7e3afa4874045e77fd0644a0a871",
+  "capturedStateFile": "E:/develop/AIGC/亡师课堂/00_project/history/canvas-K10-vozeb-after-status-check-v10.json",
+  "capturedNodeIds": {
+    "K11": "image-ofmEpTPoCdFvhWz_Y3eGp",
+    "raw": "image-o0Khtj98haC-kmxyBpnOX",
+    "pending": "809SHrVFEDdZAwtDpJgQN"
+  },
+  "capturedNodes": [
+    {
+      "id": "image-ofmEpTPoCdFvhWz_Y3eGp",
+      "type": "image",
+      "title": "K11_四楼电梯等待_master_v01.png",
+      "position": {
+        "x": 3952.727272727272,
+        "y": 6716.363636363636
+      },
+      "width": 640,
+      "height": 640,
+      "metadata": {
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-213548-730a0ced-18bf-4e0a-985d-47add5fb306e.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-213548-730a0ced-18bf-4e0a-985d-47add5fb306e.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-213548-730a0ced-18bf-4e0a-985d-47add5fb306e.png",
+        "status": "success",
+        "naturalWidth": 1024,
+        "naturalHeight": 1024,
+        "bytes": 1859436,
+        "mimeType": "image/png"
+      }
+    },
+    {
+      "id": "image-o0Khtj98haC-kmxyBpnOX",
+      "type": "image",
+      "title": "K10_编辑输入_弃用初稿.png",
+      "position": {
+        "x": 3952.727272727272,
+        "y": 6856.363636363636
+      },
+      "width": 640,
+      "height": 360,
+      "metadata": {
+        "content": "/api/reference-assets/permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png",
+        "status": "success",
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "bytes": 2114395,
+        "mimeType": "image/png",
+        "size": "16:9",
+        "sizeLocked": true
+      }
+    },
+    {
+      "id": "809SHrVFEDdZAwtDpJgQN",
+      "type": "image",
+      "title": "局部修改这张全班回头剧照中的普通学生，三分法构图。\n【更改】让每",
+      "position": {
+        "x": 4388.727272727272,
+        "y": 6856.363636363636
+      },
+      "width": 340,
+      "height": 240,
+      "metadata": {
+        "prompt": "局部修改这张全班回头剧照中的普通学生，三分法构图。\n【更改】让每个普通学生有不同的真人面孔。原先相似的四名男生分别改为：中左宽额头细眉；老师右后方椭圆脸短平头；中央远排高颧骨长鼻窄脸；右远排方下颌浓眉短寸头。左侧两名女生分别是圆脸细眼和长脸宽眼，保持各自原发型。其他可见学生也保持各自独立的脸。所有普通学生的嘴角僵硬地同幅度上扬，紧闭的唇停成不自然的微笑，眼睛冷冷盯着后门，眼周不带笑意，像脸上的笑被固定住，五官仍符合真人解剖。头肩回转角度保持。\n【精确保留】男主、小美、小胖、女老师的整个人像与表情、手机和倒椅、其他所有背景、桌位、构图和照明。只改普通学生的脸与诡异微笑。",
+        "sourcePrompt": "局部修改这张全班回头剧照中的普通学生，三分法构图。\n【更改】让每个普通学生有不同的真人面孔。原先相似的四名男生分别改为：中左宽额头细眉；老师右后方椭圆脸短平头；中央远排高颧骨长鼻窄脸；右远排方下颌浓眉短寸头。左侧两名女生分别是圆脸细眼和长脸宽眼，保持各自原发型。其他可见学生也保持各自独立的脸。所有普通学生的嘴角僵硬地同幅度上扬，紧闭的唇停成不自然的微笑，眼睛冷冷盯着后门，眼周不带笑意，像脸上的笑被固定住，五官仍符合真人解剖。头肩回转角度保持。\n【精确保留】男主、小美、小胖、女老师的整个人像与表情、手机和倒椅、其他所有背景、桌位、构图和照明。只改普通学生的脸与诡异微笑。",
+        "status": "needs_review",
+        "isBatchRoot": false,
+        "batchUsesReferenceImages": true,
+        "generationType": "edit",
+        "model": "tt-image-2",
+        "size": "16:9",
+        "quality": "auto",
+        "count": 1,
+        "references": [
+          "permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png"
+        ],
+        "imageTask": {
+          "id": "a0ec4490-1800-48c0-aef6-768b804a837c",
+          "kind": "edit",
+          "model": "tt-image-2"
+        },
+        "errorDetails": "上游提交结果不确定，未取得可查询的任务 ID；为避免重复生成和扣费，系统已停止自动重试。"
+      }
+    }
+  ],
+  "capturedEdges": [
+    {
+      "id": "nvKta2XWJszLRSIRVPUGq",
+      "fromNodeId": "image-o0Khtj98haC-kmxyBpnOX",
+      "toNodeId": "809SHrVFEDdZAwtDpJgQN"
+    }
+  ],
+  "expectedPartial": {
+    "nodes": 66,
+    "connections": 78,
+    "images": 21,
+    "configs": 19,
+    "texts": 26,
+    "videos": 0,
+    "successfulImageNodes": 20,
+    "needsReviewImageNodes": 1
+  },
+  "note": {
+    "id": "text-classroom-escape-v10-partial",
+    "title": "逃离段关键帧 v10 · 部分完成",
+    "content": "逃离段关键帧 v10 · 部分完成\nK11 四楼电梯等待：内置工具实际 PNG 已上传，待人工确认。\nK10 全班回头同笑：尚无合格母图。内置局部编辑连续网络失败；VOZEB 单图编辑已提交一次。\n检查状态后仍 needs_review：上游提交结果不确定，未取得可查询任务 ID；系统停止自动重试，以避免重复生成和扣费。\n右侧弃用输入与待核查任务仅用于排查，未加入成片母图。K07/K08/K09 已确认；原工作流保持，无视频输出。"
+  },
+  "K11Natural": {
+    "width": 1536,
+    "height": 1024
+  }
+}

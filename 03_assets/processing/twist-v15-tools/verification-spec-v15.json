@@ -1,0 +1,22 @@
+{
+  "images": {
+    "K17": {
+      "id": "image-KgWryDUCYZ71ZWT7kB9gV",
+      "title": "K17_转头异常终态_master_v01.png",
+      "sha256": "F9DC8761384CB898E1CD695C86C656CC0B617D193396E4C433A71CD37862A7E4",
+      "naturalWidth": 1619,
+      "naturalHeight": 971,
+      "width": 960,
+      "height": 575.762816553428,
+      "x": 3200,
+      "y": 12400
+    }
+  },
+  "note": {
+    "id": "text-twist-keyframe-v15",
+    "x": 3200,
+    "y": 12100,
+    "width": 960,
+    "height": 280
+  }
+}

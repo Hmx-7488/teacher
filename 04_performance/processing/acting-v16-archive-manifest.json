@@ -1,0 +1,124 @@
+{
+  "version": "v16",
+  "professionalVersion": "acting-v01",
+  "archivedAt": "2026-10-13T09:00:27.297Z",
+  "actualUiExportVerified": true,
+  "connectionNonceExcluded": true,
+  "files": [
+    {
+      "file": "04_performance/canvas-acting-v16.json",
+      "bytes": 82556,
+      "sha256": "97DE8ABC042B13311774CF46CB131D1B6C0BFA7FF16779282CDF98CF0FDD42A4"
+    },
+    {
+      "file": "04_performance/canvas-acting-v16-verification.json",
+      "bytes": 31382,
+      "sha256": "1FF6266088344E676586F1E10C0AEBE515AB3E8111E38E7D32F42C3163525500"
+    },
+    {
+      "file": "04_performance/canvas-acting-v16-audit.json",
+      "bytes": 2128,
+      "sha256": "502CF6716970B3E9286C4FBB96BBA26267A828D9D00B9E6DE64257A98D04885B"
+    },
+    {
+      "file": "04_performance/canvas-acting-v16-snapshot.json",
+      "bytes": 82389,
+      "sha256": "9D5909271A9CB398DFBBA53694C2074C84214BA19C6A72C61CEA63C04A63AF53"
+    },
+    {
+      "file": "04_performance/canvas-acting-v16.png",
+      "bytes": 83805,
+      "sha256": "9355D23D9E1FE73EF99C961F57673D551B62922425B2673A10F8140BD04837B4"
+    },
+    {
+      "file": "04_performance/canvas-acting-v16-drift.json",
+      "bytes": 7618,
+      "sha256": "36C8E611C13DDF3D1259B05602BFBBB49E76653AFA04F7728258EFC4FE47E6A4"
+    },
+    {
+      "file": "04_performance/confirmation-K17-v16-audit.json",
+      "bytes": 559,
+      "sha256": "E3960BC230EC5ACA3DB35EDDD57A4973EFC84F11D15C2765054E6BE988E3EF18"
+    },
+    {
+      "file": "04_performance/confirm-K17-v16-ops.json",
+      "bytes": 808,
+      "sha256": "5D694738C565CC7D44D1CAD98D7C1D0255240A89605517942C9B4F3F6FE7F435"
+    },
+    {
+      "file": "04_performance/layout-acting-v16-ops.json",
+      "bytes": 1829,
+      "sha256": "BD6A4C00D9EAD1CC41EE51D7804AA05C74D94C676AE4B7B4EB4C435A1E15F368"
+    },
+    {
+      "file": "04_performance/processing/acting-note-v16.json",
+      "bytes": 938,
+      "sha256": "33ED84C8EC0BD58C7175CB27CD6A5E99B14B3AD01DA247945512DAEF13403981"
+    },
+    {
+      "file": "00_project/history/canvas-existing-drift-v16.json",
+      "bytes": 81020,
+      "sha256": "45DDE0F42D194FBEEAEE01F9B1E442258F0D78404782E96EB54666B7B88C947D"
+    },
+    {
+      "file": "00_project/history/canvas-before-K17-confirmation-v16.json",
+      "bytes": 81020,
+      "sha256": "45DDE0F42D194FBEEAEE01F9B1E442258F0D78404782E96EB54666B7B88C947D"
+    },
+    {
+      "file": "00_project/history/canvas-before-acting-v16.json",
+      "bytes": 80931,
+      "sha256": "648A0830DABFDBC6DE54B98264CC1F4F6960619CC7672D3C00B25658B2E37B3B"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/bridge-helper.mjs",
+      "bytes": 15983,
+      "sha256": "732D2D32F8D875E4E36A03AFC0E38576BD5E4CA160A8F2C01A42BB50B13ACA00"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/core.mjs",
+      "bytes": 14514,
+      "sha256": "94A5CC26BEA823D1F931739C5260876654957D384F96AC74D783F3BFC5C33241"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/policy.json",
+      "bytes": 20056,
+      "sha256": "754FB330E2305E8D06FF70967B45296204E475F072BB74A5C89C53414743FDF4"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/policy-frozen-v16.json",
+      "bytes": 20696,
+      "sha256": "C13FCC4F4D71D4DCA79019EB81A6F5E0DB16589252676CE22AB4C47FF691E51D"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/verify-acting-v16.mjs",
+      "bytes": 10042,
+      "sha256": "51F2BEEEB6EED6F77D896E5A9441CD82277C6A8D02BE5BFC0FB8D6A28FAEBE1F"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/verification-spec-v16.json",
+      "bytes": 122,
+      "sha256": "E26270194D716B65F13C07C22193C04B97D7F596D31EF825C4699702147553CA"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/prepare-layout-v16.mjs",
+      "bytes": 1202,
+      "sha256": "76909067F15DDCB5B79A9FF5EBE3F003E17EA1FAC4D031BC1E8045CB1E18FCBB"
+    },
+    {
+      "file": "04_performance/processing/acting-v16-tools/plan.json",
+      "bytes": 1113,
+      "sha256": "59380618F707782FAE7F31E6CFE39ECEFC9BB1A0E86C37408B39DDD23E91C01C"
+    },
+    {
+      "file": "04_performance/canvas-acting-v16.zip",
+      "bytes": 60730481,
+      "sha256": "38C84DE2AEF99116D85721C9DBE70F1F9CFC6182819DE1D4C7E0C4AAB2D03831"
+    },
+    {
+      "file": "04_performance/acting-v01.md",
+      "bytes": 4979,
+      "sha256": "19664705A0D23EDBC9E8398DB4B9E3DAE56E03280EDD16BE1BE9D2AC128C3335"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "pass": true,
+  "files": [
+    {
+      "file": "00_project/project-status.md",
+      "originalBytes": 10420,
+      "currentBytes": 12098,
+      "originalSHA256": "01D11C762AD5925C2F7CE698E973330AF94756DEEC1312CD4EFA3C491FC34E8F",
+      "originalFullTextPreserved": true
+    },
+    {
+      "file": "00_project/routing.md",
+      "originalBytes": 3481,
+      "currentBytes": 5245,
+      "originalSHA256": "F32A912A8B771D680F1824920AB6319FBF1E4A1DC37C0A0BCCCC7FC9013530D4",
+      "originalFullTextPreserved": true
+    },
+    {
+      "file": "03_assets/assets-v14.md",
+      "originalBytes": 4847,
+      "currentBytes": 5221,
+      "originalSHA256": "002C3F29C0D9A073485A4FC47B4AB343EA9FA3CA71EE7DFDC09D96F962A36D32",
+      "originalFullTextPreserved": true
+    }
+  ],
+  "historicalV14GenerationRecordUnchanged": true,
+  "changes": "append-only control documents; confirmation saved separately"
+}

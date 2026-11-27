@@ -1,0 +1,254 @@
+{
+  "kind": "actual-prompt-fill-v26-production-archive",
+  "pass": true,
+  "productionWritesPerformed": true,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "evidenceReadAt": "2026-10-14T09:07:05.722Z",
+  "precedingReceiptSHA256": "2D24E773FD4592467252EB3EC09944A82D1603F9DF405000134FFACA6B0A53CB",
+  "precedingStatusSHA256": "A4BF6F17D5E9DFB3D8775D4FF81A20D13ABD26C4BE0904DCE2C22F45154A21FC",
+  "canonicalPromptFile": "03_assets/firstframes-completion-v25/video-prompts-reviewed-completion-v25.json",
+  "canonicalPromptFileSHA256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164",
+  "counts": {
+    "nodes": 254,
+    "connections": 144,
+    "filledVideoConfigs": 52,
+    "retainedShotTexts": 52,
+    "removedDuplicateTextEdges": 52,
+    "selectedFirstFrames": 47,
+    "selectedTailFrames": 1,
+    "mediaFiles": 78
+  },
+  "finalArchiveSHA256": "685167E86B8F7E8288D4EAE43F0BF585293A69D385E72F475EC19BF003D66DD2",
+  "noGenerationRequested": true,
+  "newVideoOutputs": 0,
+  "K11Confirmed": false,
+  "selectionPending": 5,
+  "overallProjectComplete": false,
+  "entries": [
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\bootstrap\\results\\d612fc8a-0d51-4de1-9f2d-74e240151405.json",
+      "destination": "07_video/canvas-prompts-filled-v26/frozen-source-native-read-v26.json",
+      "bytes": 347645,
+      "sha256": "C4FA47ADE973A10883EEC9869CA217174FCD4BDC37A27CE3D59AE2D8DF1963B6"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\policy.json",
+      "destination": "07_video/canvas-prompts-filled-v26/policy-v26.json",
+      "bytes": 192704,
+      "sha256": "9D209710913B8E62413B13FA7347C5A0D481D2A229727337FEA0E4FB90EC5AC2"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\sync-ops-prompt-fill-v26.json",
+      "destination": "07_video/canvas-prompts-filled-v26/ops-v26.json",
+      "bytes": 142935,
+      "sha256": "2C4FDCACBAC2D6D343DBD233FB1CA2FF40CA9BBE4D273DDE8CEF546214F7F78F"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\registered-plan-v26.json",
+      "destination": "07_video/canvas-prompts-filled-v26/registered-plan-v26.json",
+      "bytes": 354804,
+      "sha256": "C9D3B0F214ECEE0097053B51AE346717DE78C6B56FC518AAD40315B3466CDEA7"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\results\\34618318-2e37-4ce8-bef6-1dea517564b0.json",
+      "destination": "07_video/canvas-prompts-filled-v26/apply-result-v26.json",
+      "bytes": 472421,
+      "sha256": "C12E4A1340D7D99A9C52D0280BD5AFF1D81B0E65B22DE4CDE2F4E38B3C016BBB"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\results\\76f3c9ff-c14e-45d8-aba8-447787ca2bef.json",
+      "destination": "07_video/canvas-prompts-filled-v26/hard-reopened-readback-v26.json",
+      "bytes": 469306,
+      "sha256": "3A0CBFD6B51C7B21A5EDDFC4153DDAB028A419E2D295B6FB69DD09C2C38C6B66"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\server-save-observed.json",
+      "destination": "07_video/canvas-prompts-filled-v26/server-save200-v26.json",
+      "bytes": 402,
+      "sha256": "17ED145869DF57757AC9182865A672BBABE810CDD5DF7C31D7DB673173BC4F4F"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\hard-reopen-proof.json",
+      "destination": "07_video/canvas-prompts-filled-v26/actual-hard-reopen-proof-v26.json",
+      "bytes": 634,
+      "sha256": "3F28871BD834AF8FD1D0F96A043951A65549094E7F311FE6C2B5FDA65A01A173"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\final-native-v26.zip",
+      "destination": "07_video/canvas-prompts-filled-v26/canvas-prompts-filled-v26.zip",
+      "bytes": 177945379,
+      "sha256": "685167E86B8F7E8288D4EAE43F0BF585293A69D385E72F475EC19BF003D66DD2"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\prompt-fill-v26\\prompts-filled-editor-v26.jpg",
+      "destination": "07_video/canvas-prompts-filled-v26/prompt-editor-v26.jpg",
+      "bytes": 95830,
+      "sha256": "2EA60BDC4B04FCF27A87B64C9EC6800B836DD35DA2D07A15D87F2D59172FA9A5"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-filled-v26/verification-v26.json",
+      "bytes": 27948,
+      "sha256": "68FF195716920B48472CE0B1E48EAB4101E70A29C8D48439ACA3EFDE640D563D"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-filled-v26/source-project-v26.json",
+      "bytes": 333056,
+      "sha256": "4C73B9FCFACF7584618F7E892E7787466F0098B47F93BFB042787F49CA417345"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-filled-v26/final-project-v26.json",
+      "bytes": 455437,
+      "sha256": "6F801D22CF88E5E9FA9722B385852BDB9DFDF87DEDBF445E0B56918C34B9AFCF"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-prompts-filled-v26/canonical-prompts-reference-v26.json",
+      "bytes": 111220,
+      "sha256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/project-status-latest-prompt-fill-v26.json",
+      "bytes": 11024,
+      "sha256": "28863A7B2D8B3FF1AF5B32E7C11B814B5E47AD87886525AAB56C74D6A98004AC"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/project-status-before-prompt-fill-v26.md",
+      "bytes": 21552,
+      "sha256": "DAB8970EBC15A3AB5CF61A528B153854CEF84FF5FF77CE90A383827339DA9AE7"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/project-status.md",
+      "bytes": 22260,
+      "sha256": "26793C1DBDD6C5B018E16719DF85E150E04205811BE8723C0C390F902F8DAEA7",
+      "mutable": true,
+      "expectedBeforeSHA256": "DAB8970EBC15A3AB5CF61A528B153854CEF84FF5FF77CE90A383827339DA9AE7"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/routing-before-prompt-fill-v26.md",
+      "bytes": 13981,
+      "sha256": "7ADFF064F6D2C8B6C5725043C9FD0336D5F21E4AE5671A30104C9C96271968CE"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/routing.md",
+      "bytes": 14689,
+      "sha256": "6CEB0A00744002C8CB84E27B425D18357093F3498A7329BFA6404085257C8858",
+      "mutable": true,
+      "expectedBeforeSHA256": "7ADFF064F6D2C8B6C5725043C9FD0336D5F21E4AE5671A30104C9C96271968CE"
+    }
+  ],
+  "readback": [
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/frozen-source-native-read-v26.json",
+      "bytes": 347645,
+      "sha256": "C4FA47ADE973A10883EEC9869CA217174FCD4BDC37A27CE3D59AE2D8DF1963B6"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/policy-v26.json",
+      "bytes": 192704,
+      "sha256": "9D209710913B8E62413B13FA7347C5A0D481D2A229727337FEA0E4FB90EC5AC2"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/ops-v26.json",
+      "bytes": 142935,
+      "sha256": "2C4FDCACBAC2D6D343DBD233FB1CA2FF40CA9BBE4D273DDE8CEF546214F7F78F"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/registered-plan-v26.json",
+      "bytes": 354804,
+      "sha256": "C9D3B0F214ECEE0097053B51AE346717DE78C6B56FC518AAD40315B3466CDEA7"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/apply-result-v26.json",
+      "bytes": 472421,
+      "sha256": "C12E4A1340D7D99A9C52D0280BD5AFF1D81B0E65B22DE4CDE2F4E38B3C016BBB"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/hard-reopened-readback-v26.json",
+      "bytes": 469306,
+      "sha256": "3A0CBFD6B51C7B21A5EDDFC4153DDAB028A419E2D295B6FB69DD09C2C38C6B66"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/server-save200-v26.json",
+      "bytes": 402,
+      "sha256": "17ED145869DF57757AC9182865A672BBABE810CDD5DF7C31D7DB673173BC4F4F"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/actual-hard-reopen-proof-v26.json",
+      "bytes": 634,
+      "sha256": "3F28871BD834AF8FD1D0F96A043951A65549094E7F311FE6C2B5FDA65A01A173"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/canvas-prompts-filled-v26.zip",
+      "bytes": 177945379,
+      "sha256": "685167E86B8F7E8288D4EAE43F0BF585293A69D385E72F475EC19BF003D66DD2"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/prompt-editor-v26.jpg",
+      "bytes": 95830,
+      "sha256": "2EA60BDC4B04FCF27A87B64C9EC6800B836DD35DA2D07A15D87F2D59172FA9A5"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/verification-v26.json",
+      "bytes": 27948,
+      "sha256": "68FF195716920B48472CE0B1E48EAB4101E70A29C8D48439ACA3EFDE640D563D"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/source-project-v26.json",
+      "bytes": 333056,
+      "sha256": "4C73B9FCFACF7584618F7E892E7787466F0098B47F93BFB042787F49CA417345"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/final-project-v26.json",
+      "bytes": 455437,
+      "sha256": "6F801D22CF88E5E9FA9722B385852BDB9DFDF87DEDBF445E0B56918C34B9AFCF"
+    },
+    {
+      "destination": "07_video/canvas-prompts-filled-v26/canonical-prompts-reference-v26.json",
+      "bytes": 111220,
+      "sha256": "D3A9EC1C255496C5A97B5E18312293A5C44EB8E1E7C54AA20EEDA3581F583164"
+    },
+    {
+      "destination": "00_project/project-status-latest-prompt-fill-v26.json",
+      "bytes": 11024,
+      "sha256": "28863A7B2D8B3FF1AF5B32E7C11B814B5E47AD87886525AAB56C74D6A98004AC"
+    },
+    {
+      "destination": "00_project/history/project-status-before-prompt-fill-v26.md",
+      "bytes": 21552,
+      "sha256": "DAB8970EBC15A3AB5CF61A528B153854CEF84FF5FF77CE90A383827339DA9AE7"
+    },
+    {
+      "destination": "00_project/project-status.md",
+      "bytes": 22260,
+      "sha256": "26793C1DBDD6C5B018E16719DF85E150E04205811BE8723C0C390F902F8DAEA7"
+    },
+    {
+      "destination": "00_project/history/routing-before-prompt-fill-v26.md",
+      "bytes": 13981,
+      "sha256": "7ADFF064F6D2C8B6C5725043C9FD0336D5F21E4AE5671A30104C9C96271968CE"
+    },
+    {
+      "destination": "00_project/routing.md",
+      "bytes": 14689,
+      "sha256": "6CEB0A00744002C8CB84E27B425D18357093F3498A7329BFA6404085257C8858"
+    }
+  ]
+}

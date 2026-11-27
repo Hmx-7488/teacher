@@ -1,0 +1,42 @@
+{
+  "version": "assets-v09",
+  "images": {
+    "K07": {
+      "id": "image-5zL_ArGI5IUVyua3fDBLK",
+      "title": "K07_同步停笔_master_v01.png",
+      "sha256": "0706044379F7B5019BBF0BBEAF9CA24CC10AF20CEC6D4107104B50FE3DFA5DD5",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "width": 640,
+      "x": 3200,
+      "y": 6800
+    },
+    "K08": {
+      "id": "image-eDM6j-3ZMixaquSfHXkYp",
+      "title": "K08_小胖失神与老师逼近_master_v01.png",
+      "sha256": "A740264FF1F5E7A627E811414CEC2728DBCFB468549BED5D1D487A82B2C2AB23",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "width": 640,
+      "x": 3900,
+      "y": 6800
+    },
+    "K09": {
+      "id": "image-l6Ja16_CM_UouAoIDO09I",
+      "title": "K09_倒椅后扶人_master_v01.png",
+      "sha256": "740C796C82C066E6DD8D4128BCEDF1971304CBDBFECC96DA150A7C0B61AA2E05",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "width": 640,
+      "x": 4600,
+      "y": 6800
+    }
+  },
+  "note": {
+    "id": "text-classroom-keyframes-v09",
+    "x": 3200,
+    "y": 6500,
+    "width": 2040,
+    "height": 240
+  }
+}

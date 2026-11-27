@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "requireAdopted": true,
+  "K10Adopted": true,
+  "pendingTaskUnchangedExceptPosition": true,
+  "protectedOtherNodesUnchanged": 63,
+  "protectedInitialEdgesUnchanged": 78,
+  "baselineSHA256": "1eceb03fa9192506bc33cd08ac9a8448f2bff038fae9c17a0e56f74a6833db03",
+  "snapshotSHA256": "60a6f4204cb3fac5e5a2b0e97ccac13b07c955e3153896a9fd786f7b4bc1208a",
+  "counts": {
+    "nodes": 66,
+    "connections": 79,
+    "images": 21,
+    "configs": 19,
+    "texts": 26,
+    "videos": 0,
+    "successImages": 20,
+    "reviewImages": 1
+  }
+}

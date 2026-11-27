@@ -1,0 +1,13 @@
+{
+  "batchComplete": false,
+  "evidenceOrigin": "Direct parent-agent instruction and the actual restoration records bound in baseline-review.",
+  "parentReportedFacts": [
+    "此前同一画布在Chrome并发，出现保存409；旧250/151原生导出来自尚未持久化的本地缓存，不能作为服务端完成证据。",
+    "用户已确认暂停Chrome同画布并发操作；不将这一转述伪装成用户逐字原话。",
+    "缺失图节点恢复后，真实原生apply、PATCH200与硬重载native250回读通过；本次只使用restored-native-v24.zip作为源。"
+  ],
+  "currentSourceArchiveSHA256": "52074856A6B89570AC56CD1E43EFE2B3BA0D62225CCFA7764703A974497B705A",
+  "sourceSavedAndReopenedProofVerified": true,
+  "finalSaveAcknowledgmentIncluded": true,
+  "formalV24CompletionDeclared": false
+}

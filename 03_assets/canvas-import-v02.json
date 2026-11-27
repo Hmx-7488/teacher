@@ -1,0 +1,272 @@
+{
+  "Version": "v02",
+  "Batch": "keyframes-batch01",
+  "Status": "待人工确认",
+  "CanvasUrl": "http://localhost:3002/canvas/canvas-WDJgOmkLjskTb1IL1TzNW",
+  "Verification": {
+    "CanvasId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+    "NodeCount": 13,
+    "ImageCount": 11,
+    "TextCount": 2,
+    "ConnectionCount": 0,
+    "OldIndexPreserved": true,
+    "All11MediaHashMatch": true,
+    "Images": [
+      {
+        "File": "CHR01_男主_master_v01.png",
+        "NodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR01_男主_master_v01.png",
+        "Hash": "8D3C2EDC79A755986B0FBDC0B771D32F7E68B2AD301263193774BB59C753BED8",
+        "ServerHash": "8D3C2EDC79A755986B0FBDC0B771D32F7E68B2AD301263193774BB59C753BED8",
+        "Bytes": 2049752,
+        "Width": 1536,
+        "Height": 1024,
+        "Position": {
+          "x": -1479.6619718309857,
+          "y": 798.4826291079811
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 640,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222448-bab324fd-ea0f-4230-ae01-38e2b0824e81.png",
+        "CanvasNaturalWidth": 1024,
+        "CanvasNaturalHeight": 1024,
+        "HashMatch": true
+      },
+      {
+        "File": "CHR02_小美_master_v01.png",
+        "NodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR02_小美_master_v01.png",
+        "Hash": "311C89E1A3EFE802ADCA6BA20237C226DF30E8CF06337A7EDA8CC6C6DE7AC73C",
+        "ServerHash": "311C89E1A3EFE802ADCA6BA20237C226DF30E8CF06337A7EDA8CC6C6DE7AC73C",
+        "Bytes": 2084478,
+        "Width": 1536,
+        "Height": 1024,
+        "Position": {
+          "x": -691.8309859154929,
+          "y": 906.1746478873239
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 426.6666666666667,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222519-35109850-7eb9-4749-8fe1-9f987e84edce.png",
+        "CanvasNaturalWidth": 1536,
+        "CanvasNaturalHeight": 1024,
+        "HashMatch": true
+      },
+      {
+        "File": "CHR03_小胖_master_v01.png",
+        "NodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR03_小胖_master_v01.png",
+        "Hash": "F1A01EBDAFB1FEEC8EB63B5654003DAB64A5E5A4805D11541AB2F27AD828282E",
+        "ServerHash": "F1A01EBDAFB1FEEC8EB63B5654003DAB64A5E5A4805D11541AB2F27AD828282E",
+        "Bytes": 2065244,
+        "Width": 1536,
+        "Height": 1024,
+        "Position": {
+          "x": 96,
+          "y": 905.5774647887325
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 426.6666666666667,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222540-13f5b5be-bffd-48f7-be81-f5e13f4357c4.png",
+        "CanvasNaturalWidth": 1536,
+        "CanvasNaturalHeight": 1024,
+        "HashMatch": true
+      },
+      {
+        "File": "CHR04_女老师_master_v01.png",
+        "NodeId": "image-cEQZxmRh81W9uU8XVMBm4",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR04_女老师_master_v01.png",
+        "Hash": "7E739C8A841FBD62DFA515A76C7988E37B1345B0FC2DA7ED99F3320597B17649",
+        "ServerHash": "7E739C8A841FBD62DFA515A76C7988E37B1345B0FC2DA7ED99F3320597B17649",
+        "Bytes": 2167786,
+        "Width": 1536,
+        "Height": 1024,
+        "Position": {
+          "x": 883.8309859154929,
+          "y": 904.980281690141
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 426.6666666666667,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222551-ac0729a5-d101-4dc9-886b-f7e45600a975.png",
+        "CanvasNaturalWidth": 1536,
+        "CanvasNaturalHeight": 1024,
+        "HashMatch": true
+      },
+      {
+        "File": "ENV01_四楼走廊_master_v01.png",
+        "NodeId": "image-Hm9qg4eRaUgCWheYKcAxk",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV01_四楼走廊_master_v01.png",
+        "Hash": "8D7876922B0BE0B214A2348C0DD9845A4D6CC3EFBE587EA27E6D66D65FFDDED5",
+        "ServerHash": "8D7876922B0BE0B214A2348C0DD9845A4D6CC3EFBE587EA27E6D66D65FFDDED5",
+        "Bytes": 2041585,
+        "Width": 1916,
+        "Height": 821,
+        "Position": {
+          "x": -1479.6619718309857,
+          "y": 1961.3896713615025
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 274.40000000000003,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222600-acf38797-6661-48c8-ba2c-3bc4ab613af3.png",
+        "CanvasNaturalWidth": 1600,
+        "CanvasNaturalHeight": 686,
+        "HashMatch": true
+      },
+      {
+        "File": "ENV02_亡师教室_master_v01.png",
+        "NodeId": "image-G1WtNKS9cJmwQY8A8DaRp",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV02_亡师教室_master_v01.png",
+        "Hash": "245459FFDF71FABF42C23ED240AECD47C52CD5861F969A5A4608A36111936443",
+        "ServerHash": "245459FFDF71FABF42C23ED240AECD47C52CD5861F969A5A4608A36111936443",
+        "Bytes": 2108245,
+        "Width": 1672,
+        "Height": 941,
+        "Position": {
+          "x": -691.8309859154929,
+          "y": 1959.5267605633803
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 360,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222602-9189c98f-4b84-47fb-a55a-c9aefcf73316.png",
+        "CanvasNaturalWidth": 1600,
+        "CanvasNaturalHeight": 900,
+        "HashMatch": true
+      },
+      {
+        "File": "ENV03_校门小卖部_master_v01.png",
+        "NodeId": "image-tFGd1LegTupCOaPk6-Laf",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV03_校门小卖部_master_v01.png",
+        "Hash": "F215AF4CCAD701F92292CB6B331A3C1940F0F17478438207A888720BB8D59C4C",
+        "ServerHash": "F215AF4CCAD701F92292CB6B331A3C1940F0F17478438207A888720BB8D59C4C",
+        "Bytes": 2171298,
+        "Width": 1619,
+        "Height": 971,
+        "Position": {
+          "x": 96,
+          "y": 1957.9154929577467
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 384,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222603-df926659-5f65-42ca-8844-a5e6ebc1ee24.png",
+        "CanvasNaturalWidth": 1600,
+        "CanvasNaturalHeight": 960,
+        "HashMatch": true
+      },
+      {
+        "File": "PRP01_手机_master_v01.png",
+        "NodeId": "image-H-qoZi2K9Pa8gbxUEP3z4",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\PRP01_手机_master_v01.png",
+        "Hash": "C79FB35AAE3384C5576800221B407E49D6C9E2EE2E1467A7D4D75F31F589A575",
+        "ServerHash": "C79FB35AAE3384C5576800221B407E49D6C9E2EE2E1467A7D4D75F31F589A575",
+        "Bytes": 2594144,
+        "Width": 1536,
+        "Height": 1024,
+        "Position": {
+          "x": 883.8309859154929,
+          "y": 1954.0431924882632
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 426.6666666666667,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png",
+        "StorageKey": "permanent/2026/10/11/images/20261011-222604-00ec1b7c-feb4-4e39-92bb-60e29692ef6a.png",
+        "CanvasNaturalWidth": 1536,
+        "CanvasNaturalHeight": 1024,
+        "HashMatch": true
+      },
+      {
+        "File": "K01_教学楼入口_master_v01.png",
+        "NodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K01_教学楼入口_master_v01.png",
+        "Hash": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935",
+        "ServerHash": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935",
+        "Bytes": 2175020,
+        "Width": 1672,
+        "Height": 941,
+        "Position": {
+          "x": -1475.0511458210021,
+          "y": 2598.6459508573403
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 360,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+        "StorageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+        "CanvasNaturalWidth": 1600,
+        "CanvasNaturalHeight": 900,
+        "HashMatch": true
+      },
+      {
+        "File": "K02_楼梯劝阻_master_v01.png",
+        "NodeId": "image-UveBHtZUAlonTR9P5spVV",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K02_楼梯劝阻_master_v01.png",
+        "Hash": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A",
+        "ServerHash": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A",
+        "Bytes": 1978124,
+        "Width": 1672,
+        "Height": 941,
+        "Position": {
+          "x": -688.3844791543353,
+          "y": 2598.6459508573403
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 360,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "StorageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "CanvasNaturalWidth": 1600,
+        "CanvasNaturalHeight": 900,
+        "HashMatch": true
+      },
+      {
+        "File": "K06_正常课堂_master_v01.png",
+        "NodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+        "LocalPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K06_正常课堂_master_v01.png",
+        "Hash": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE",
+        "ServerHash": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE",
+        "Bytes": 2038021,
+        "Width": 1672,
+        "Height": 941,
+        "Position": {
+          "x": 98.28218751233146,
+          "y": 2598.6459508573403
+        },
+        "NodeWidth": 640,
+        "NodeHeight": 360,
+        "ServerUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+        "StorageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+        "CanvasNaturalWidth": 1600,
+        "CanvasNaturalHeight": 900,
+        "HashMatch": true
+      }
+    ],
+    "ExportedAt": "2026-10-11T18:31:47.491Z",
+    "NewIndex": {
+      "id": "text-lb9mjPMXyNE18MH-lJhz-",
+      "type": "text",
+      "title": "Note",
+      "width": 340,
+      "height": 240,
+      "metadata": {
+        "status": "idle",
+        "content": "首批关键帧 v02 · 待确认\n从左到右：K01 教学楼入口｜K02 楼梯劝阻｜K06 正常课堂\n正常状态母画面；基础参考资产 v01 已确认。",
+        "fontSize": 14
+      },
+      "position": {
+        "x": -1474.0646330034142,
+        "y": 2351.465721230948
+      }
+    }
+  },
+  "Proof": "canvas-keyframes-batch01-v02.png",
+  "Backup": "canvas-keyframes-batch01-v02.zip",
+  "Limitations": [
+    "核对旧图片文件内容、节点ID、稳定媒体路径和布局；没有导入前完整项目JSON，不声称逐字段比对全部旧节点metadata。",
+    "原图1672×941；平台自然尺寸记录1600×900；以原图实际尺寸为准。"
+  ],
+  "ImportMethod": "用户已登录的 VOZEB 上传素材 UI；仅添加新节点并拖动本批节点。K01 使用同一原图重新读取宽幅尺寸。"
+}

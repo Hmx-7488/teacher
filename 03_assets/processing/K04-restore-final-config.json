@@ -1,0 +1,58 @@
+{
+  "id": "K04",
+  "original": "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v03.png",
+  "edited": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-3bac72e3-2091-41ab-bd57-1d4f6f841385.png",
+  "output": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K04-local-restored-final.png",
+  "verification": "E:/develop/AIGC/VOZEB/.tmp-film-stairs/K04-local-restored-final-verification.json",
+  "roiPolygons": [
+    [
+      [
+        0,
+        100
+      ],
+      [
+        450,
+        100
+      ],
+      [
+        465,
+        300
+      ],
+      [
+        475,
+        610
+      ],
+      [
+        570,
+        941
+      ],
+      [
+        0,
+        941
+      ]
+    ]
+  ],
+  "protectPolygons": [
+    [
+      [
+        430,
+        245
+      ],
+      [
+        625,
+        245
+      ],
+      [
+        625,
+        445
+      ],
+      [
+        430,
+        445
+      ]
+    ]
+  ],
+  "unprotectPolygons": [],
+  "featherPx": 8,
+  "notes": "精确保留ROI外和女主面部；局部候选已保持人物姿势，避免粗略人体多边形把旧背景拼回造成硬接缝。"
+}

@@ -1,0 +1,19 @@
+{
+  "shotId": "01-03",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-92252a3f-17a1-4871-9518-8a9fd4d28386.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-03_v01.png",
+  "prompt": "制作01-03单镜起始帧，单张真人电影剧照。图一锁定同一四层教学楼入口和夜晚湿地砖；图二三四依次锁定男主、小美、小胖的面孔体型校服；图五锁定黑色手机外形。入口台阶前的三人腰部以上中景，小胖在左、男主在中、小美在右，人物接触同一真实冷光。小胖本人右手握手机在腰部，尚未举到胸前，目光先望小美，脸上是自然好奇；男主看手机，小美此时看小胖，下一步才会转向男主。三人双手尚未相牵。背景保留虚化的原入口和四楼唯一暖窗，站位与尺度真实；三分法构图，皮肤有年龄相符自然纹理、发丝和校服布料清晰，克制正常表情，横幅16:9尽可能高清，无额外人物进入主景，不画设定图分栏。",
+  "refs": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K01_教学楼入口_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR02_小美_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR03_小胖_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/PRP01_手机_master_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate",
+  "visualChecks": [
+    "三张不同主角脸一致",
+    "未牵手，小胖右手一部手机",
+    "正常表情、同教学楼入口"
+  ]
+}

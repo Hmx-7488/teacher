@@ -1,0 +1,1472 @@
+{
+  "version": "canvas-workflow-v01",
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "addedNodes": 40,
+  "addedConnections": 70,
+  "modifiedLegendIds": [
+    "text-JfR_MPGNV1HXLmApnTtUa",
+    "text-lb9mjPMXyNE18MH-lJhz-"
+  ],
+  "branches": [
+    {
+      "kind": "keyframe",
+      "keyframe": "K03",
+      "title": "男主与小美意外牵手",
+      "textNodeId": "text-film-workflow-v01-K03",
+      "configNodeId": "config-film-workflow-v01-K03-image",
+      "inputAssets": [
+        "K02",
+        "CHR01",
+        "CHR02"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "03-02～03"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K04",
+      "title": "换手后的三人链",
+      "textNodeId": "text-film-workflow-v01-K04",
+      "configNodeId": "config-film-workflow-v01-K04-image",
+      "inputAssets": [
+        "K02",
+        "CHR01",
+        "CHR02",
+        "CHR03"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "03-04～06"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K05",
+      "title": "四楼后门与窥课",
+      "textNodeId": "text-film-workflow-v01-K05",
+      "configNodeId": "config-film-workflow-v01-K05-image",
+      "inputAssets": [
+        "K06",
+        "ENV01",
+        "CHR01",
+        "CHR02",
+        "CHR03"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "04-01～04、07-01"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K07",
+      "title": "两轮同步书写",
+      "textNodeId": "text-film-workflow-v01-K07",
+      "configNodeId": "config-film-workflow-v01-K07-image",
+      "inputAssets": [
+        "K06"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "05-05、05-07"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K08",
+      "title": "小胖失神与老师逼近",
+      "textNodeId": "text-film-workflow-v01-K08",
+      "configNodeId": "config-film-workflow-v01-K08-image",
+      "inputAssets": [
+        "K06",
+        "CHR01",
+        "CHR02",
+        "CHR03",
+        "CHR04"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "05-06、05-08～10"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K09",
+      "title": "倒椅、扶人和后门",
+      "textNodeId": "text-film-workflow-v01-K09",
+      "configNodeId": "config-film-workflow-v01-K09-image",
+      "inputAssets": [
+        "K06",
+        "CHR01",
+        "CHR02",
+        "CHR03",
+        "PRP01"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "06-01～02、06-04"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K10",
+      "title": "全班回头同笑",
+      "textNodeId": "text-film-workflow-v01-K10",
+      "configNodeId": "config-film-workflow-v01-K10-image",
+      "inputAssets": [
+        "K06"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "06-03"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K11",
+      "title": "四楼电梯等待",
+      "textNodeId": "text-film-workflow-v01-K11",
+      "configNodeId": "config-film-workflow-v01-K11-image",
+      "inputAssets": [
+        "ENV01",
+        "CHR01"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "07-02、08-01～04"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K12",
+      "title": "一楼门厅逃出",
+      "textNodeId": "text-film-workflow-v01-K12",
+      "configNodeId": "config-film-workflow-v01-K12-image",
+      "inputAssets": [
+        "K01",
+        "ENV01",
+        "CHR01"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "08-05"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K13",
+      "title": "蚂蚁涌出砖缝",
+      "textNodeId": "text-film-workflow-v01-K13",
+      "configNodeId": "config-film-workflow-v01-K13-image",
+      "inputAssets": [
+        "ENV03"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "09-02"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K14",
+      "title": "暖光、人群与重逢",
+      "textNodeId": "text-film-workflow-v01-K14",
+      "configNodeId": "config-film-workflow-v01-K14-image",
+      "inputAssets": [
+        "ENV03",
+        "CHR01",
+        "CHR02",
+        "CHR03"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "09-01、09-03～04、10-01～02"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K15",
+      "title": "第二次牵手与返回选择",
+      "textNodeId": "text-film-workflow-v01-K15",
+      "configNodeId": "config-film-workflow-v01-K15-image",
+      "inputAssets": [
+        "ENV03",
+        "CHR01",
+        "CHR02",
+        "CHR03"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "10-03～06"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K16",
+      "title": "返走正常背面与握紧",
+      "textNodeId": "text-film-workflow-v01-K16",
+      "configNodeId": "config-film-workflow-v01-K16-image",
+      "inputAssets": [
+        "ENV03",
+        "CHR01",
+        "CHR02",
+        "CHR03"
+      ],
+      "pendingImageInputs": [],
+      "coverage": "11-01～03、11-04 起始"
+    },
+    {
+      "kind": "keyframe",
+      "keyframe": "K17",
+      "title": "转头完成的异常终态",
+      "textNodeId": "text-film-workflow-v01-K17",
+      "configNodeId": "config-film-workflow-v01-K17-image",
+      "inputAssets": [
+        "ENV03",
+        "CHR01",
+        "CHR02",
+        "CHR03"
+      ],
+      "pendingImageInputs": [
+        "K16"
+      ],
+      "coverage": "11-04 末尾"
+    },
+    {
+      "kind": "shot",
+      "shot": "01-01",
+      "seconds": 3,
+      "textNodeId": "text-film-workflow-v01-01-01-video",
+      "configNodeId": "config-film-workflow-v01-01-01-video",
+      "imageConfigId": "config-film-workflow-v01-01-01-image",
+      "firstFrame": null,
+      "waitingForFirstFrame": true
+    },
+    {
+      "kind": "shot",
+      "shot": "02-02",
+      "seconds": 4,
+      "textNodeId": "text-film-workflow-v01-02-02-video",
+      "configNodeId": "config-film-workflow-v01-02-02-video",
+      "imageConfigId": null,
+      "firstFrame": "K02",
+      "waitingForFirstFrame": false
+    },
+    {
+      "kind": "shot",
+      "shot": "05-03",
+      "seconds": 6,
+      "textNodeId": "text-film-workflow-v01-05-03-video",
+      "configNodeId": "config-film-workflow-v01-05-03-video",
+      "imageConfigId": "config-film-workflow-v01-05-03-image",
+      "firstFrame": null,
+      "waitingForFirstFrame": true
+    }
+  ],
+  "ops": [
+    {
+      "type": "update_node",
+      "id": "text-JfR_MPGNV1HXLmApnTtUa",
+      "metadata": {
+        "content": "上排：CHR01 男主｜CHR02 小美｜CHR03 小胖｜CHR04 女老师\n下排：ENV01 四楼走廊｜ENV02 亡师教室｜ENV03 校门小卖部｜PRP01 手机\n图像资产 v01 · 写实校园恐怖 · 人物外貌与场景视觉已确认"
+      }
+    },
+    {
+      "type": "update_node",
+      "id": "text-lb9mjPMXyNE18MH-lJhz-",
+      "metadata": {
+        "content": "首批关键帧 v02 · 已确认\n从左到右：K01 教学楼入口｜K02 楼梯劝阻｜K06 正常课堂\n正常状态母画面；基础参考资产 v01 已确认。"
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-guide",
+      "nodeType": "text",
+      "title": "工作流 v01｜使用顺序",
+      "position": {
+        "x": 1800,
+        "y": 2070
+      },
+      "width": 1150,
+      "height": 360,
+      "metadata": {
+        "content": "亡师课堂 · 制作工作流 v01\n已确认：基础资产 8 张＋K01 / K02 / K06 母画面。\n左下：剩余 14 项关键帧的图片入口；右侧：首批 3 个镜头。\n连线把图片与文字直接传给生成配置。点配置的生成按钮后，平台自动创建结果节点。\n01-01 / 05-03 先出首帧，再连接并在视频配置选首帧；02-02 已选 K02。\nK17 等 K16 成图后补参考。本轮仅搭流程，未启动生成。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K03",
+      "nodeType": "text",
+      "title": "K03｜男主与小美意外牵手 · 待制作",
+      "position": {
+        "x": -1480,
+        "y": 3360
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K03｜男主与小美意外牵手\n覆盖镜头：03-02～03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–02＋K02\n关键要求：男主右手握小美左手；男主望上方，小美回握微笑。松手状态由此派生。\n当前先制作首次握住的状态；男主看上方，小美微笑。松手另派生。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K03-image",
+      "nodeType": "config",
+      "title": "K03｜关键帧图片",
+      "position": {
+        "x": -800,
+        "y": 3450
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-001",
+      "fromNodeId": "text-film-workflow-v01-K03",
+      "toNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-002",
+      "fromNodeId": "image-UveBHtZUAlonTR9P5spVV",
+      "toNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-003",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-004",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K04",
+      "nodeType": "text",
+      "title": "K04｜换手后的三人链 · 待制作",
+      "position": {
+        "x": -60,
+        "y": 3360
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K04｜换手后的三人链\n覆盖镜头：03-04～06\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–03＋K02\n关键要求：小美左手—小胖右手，小胖左手—男主右手；手机已收起。交手过程补独立状态。\n当前制作已换手的三人链终态；不把多人交手全过程塞入一张图。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K04-image",
+      "nodeType": "config",
+      "title": "K04｜关键帧图片",
+      "position": {
+        "x": 620,
+        "y": 3450
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-005",
+      "fromNodeId": "text-film-workflow-v01-K04",
+      "toNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-006",
+      "fromNodeId": "image-UveBHtZUAlonTR9P5spVV",
+      "toNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-007",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-008",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-009",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K05",
+      "nodeType": "text",
+      "title": "K05｜四楼后门与窥课 · 待制作",
+      "position": {
+        "x": -1480,
+        "y": 3950
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K05｜四楼后门与窥课\n覆盖镜头：04-01～04、07-01\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV01–02＋CHR01–04＋PRP01\n关键要求：门旁三人、门内正常课堂；后门与远端电梯位置固定。逃跑镜仅保留男主。\n当前制作门外三人窥看正常课堂；男主独自逃跑的状态另派生。以 K06 固定门内桌位、学生与老师。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K05-image",
+      "nodeType": "config",
+      "title": "K05｜关键帧图片",
+      "position": {
+        "x": -800,
+        "y": 4040
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-010",
+      "fromNodeId": "text-film-workflow-v01-K05",
+      "toNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-011",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "toNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-012",
+      "fromNodeId": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "toNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-013",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-014",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-015",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K07",
+      "nodeType": "text",
+      "title": "K07｜两轮同步书写 · 待制作",
+      "position": {
+        "x": -60,
+        "y": 3950
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K07｜两轮同步书写\n覆盖镜头：05-05、05-07\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06 桌位与纸笔细节\n关键要求：各自留在原页；停笔和落笔分别准备状态，方程固定。两轮都不出现鬼笑。\n当前制作一轮停笔起始状态，学生仍正常、不同脸，无鬼笑。落笔状态与第二轮另派生，保持原页与方程。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K07-image",
+      "nodeType": "config",
+      "title": "K07｜关键帧图片",
+      "position": {
+        "x": 620,
+        "y": 4040
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-016",
+      "fromNodeId": "text-film-workflow-v01-K07",
+      "toNodeId": "config-film-workflow-v01-K07-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-017",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "toNodeId": "config-film-workflow-v01-K07-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K08",
+      "nodeType": "text",
+      "title": "K08｜小胖失神与老师逼近 · 待制作",
+      "position": {
+        "x": -1480,
+        "y": 4540
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K08｜小胖失神与老师逼近\n覆盖镜头：05-06、05-08～10\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06＋CHR01–04\n关键要求：小胖端坐，小美拉他；男主已在后门，老师到倒数第二排。\n当前制作老师已到倒数第二排、小胖失神、小美拉他、男主在后门的状态。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K08-image",
+      "nodeType": "config",
+      "title": "K08｜关键帧图片",
+      "position": {
+        "x": -800,
+        "y": 4630
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-018",
+      "fromNodeId": "text-film-workflow-v01-K08",
+      "toNodeId": "config-film-workflow-v01-K08-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-019",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "toNodeId": "config-film-workflow-v01-K08-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-020",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K08-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-021",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K08-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-022",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K08-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-023",
+      "fromNodeId": "image-cEQZxmRh81W9uU8XVMBm4",
+      "toNodeId": "config-film-workflow-v01-K08-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K09",
+      "nodeType": "text",
+      "title": "K09｜倒椅、扶人和后门 · 待制作",
+      "position": {
+        "x": -60,
+        "y": 4540
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K09｜倒椅、扶人和后门\n覆盖镜头：06-01～02、06-04\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06＋CHR01–03＋PRP01\n关键要求：椅倒在过道，小美扶小胖，手机留桌沿；男主与两人的出口距离可辨。\n当前制作椅倒、小美扶小胖、男主已先到后门的状态；手机仍在桌沿。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K09-image",
+      "nodeType": "config",
+      "title": "K09｜关键帧图片",
+      "position": {
+        "x": 620,
+        "y": 4630
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-024",
+      "fromNodeId": "text-film-workflow-v01-K09",
+      "toNodeId": "config-film-workflow-v01-K09-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-025",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "toNodeId": "config-film-workflow-v01-K09-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-026",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K09-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-027",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K09-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-028",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K09-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-029",
+      "fromNodeId": "image-H-qoZi2K9Pa8gbxUEP3z4",
+      "toNodeId": "config-film-workflow-v01-K09-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K10",
+      "nodeType": "text",
+      "title": "K10｜全班回头同笑 · 待制作",
+      "position": {
+        "x": -1480,
+        "y": 5130
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K10｜全班回头同笑\n覆盖镜头：06-03\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K06 中同一批学生\n关键要求：仍是各自不同的脸；表情幅度一致，桌位不变，从后门方向看全班。\n当前制作全班回头同笑的终态；人数、不同学生身份、桌位沿用 K06。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K10-image",
+      "nodeType": "config",
+      "title": "K10｜关键帧图片",
+      "position": {
+        "x": -800,
+        "y": 5220
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-030",
+      "fromNodeId": "text-film-workflow-v01-K10",
+      "toNodeId": "config-film-workflow-v01-K10-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-031",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "toNodeId": "config-film-workflow-v01-K10-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K11",
+      "nodeType": "text",
+      "title": "K11｜四楼电梯等待 · 待制作",
+      "position": {
+        "x": -60,
+        "y": 5130
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K11｜四楼电梯等待\n覆盖镜头：07-02、08-01～04\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV01＋CHR01；补电梯内部\n关键要求：开门键与右手明确，门外空走廊；补闭门单人反射及楼层指示状态。\n当前先制作电梯开门等待的状态：仅男主，右手持续按开门键，外面空走廊。闭门反射与数字特写另派生。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K11-image",
+      "nodeType": "config",
+      "title": "K11｜关键帧图片",
+      "position": {
+        "x": 620,
+        "y": 5220
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-032",
+      "fromNodeId": "text-film-workflow-v01-K11",
+      "toNodeId": "config-film-workflow-v01-K11-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-033",
+      "fromNodeId": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "toNodeId": "config-film-workflow-v01-K11-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-034",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K11-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K12",
+      "nodeType": "text",
+      "title": "K12｜一楼门厅逃出 · 待制作",
+      "position": {
+        "x": -1480,
+        "y": 5720
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K12｜一楼门厅逃出\n覆盖镜头：08-05\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：教学楼外观与 ENV01 材质＋CHR01\n关键要求：补短门厅、电梯口和楼外出口关系；楼层是一楼。\n一楼短门厅，已打开的电梯口、楼外出口与男主同框；手机不在男主手中。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K12-image",
+      "nodeType": "config",
+      "title": "K12｜关键帧图片",
+      "position": {
+        "x": -800,
+        "y": 5810
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-035",
+      "fromNodeId": "text-film-workflow-v01-K12",
+      "toNodeId": "config-film-workflow-v01-K12-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-036",
+      "fromNodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "toNodeId": "config-film-workflow-v01-K12-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-037",
+      "fromNodeId": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "toNodeId": "config-film-workflow-v01-K12-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-038",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K12-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K13",
+      "nodeType": "text",
+      "title": "K13｜蚂蚁涌出砖缝 · 待制作",
+      "position": {
+        "x": -60,
+        "y": 5720
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K13｜蚂蚁涌出砖缝\n覆盖镜头：09-02\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV03 地砖细节\n关键要求：洞口及蚂蚁移动方向清楚，远离楼体；顾客指尖可在边缘。\n砖缝低位特写，蚂蚁从洞口向远离楼体的方向涌出；不加入同伴或死亡画面。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K13-image",
+      "nodeType": "config",
+      "title": "K13｜关键帧图片",
+      "position": {
+        "x": 620,
+        "y": 5810
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-039",
+      "fromNodeId": "text-film-workflow-v01-K13",
+      "toNodeId": "config-film-workflow-v01-K13-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-040",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "toNodeId": "config-film-workflow-v01-K13-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K14",
+      "nodeType": "text",
+      "title": "K14｜暖光、人群与重逢 · 待制作",
+      "position": {
+        "x": -1480,
+        "y": 6310
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K14｜暖光、人群与重逢\n覆盖镜头：09-01、09-03～04、10-01～02\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV03＋CHR01–03\n关键要求：先做男主在人群旁的母画面，重逢再加入两人；两人喘息、停步有差异。\n当前先做男主在人群旁的母画面，同伴尚未出现。重逢加入两人、分别喘息和停步的状态另派生。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K14-image",
+      "nodeType": "config",
+      "title": "K14｜关键帧图片",
+      "position": {
+        "x": -800,
+        "y": 6400
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-041",
+      "fromNodeId": "text-film-workflow-v01-K14",
+      "toNodeId": "config-film-workflow-v01-K14-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-042",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "toNodeId": "config-film-workflow-v01-K14-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-043",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K14-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-044",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K14-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-045",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K14-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K15",
+      "nodeType": "text",
+      "title": "K15｜第二次牵手与返回选择 · 待制作",
+      "position": {
+        "x": -60,
+        "y": 6310
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K15｜第二次牵手与返回选择\n覆盖镜头：10-03～06\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：ENV03＋CHR01–03\n关键要求：小美左手握男主右手；男主起初留在灯下，左手拦人，后主动迈步。\n当前做小美左手握男主右手、男主仍在暖光中的母画面。袖口滑下、拒绝和主动迈步分别派生。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K15-image",
+      "nodeType": "config",
+      "title": "K15｜关键帧图片",
+      "position": {
+        "x": 620,
+        "y": 6400
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-046",
+      "fromNodeId": "text-film-workflow-v01-K15",
+      "toNodeId": "config-film-workflow-v01-K15-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-047",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "toNodeId": "config-film-workflow-v01-K15-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-048",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K15-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-049",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K15-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-050",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K15-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K16",
+      "nodeType": "text",
+      "title": "K16｜返走正常背面与握紧 · 待制作",
+      "position": {
+        "x": -1480,
+        "y": 6900
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K16｜返走正常背面与握紧\n覆盖镜头：11-01～03、11-04 起始\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：CHR01–03＋ENV03 延伸道路\n关键要求：两人在前、男主在后，小美仍握男主右手；背面构图能同时看清肩膀和头。\n当前做两人在前、男主在后、头仍朝前的正常背面起始画面；小美左手仍握男主右手。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K16-image",
+      "nodeType": "config",
+      "title": "K16｜关键帧图片",
+      "position": {
+        "x": -800,
+        "y": 6990
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-051",
+      "fromNodeId": "text-film-workflow-v01-K16",
+      "toNodeId": "config-film-workflow-v01-K16-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-052",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "toNodeId": "config-film-workflow-v01-K16-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-053",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K16-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-054",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K16-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-055",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K16-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-K17",
+      "nodeType": "text",
+      "title": "K17｜转头完成的异常终态 · 待制作",
+      "position": {
+        "x": -60,
+        "y": 6900
+      },
+      "width": 590,
+      "height": 430,
+      "metadata": {
+        "content": "K17｜转头完成的异常终态\n覆盖镜头：11-04 末尾\n任务依据：已确认分镜 v01；16:9 写实校园恐怖。\n参考规划：K16＋CHR02–03 同一身份\n关键要求：肩膀、身体仍朝楼体，只有头后转180°；同笑，牵手不松。与起始帧机位一致。\n前置：先完成并确认 K16，将其实际图片直接接入本配置，再生成。复制 K16 的机位、距离、衣服和握手；身体肩膀朝楼体，只有头后转 180°。当前已连基础身份与场景，尚缺 K16 实际图。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-K17-image",
+      "nodeType": "config",
+      "title": "待 K16 图片｜K17｜关键帧图片",
+      "position": {
+        "x": 620,
+        "y": 6990
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-056",
+      "fromNodeId": "text-film-workflow-v01-K17",
+      "toNodeId": "config-film-workflow-v01-K17-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-057",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "toNodeId": "config-film-workflow-v01-K17-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-058",
+      "fromNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "toNodeId": "config-film-workflow-v01-K17-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-059",
+      "fromNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "toNodeId": "config-film-workflow-v01-K17-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-060",
+      "fromNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "toNodeId": "config-film-workflow-v01-K17-image"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-01-01-video",
+      "nodeType": "text",
+      "title": "01-01｜视频镜头要求",
+      "position": {
+        "x": 1800,
+        "y": 3130
+      },
+      "width": 590,
+      "height": 350,
+      "metadata": {
+        "content": "01-01｜3 秒\n机位：远景，固定\n画面与动作：教学楼窗口陆续熄灭，仅四楼一窗亮着；放学学生散去。\n对白与声音：校园生活底声渐弱。\n来源：已确认分镜 v01（保留原文）。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-01-01-image",
+      "nodeType": "text",
+      "title": "01-01｜先派生首帧",
+      "position": {
+        "x": 1800,
+        "y": 2630
+      },
+      "width": 590,
+      "height": 360,
+      "metadata": {
+        "content": "沿用 K01 与 ENV03 的同一四层楼体、入口和四楼亮窗。为 01-01 派生起始状态：除固定的四楼暖窗外，仍有少数普通教室窗亮着，供视频逐次熄灯；远处放学学生朝离开教学楼的方向散去。入口通道空出，三位主角围手机的近景不在此图。夜晚，远景固定，16:9。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-01-01-image",
+      "nodeType": "config",
+      "title": "01-01｜镜头首帧图片",
+      "position": {
+        "x": 2480,
+        "y": 2690
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-061",
+      "fromNodeId": "text-film-workflow-v01-01-01-image",
+      "toNodeId": "config-film-workflow-v01-01-01-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-062",
+      "fromNodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "toNodeId": "config-film-workflow-v01-01-01-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-063",
+      "fromNodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "toNodeId": "config-film-workflow-v01-01-01-image"
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-01-01-video",
+      "nodeType": "config",
+      "title": "01-01｜视频 · 待首帧",
+      "position": {
+        "x": 2480,
+        "y": 3190
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "video",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "依据连接的已确认分镜文字和所选首帧制作该镜头，保持角色身份、空间轴线及动作顺序。",
+        "size": "16:9",
+        "sizeLocked": true,
+        "count": 1,
+        "seconds": "3",
+        "videoReferenceMode": "first_frame"
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-064",
+      "fromNodeId": "text-film-workflow-v01-01-01-video",
+      "toNodeId": "config-film-workflow-v01-01-01-video"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-02-02-video",
+      "nodeType": "text",
+      "title": "02-02｜视频镜头要求",
+      "position": {
+        "x": 1800,
+        "y": 4180
+      },
+      "width": 590,
+      "height": 350,
+      "metadata": {
+        "content": "02-02｜4 秒\n机位：侧面中景，固定\n画面与动作：小胖绕过去；男主停一拍仍跟上，小美紧随。同学留在下方看他们。\n对白与声音：小胖：『看一眼就走。』脚步上行。\n来源：已确认分镜 v01（保留原文）。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-02-02-ready",
+      "nodeType": "text",
+      "title": "02-02｜首帧已选",
+      "position": {
+        "x": 1800,
+        "y": 3680
+      },
+      "width": 590,
+      "height": 270,
+      "metadata": {
+        "content": "02-02 · 直接使用已确认 K02\n小胖已踏上台阶，继续绕过劝阻；男主和小美跟上。\n右下视频配置已选择 K02 作为首帧。\n该配置本轮未运行；对白和后期声音仍按分镜处理。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-02-02-video",
+      "nodeType": "config",
+      "title": "02-02｜视频 · 首帧已选",
+      "position": {
+        "x": 2480,
+        "y": 4240
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "video",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "依据连接的已确认分镜文字和所选首帧制作该镜头，保持角色身份、空间轴线及动作顺序。",
+        "size": "16:9",
+        "sizeLocked": true,
+        "count": 1,
+        "seconds": "4",
+        "videoReferenceMode": "first_frame",
+        "videoFirstFrame": {
+          "nodeId": "image-UveBHtZUAlonTR9P5spVV",
+          "title": "K02_楼梯劝阻_master_v01.png",
+          "source": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+          "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+          "previewUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+          "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+          "mimeType": "image/png",
+          "width": 1600,
+          "height": 900
+        }
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-065",
+      "fromNodeId": "text-film-workflow-v01-02-02-video",
+      "toNodeId": "config-film-workflow-v01-02-02-video"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-066",
+      "fromNodeId": "image-UveBHtZUAlonTR9P5spVV",
+      "toNodeId": "config-film-workflow-v01-02-02-video"
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-05-03-video",
+      "nodeType": "text",
+      "title": "05-03｜视频镜头要求",
+      "position": {
+        "x": 1800,
+        "y": 5230
+      },
+      "width": 590,
+      "height": 350,
+      "metadata": {
+        "content": "05-03｜6 秒\n机位：老师前排中景，轻跟随\n画面与动作：老师由讲台到前排检查作业，俯身指学生本子；课堂动作自然、互有先后。\n对白与声音：老师：『对，先移项。』接『移过去，符号要变。』\n来源：已确认分镜 v01（保留原文）。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "text-film-workflow-v01-05-03-image",
+      "nodeType": "text",
+      "title": "05-03｜先派生首帧",
+      "position": {
+        "x": 1800,
+        "y": 4730
+      },
+      "width": 590,
+      "height": 360,
+      "metadata": {
+        "content": "沿用 K06 的同一老师、背景学生、黑板、讲台、窗及桌位，派生老师与前排学生的中景首帧：老师刚由讲台到前排旁，尚未完成俯身指本子。后续视频才执行检查作业和讲解。课堂动作自然、有先后；不出现同步停笔、失神、回头或鬼笑。CHR04 只代表同一个老师。16:9。",
+        "status": "success",
+        "fontSize": 16
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-05-03-image",
+      "nodeType": "config",
+      "title": "05-03｜镜头首帧图片",
+      "position": {
+        "x": 2480,
+        "y": 4790
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "image",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "根据直接连接的参考图和任务文字，生成一张横向写实校园电影静态画面。人物身份、校服、场景布局、角色本人的左右手与手机位置遵循任务；多视图角色参考只代表同一个人。",
+        "size": "1600x900",
+        "sizeLocked": true,
+        "count": 1
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-067",
+      "fromNodeId": "text-film-workflow-v01-05-03-image",
+      "toNodeId": "config-film-workflow-v01-05-03-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-068",
+      "fromNodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+      "toNodeId": "config-film-workflow-v01-05-03-image"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-069",
+      "fromNodeId": "image-cEQZxmRh81W9uU8XVMBm4",
+      "toNodeId": "config-film-workflow-v01-05-03-image"
+    },
+    {
+      "type": "add_node",
+      "id": "config-film-workflow-v01-05-03-video",
+      "nodeType": "config",
+      "title": "05-03｜视频 · 待首帧",
+      "position": {
+        "x": 2480,
+        "y": 5290
+      },
+      "width": 340,
+      "height": 226,
+      "metadata": {
+        "generationMode": "video",
+        "configDetailsOpen": true,
+        "status": "idle",
+        "composerContent": "",
+        "prompt": "依据连接的已确认分镜文字和所选首帧制作该镜头，保持角色身份、空间轴线及动作顺序。",
+        "size": "16:9",
+        "sizeLocked": true,
+        "count": 1,
+        "seconds": "6",
+        "videoReferenceMode": "first_frame"
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-film-workflow-v01-070",
+      "fromNodeId": "text-film-workflow-v01-05-03-video",
+      "toNodeId": "config-film-workflow-v01-05-03-video"
+    }
+  ]
+}

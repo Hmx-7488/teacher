@@ -1,0 +1,29 @@
+{
+  "version": "v16-K17-confirmation",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "userText": "确认继续下一步",
+  "scope": [
+    "K17"
+  ],
+  "confirmedStates": [
+    "K17转头完成异常静态终态"
+  ],
+  "notIncluded": [
+    "K11",
+    "运动过程",
+    "表演方案或视频"
+  ],
+  "selectedAssets": [
+    {
+      "id": "K17",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K17_转头异常终态_master_v01.png",
+      "width": 1619,
+      "height": 971,
+      "bytes": 2015235,
+      "sha256": "F9DC8761384CB898E1CD695C86C656CC0B617D193396E4C433A71CD37862A7E4",
+      "status": "已确认"
+    }
+  ],
+  "pixelsChanged": false
+}

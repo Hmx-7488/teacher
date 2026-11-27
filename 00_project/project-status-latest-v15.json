@@ -1,0 +1,44 @@
+{
+  "stage": "06-assets",
+  "version": "v15",
+  "status": "K17静态异常终态待人工确认",
+  "K16Confirmed": true,
+  "K11Confirmed": false,
+  "productionCounts": {
+    "plannedMotherTasks": 17,
+    "motherTasksWithImages": 17,
+    "approvedMotherTasks": 15,
+    "pendingMotherTasks": [
+      "K11",
+      "K17"
+    ],
+    "unmadeMotherTasks": [],
+    "currentSelectedKeyframePngFiles": 18,
+    "videoOutputs": 0
+  },
+  "canvasVerification": {
+    "pass": true,
+    "verifiedAt": "2026-10-13T07:40:10.746Z",
+    "exportZip": "03_assets/canvas-twist-v15.zip",
+    "proofScreenshot": "03_assets/canvas-twist-v15.png",
+    "report": "03_assets/canvas-twist-v15-verification.json",
+    "exactMediaHashes": 27,
+    "liveGraphMatchesExport": true,
+    "counts": {
+      "nodes": 78,
+      "connections": 86,
+      "images": 28,
+      "configs": 19,
+      "texts": 31,
+      "videos": 0,
+      "successImages": 27,
+      "reviewImages": 1
+    },
+    "protectedNodesUnchanged": 76,
+    "protectedEdgesUnchanged": 85,
+    "K16Confirmed": true,
+    "K11Confirmed": false,
+    "assetsStageComplete": false
+  },
+  "historyPreserved": true
+}

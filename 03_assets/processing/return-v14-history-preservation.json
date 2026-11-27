@@ -1,0 +1,28 @@
+{
+  "pass": true,
+  "changes": "append-only control documents; historical generation record unchanged; approval saved separately",
+  "files": [
+    {
+      "file": "00_project/project-status.md",
+      "originalBytes": 8765,
+      "currentBytes": 10420,
+      "originalSHA256": "B2358E113D5AE980FBB8698D985AD599A9D9B457EEE4A11DAA484CC5FBF89579",
+      "originalFullTextPreserved": true
+    },
+    {
+      "file": "00_project/routing.md",
+      "originalBytes": 1359,
+      "currentBytes": 3481,
+      "originalSHA256": "E63F8189C129C8E1A6304AE3006EA9682CE11CBD93E54131FA2D1A153CE1B2D8",
+      "originalFullTextPreserved": true
+    },
+    {
+      "file": "03_assets/assets-v13.md",
+      "originalBytes": 5143,
+      "currentBytes": 5478,
+      "originalSHA256": "5C406D87803914ECB51AE6C59B1D7139F039379F319F4973D16064586CE7716B",
+      "originalFullTextPreserved": true
+    }
+  ],
+  "historicalV13GenerationRecordUnchanged": true
+}

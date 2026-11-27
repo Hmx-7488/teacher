@@ -1,0 +1,9 @@
+{
+  "phase": "sync-v24",
+  "status": 200,
+  "observedAt": "2026-10-14T07:18:19.891Z",
+  "startOffset": 403304,
+  "endOffset": 419137,
+  "line": " PATCH /api/canvas/projects/canvas-WDJgOmkLjskTb1IL1TzNW 200 in 829ms (next.js: 229ms, proxy.ts: 256ms, application-code: 344ms)",
+  "notice": "HTTP save acknowledgment only; final remote reload/graph proof is still required."
+}

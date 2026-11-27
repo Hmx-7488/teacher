@@ -1,0 +1,24 @@
+{
+  "version": "assets-background-v08-approval",
+  "date": "2026-10-12",
+  "userStatement": "这次可以",
+  "approved": [
+    {
+      "id": "K03",
+      "file": "03_assets/images/K03_初次牵手_master_v04.png",
+      "sha256": "4315F1B691531CF6B4F4D5B5003ED2159C377CFE310E0F2A7EBA0DBB18E582D3"
+    },
+    {
+      "id": "K04",
+      "file": "03_assets/images/K04_三人牵手链_master_v05.png",
+      "sha256": "7073092138880201E8EEEACEF3F4DFC8812F71DB51519CB2044AA9F660927007"
+    }
+  ],
+  "fixedBackground": "03_assets/images/ENV04_折返楼梯_用户背景_v01.png",
+  "pending": [
+    "K05_教室门外窥课_master_v02.png"
+  ],
+  "canvasNoteId": "text-background-fixed-v08",
+  "canvasNoteContent": "固定背景替换 v08 · K03/K04 已确认\n用户确认：2026-10-12「这次可以」。\n左：K03 v04 初次牵手｜中：K04 v05 三人手链｜右：用户固定背景 ENV04 v01。\n后续镜头沿用这两张母图与固定背景。K05沿用v02，仍待确认。\n旧楼梯修订已撤回；原制作配置未运行，无视频输出。",
+  "scope": "只确认本轮展示的K03/K04固定背景替换图，不扩大到K05或视频。"
+}

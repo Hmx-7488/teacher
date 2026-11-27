@@ -1,0 +1,159 @@
+{
+  "kind": "canvas-image-size-correction",
+  "canvasId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "userAuthorization": "修正，需要什么信息跟我说",
+  "requestedSize": "1536x864",
+  "requestedAspectRatio": "16:9",
+  "quality": "auto（保持原值）",
+  "dimensionsRules": {
+    "widthMultipleOf16": true,
+    "heightMultipleOf16": true,
+    "exact16by9": true,
+    "totalPixels": 1327104,
+    "singleSideMax": 3840,
+    "pixelsMin": 655360,
+    "pixelsMax": 8294400
+  },
+  "checks": {
+    "changedConfigurationCount": 16,
+    "nodeCountBefore": 80,
+    "nodeCountAfter": 80,
+    "connectionCountBefore": 89,
+    "connectionCountAfter": 89,
+    "connectionsUnchanged": true,
+    "onlyNodeMetadataSizeChanged": true,
+    "reopenedCanvasCorrectedButtonCount": 16,
+    "reopenedCanvasOldSizeButtonCount": 0
+  },
+  "nodeDiffs": [
+    {
+      "id": "config-film-workflow-v01-K03-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K04-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K05-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K07-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K08-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K09-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K10-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K11-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K12-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K13-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K14-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K15-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K16-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-K17-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-01-01-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    },
+    {
+      "id": "config-film-workflow-v01-05-03-image",
+      "path": "metadata.size",
+      "before": "1600x900",
+      "after": "1536x864"
+    }
+  ],
+  "preserved": {
+    "allOtherNodeFields": true,
+    "videoConfigurationCount": 3,
+    "oldK03Failure": true,
+    "oldK10NeedsReview": true,
+    "selectedImages": true,
+    "K11PendingApproval": true
+  },
+  "generationSubmitted": false,
+  "actualOutputDimensionsNotInferredFromSize": true,
+  "modelSyncFinding": "参数选项参考当前逻辑模型能力档案；自定义宽高未完整匹配TT约束。普通比例会在后端转换为具体尺寸。",
+  "projectUiDiffs": [
+    {
+      "path": "viewport.k",
+      "before": 0.5856407928733679,
+      "after": 0.05
+    },
+    {
+      "path": "viewport.x",
+      "before": 86.74292331566198,
+      "after": 405.2670065915609
+    },
+    {
+      "path": "viewport.y",
+      "before": -2228.6511785685425,
+      "after": 115.20964166488142
+    },
+    {
+      "path": "updatedAt",
+      "before": "2026-10-13T10:32:33.253Z",
+      "after": "2026-10-13T10:41:29.376Z"
+    }
+  ]
+}

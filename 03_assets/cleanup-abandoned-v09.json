@@ -1,0 +1,202 @@
+{
+  "version": "cleanup-abandoned-v09",
+  "date": "2026-10-12",
+  "userInstruction": "继续下一步，前面生成的废弃图片可以清理",
+  "status": "已完成",
+  "scope": "仅16个明确弃用PNG；所有其他文件、原版合成输入、透明稿、已确认图片、K05待审图、文稿和旧ZIP保留",
+  "files": [
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v03.png",
+      "bytes": 3236527,
+      "sha256": "F257B4268AEFE3B37731BB5B24E30275FF2E37E4EA541C89CDAC32D317FE8FCD",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v01.png",
+      "bytes": 1881286,
+      "sha256": "F14E32E8CBE9D204BC9FBEACEFDAA55E858D65A2F17C2B0174B3E24E140DB66C",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v04.png",
+      "bytes": 3142007,
+      "sha256": "87871CEB1E6AFB5285D2031124B763D5DF08735693759F800AF9E673EAB686A4",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_背景替换_未采用场景稿_v08.png",
+      "bytes": 2200342,
+      "sha256": "0217353D8A0D3AED314FA9210F81DB0ACEF5C3479F9B38EE89F793C1A0D8AEED",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_固定背景_阴影前_v08.png",
+      "bytes": 3276284,
+      "sha256": "D683185449E0277BE324964F83B7EC08353E7B55119549470BFACDF64B046404",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_楼梯局部编辑_raw.png",
+      "bytes": 2061651,
+      "sha256": "B7A37FE00FACE54DD39CE54AA146B34E80D88B93A5D5A01999A8D7D9B5AAC40A",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_楼梯局部修订_before_seamfix.png",
+      "bytes": 3238030,
+      "sha256": "F6BA5F2B3D4511BE64532D3DCDD18715A51AE94E56D2B81BEAD2C5E1E1DDA0F6",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_上楼方向_attempt01.png",
+      "bytes": 2283550,
+      "sha256": "60613BB09BAA7C18CA3F8D16D0DAE7CE061831A6C1A1EF46F3E87A816049B42D",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_上楼方向_attempt02_wide.png",
+      "bytes": 2213892,
+      "sha256": "AE81354B824158958181770A8DAC658ED5631BE736161CF049E9A75362F9B8FD",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_折返楼梯_raw_v06.png",
+      "bytes": 2062429,
+      "sha256": "F621F7E01AC4E9A610758FE016AA719B3F441B247B587DA65928ADF5BAA81204",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K04_楼梯局部编辑_raw.png",
+      "bytes": 2001021,
+      "sha256": "CB21D6D6B9EBDEBB0DE0E3EA1F4934802286DE83F14AEA2A3337D2F33D162CC2",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K04_楼梯局部修订_before_seamfix.png",
+      "bytes": 3143923,
+      "sha256": "00DD91870C27E37DBB24D7DB93F333E87A32B0EED83995A2E1FC1807DC1A2567",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K04_三人牵手链_attempt01.png",
+      "bytes": 1974818,
+      "sha256": "03F682D98DF08775E0CBF50CC284B0755817E8928172C6B344705190C1312BE9",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K04_三人牵手链_attempt03.png",
+      "bytes": 1867347,
+      "sha256": "D7905767D1B692763425D0F666F7CD9B6B2BC1D9353EE47E7E2C00335360E7A8",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K04_折返楼梯_raw_v06.png",
+      "bytes": 1992312,
+      "sha256": "644D1457C7DFCCFA577A041FCA87F81DF903E2A7426DA0BA434C213C849A808E",
+      "removed": true
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K05_教室门外窥课_attempt01.png",
+      "bytes": 1913868,
+      "sha256": "BB4205BCDE28B4AF9834766D44EA714DFC54BBEFC40DC2EE37A5247D8B1582CF",
+      "removed": true
+    }
+  ],
+  "removedCount": 16,
+  "removedBytes": 38489287,
+  "preserved": [
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR01_男主_master_v01.png",
+      "sha256": "8D3C2EDC79A755986B0FBDC0B771D32F7E68B2AD301263193774BB59C753BED8"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR02_小美_master_v01.png",
+      "sha256": "311C89E1A3EFE802ADCA6BA20237C226DF30E8CF06337A7EDA8CC6C6DE7AC73C"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR03_小胖_master_v01.png",
+      "sha256": "F1A01EBDAFB1FEEC8EB63B5654003DAB64A5E5A4805D11541AB2F27AD828282E"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\CHR04_女老师_master_v01.png",
+      "sha256": "7E739C8A841FBD62DFA515A76C7988E37B1345B0FC2DA7ED99F3320597B17649"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV01_四楼走廊_master_v01.png",
+      "sha256": "8D7876922B0BE0B214A2348C0DD9845A4D6CC3EFBE587EA27E6D66D65FFDDED5"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV02_亡师教室_master_v01.png",
+      "sha256": "245459FFDF71FABF42C23ED240AECD47C52CD5861F969A5A4608A36111936443"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV03_校门小卖部_master_v01.png",
+      "sha256": "F215AF4CCAD701F92292CB6B331A3C1940F0F17478438207A888720BB8D59C4C"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\ENV04_折返楼梯_用户背景_v01.png",
+      "sha256": "600E62FE3E9504AA872006A1DFFD71B50AF01344D26CABEEA05FBBD407780790"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K01_教学楼入口_master_v01.png",
+      "sha256": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K02_楼梯劝阻_master_v01.png",
+      "sha256": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v01.png",
+      "sha256": "D79E100C9666DFCD982B41B1AEDE28F847204D7CC600C515A0057080B4E4975F"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v02.png",
+      "sha256": "EC375E4F5547D3C58BC6556A035C33DE9D68F546D7642B12E599742A6512F5C2"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v04.png",
+      "sha256": "4315F1B691531CF6B4F4D5B5003ED2159C377CFE310E0F2A7EBA0DBB18E582D3"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v02.png",
+      "sha256": "2FB2FAC8C1E2E68EF05812C031871CF814E0618C4AFE963BC25A3582AA818E79"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v03.png",
+      "sha256": "B93CB2EAFBDDD74178831F8602D21EFB21CD15FFACF64909BE642122CFFDAB4A"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K04_三人牵手链_master_v05.png",
+      "sha256": "7073092138880201E8EEEACEF3F4DFC8812F71DB51519CB2044AA9F660927007"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K05_教室门外窥课_master_v01.png",
+      "sha256": "020C432F19E8D83B2106FD4A2481BE812C52F8346017DEF54CCB0207097B2E7C"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K05_教室门外窥课_master_v02.png",
+      "sha256": "2C467C88C7689BFF45E1ADDC5B813C1C752ABE3E59234EF7F91EF08C9073B620"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K06_正常课堂_master_v01.png",
+      "sha256": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K07_同步停笔_master_v01.png",
+      "sha256": "0706044379F7B5019BBF0BBEAF9CA24CC10AF20CEC6D4107104B50FE3DFA5DD5"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\PRP01_手机_master_v01.png",
+      "sha256": "C79FB35AAE3384C5576800221B407E49D6C9E2EE2E1467A7D4D75F31F589A575"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K03_人物透明原稿_v08.png",
+      "sha256": "A1914B32C9FB118CD0CC32ECBE7E50DCD35352EE172BEB175ED93419DADAC394"
+    },
+    {
+      "path": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\variants\\K04_人物透明原稿_v08.png",
+      "sha256": "6A38B0B080485828137297BDA800FE352EF33F209A2A48C98ECD1665462B648A"
+    }
+  ],
+  "preservationPassed": true
+}

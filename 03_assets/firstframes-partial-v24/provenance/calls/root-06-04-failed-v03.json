@@ -1,0 +1,15 @@
+{
+  "shotId": "06-04",
+  "role": "first",
+  "prompt": "编辑参考图，生成写实校园恐怖片06-04独立首帧，横向16:9。严格保持教室、全部人物身份校服、灯光、黑板、倒椅、原桌沿手机与摄影机位置。近处右侧门口男主仍看向全班，他的左手扶门框，右手向室内小胖肩膀方向半伸并僵住，整只右手清晰可见，尚未缩回、转身或逃跑。小胖仍在倒椅旁地面，小美仍弯腰扶他。老师和同学保持参考图已经回头的同样笑容，中间远处一位学生刚开始从座位站起，其他人桌位不变。真人电影摄影、自然皮肤和手部解剖，不新增人物，不改变背景，不出现多余手，不加字幕水印。",
+  "references": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K10_全班回头同笑_master_v01.png"
+  ],
+  "tool": "built-in imagegen",
+  "status": "failed_no_output",
+  "attempts": 1,
+  "error": "image generation failed: network error: error sending request",
+  "sourcePath": null,
+  "localPath": null,
+  "actualPromptAvailable": true
+}

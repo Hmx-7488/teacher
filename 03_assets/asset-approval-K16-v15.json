@@ -1,0 +1,29 @@
+{
+  "version": "v15-K16-confirmation",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "userText": "确认，继续下一步",
+  "scope": [
+    "K16"
+  ],
+  "confirmedStates": [
+    "K16正常返走背面静态母图"
+  ],
+  "notIncluded": [
+    "K11",
+    "K17",
+    "动作或视频"
+  ],
+  "selectedAssets": [
+    {
+      "id": "K16",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K16_返走正常背面_master_v01.png",
+      "width": 1620,
+      "height": 971,
+      "bytes": 2109099,
+      "sha256": "248016227EBF14C8C18912EC34B66F3A60FAD6B78F4A52A8D630B2B6B749372A",
+      "status": "已确认"
+    }
+  ],
+  "pixelsChanged": false
+}

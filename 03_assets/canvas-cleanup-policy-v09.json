@@ -1,0 +1,685 @@
+{
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "referenceFile": "E:/develop/AIGC/亡师课堂/03_assets/canvas-background-v08.json",
+  "referenceNodeCount": 71,
+  "referenceConnectionCount": 82,
+  "referenceNodeIds": [
+    "image-7zy37CGE6VQJoAeJbTk7L",
+    "image-d2iVM0dbO9BIpNo-U4gH0",
+    "image-d9KrIBHWeVLaV8nCikGNi",
+    "image-cEQZxmRh81W9uU8XVMBm4",
+    "image-Hm9qg4eRaUgCWheYKcAxk",
+    "image-G1WtNKS9cJmwQY8A8DaRp",
+    "image-tFGd1LegTupCOaPk6-Laf",
+    "image-H-qoZi2K9Pa8gbxUEP3z4",
+    "text-JfR_MPGNV1HXLmApnTtUa",
+    "image-8Y9LPfxOD0tkjJd_XlDbZ",
+    "image-UveBHtZUAlonTR9P5spVV",
+    "image-AduMtLfgd2iD7YbSeM3gL",
+    "text-lb9mjPMXyNE18MH-lJhz-",
+    "text-film-workflow-v01-guide",
+    "text-film-workflow-v01-K03",
+    "config-film-workflow-v01-K03-image",
+    "text-film-workflow-v01-K04",
+    "config-film-workflow-v01-K04-image",
+    "text-film-workflow-v01-K05",
+    "config-film-workflow-v01-K05-image",
+    "text-film-workflow-v01-K07",
+    "config-film-workflow-v01-K07-image",
+    "text-film-workflow-v01-K08",
+    "config-film-workflow-v01-K08-image",
+    "text-film-workflow-v01-K09",
+    "config-film-workflow-v01-K09-image",
+    "text-film-workflow-v01-K10",
+    "config-film-workflow-v01-K10-image",
+    "text-film-workflow-v01-K11",
+    "config-film-workflow-v01-K11-image",
+    "text-film-workflow-v01-K12",
+    "config-film-workflow-v01-K12-image",
+    "text-film-workflow-v01-K13",
+    "config-film-workflow-v01-K13-image",
+    "text-film-workflow-v01-K14",
+    "config-film-workflow-v01-K14-image",
+    "text-film-workflow-v01-K15",
+    "config-film-workflow-v01-K15-image",
+    "text-film-workflow-v01-K16",
+    "config-film-workflow-v01-K16-image",
+    "text-film-workflow-v01-K17",
+    "config-film-workflow-v01-K17-image",
+    "text-film-workflow-v01-01-01-video",
+    "text-film-workflow-v01-01-01-image",
+    "config-film-workflow-v01-01-01-image",
+    "config-film-workflow-v01-01-01-video",
+    "text-film-workflow-v01-02-02-video",
+    "text-film-workflow-v01-02-02-ready",
+    "config-film-workflow-v01-02-02-video",
+    "text-film-workflow-v01-05-03-video",
+    "text-film-workflow-v01-05-03-image",
+    "config-film-workflow-v01-05-03-image",
+    "config-film-workflow-v01-05-03-video",
+    "image-QRX8EttI8LGsYc-19Q37o",
+    "image-Op3ZDTt3aKk1uFIXllzpC",
+    "image-rOculKEZEAYUJ1XmRbdKU",
+    "text-keyframes-batch02-v03",
+    "image-vChyah9O7g1kAKTtbT2qJ",
+    "image-Wx-BMUs0ZXzFLQgJjulVw",
+    "image-6Q-o_9eq9iFot_1XaGEhR",
+    "text-realism-revision-v04",
+    "image-ehhM_bUYbJPYHkGoUVOP2",
+    "image-Bd9QlbTknrq9LkLolPxRC",
+    "text-stairs-local-v05",
+    "text-stairs-restored-v07",
+    "image-i11Al8VXuvapmlePn8GwZ",
+    "image-Qj7gqlJUadn5P_FLDtJkd",
+    "image-EA4ttbdWalhfbQNXB_TTy",
+    "image-U2wvrmmTpiqkeXHmwadZb",
+    "image-PIxsEiaPNbxJllhuyMM72",
+    "text-background-fixed-v08"
+  ],
+  "referenceConnectionIds": [
+    "conn-film-workflow-v01-001",
+    "conn-film-workflow-v01-002",
+    "conn-film-workflow-v01-003",
+    "conn-film-workflow-v01-004",
+    "conn-film-workflow-v01-005",
+    "conn-film-workflow-v01-006",
+    "conn-film-workflow-v01-007",
+    "conn-film-workflow-v01-008",
+    "conn-film-workflow-v01-009",
+    "conn-film-workflow-v01-010",
+    "conn-film-workflow-v01-011",
+    "conn-film-workflow-v01-012",
+    "conn-film-workflow-v01-013",
+    "conn-film-workflow-v01-014",
+    "conn-film-workflow-v01-015",
+    "conn-film-workflow-v01-016",
+    "conn-film-workflow-v01-017",
+    "conn-film-workflow-v01-018",
+    "conn-film-workflow-v01-019",
+    "conn-film-workflow-v01-020",
+    "conn-film-workflow-v01-021",
+    "conn-film-workflow-v01-022",
+    "conn-film-workflow-v01-023",
+    "conn-film-workflow-v01-024",
+    "conn-film-workflow-v01-025",
+    "conn-film-workflow-v01-026",
+    "conn-film-workflow-v01-027",
+    "conn-film-workflow-v01-028",
+    "conn-film-workflow-v01-029",
+    "conn-film-workflow-v01-030",
+    "conn-film-workflow-v01-031",
+    "conn-film-workflow-v01-032",
+    "conn-film-workflow-v01-033",
+    "conn-film-workflow-v01-034",
+    "conn-film-workflow-v01-035",
+    "conn-film-workflow-v01-036",
+    "conn-film-workflow-v01-037",
+    "conn-film-workflow-v01-038",
+    "conn-film-workflow-v01-039",
+    "conn-film-workflow-v01-040",
+    "conn-film-workflow-v01-041",
+    "conn-film-workflow-v01-042",
+    "conn-film-workflow-v01-043",
+    "conn-film-workflow-v01-044",
+    "conn-film-workflow-v01-045",
+    "conn-film-workflow-v01-046",
+    "conn-film-workflow-v01-047",
+    "conn-film-workflow-v01-048",
+    "conn-film-workflow-v01-049",
+    "conn-film-workflow-v01-050",
+    "conn-film-workflow-v01-051",
+    "conn-film-workflow-v01-052",
+    "conn-film-workflow-v01-053",
+    "conn-film-workflow-v01-054",
+    "conn-film-workflow-v01-055",
+    "conn-film-workflow-v01-056",
+    "conn-film-workflow-v01-057",
+    "conn-film-workflow-v01-058",
+    "conn-film-workflow-v01-059",
+    "conn-film-workflow-v01-060",
+    "conn-film-workflow-v01-061",
+    "conn-film-workflow-v01-062",
+    "conn-film-workflow-v01-063",
+    "conn-film-workflow-v01-064",
+    "conn-film-workflow-v01-065",
+    "conn-film-workflow-v01-066",
+    "conn-film-workflow-v01-067",
+    "conn-film-workflow-v01-068",
+    "conn-film-workflow-v01-069",
+    "conn-film-workflow-v01-070",
+    "conn-keyframes-batch02-v03-K03-result",
+    "conn-keyframes-batch02-v03-K04-result",
+    "conn-keyframes-batch02-v03-K05-result",
+    "conn-realism-v04-K03",
+    "conn-realism-v04-K04",
+    "conn-realism-v04-K05",
+    "conn-stairs-local-v05-K03",
+    "conn-stairs-local-v05-K04",
+    "conn-stairs-restored-v07-K03",
+    "conn-stairs-restored-v07-K04",
+    "conn-background-fixed-v08-K03",
+    "conn-background-fixed-v08-K04"
+  ],
+  "deleteNodes": [
+    {
+      "id": "image-QRX8EttI8LGsYc-19Q37o",
+      "type": "image",
+      "title": "K03_初次牵手_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-131705-4d09f9c7-5210-45e6-8cce-c3a33a225c8d.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-131705-4d09f9c7-5210-45e6-8cce-c3a33a225c8d.png"
+    },
+    {
+      "id": "image-Op3ZDTt3aKk1uFIXllzpC",
+      "type": "image",
+      "title": "K04_三人牵手链_master_v02.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-131812-acba1778-7f5c-4db7-9594-9e3a6157c3ba.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-131812-acba1778-7f5c-4db7-9594-9e3a6157c3ba.png"
+    },
+    {
+      "id": "image-rOculKEZEAYUJ1XmRbdKU",
+      "type": "image",
+      "title": "K05_教室门外窥课_master_v01.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-131842-9f095b65-90f8-4f9b-9d01-e967e2717985.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-131842-9f095b65-90f8-4f9b-9d01-e967e2717985.png"
+    },
+    {
+      "id": "image-vChyah9O7g1kAKTtbT2qJ",
+      "type": "image",
+      "title": "K03_初次牵手_master_v02.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-141709-001fe21b-2d32-4b4f-bfa0-18d4e9e479f5.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-141709-001fe21b-2d32-4b4f-bfa0-18d4e9e479f5.png"
+    },
+    {
+      "id": "image-Wx-BMUs0ZXzFLQgJjulVw",
+      "type": "image",
+      "title": "K04_三人牵手链_master_v03.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-141914-f7411d40-4b63-433e-8410-4a02a5692710.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-141914-f7411d40-4b63-433e-8410-4a02a5692710.png"
+    },
+    {
+      "id": "image-ehhM_bUYbJPYHkGoUVOP2",
+      "type": "image",
+      "title": "K03_初次牵手_master_v03.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-153512-c9cae6de-5c6e-4c46-8c3f-45f5667f4b56.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-153512-c9cae6de-5c6e-4c46-8c3f-45f5667f4b56.png"
+    },
+    {
+      "id": "image-Bd9QlbTknrq9LkLolPxRC",
+      "type": "image",
+      "title": "K04_三人牵手链_master_v04.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-153513-15a0359d-2ad9-4d90-a4ab-f015c9043865.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-153513-15a0359d-2ad9-4d90-a4ab-f015c9043865.png"
+    },
+    {
+      "id": "image-i11Al8VXuvapmlePn8GwZ",
+      "type": "image",
+      "title": "K03_初次牵手_master_v02.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-170001-0a0d246b-1055-471c-b57d-47c40f6f249e.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-170001-0a0d246b-1055-471c-b57d-47c40f6f249e.png"
+    },
+    {
+      "id": "image-Qj7gqlJUadn5P_FLDtJkd",
+      "type": "image",
+      "title": "K04_三人牵手链_master_v03.png",
+      "storageKey": "permanent/2026/10/12/images/20261012-170428-95063686-2f6a-4370-81c8-72317ca8c2c0.png",
+      "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-170428-95063686-2f6a-4370-81c8-72317ca8c2c0.png"
+    },
+    {
+      "id": "text-keyframes-batch02-v03",
+      "type": "text",
+      "title": "第二批关键帧 v03｜待人工确认"
+    },
+    {
+      "id": "text-realism-revision-v04",
+      "type": "text",
+      "title": "真实感修订 v04｜待人工确认"
+    },
+    {
+      "id": "text-stairs-local-v05",
+      "type": "text",
+      "title": "楼梯走向局部修订 v05｜待人工确认"
+    },
+    {
+      "id": "text-stairs-restored-v07",
+      "type": "text",
+      "title": "原版已恢复"
+    }
+  ],
+  "deleteEdges": [
+    {
+      "id": "conn-keyframes-batch02-v03-K03-result",
+      "toNodeId": "image-QRX8EttI8LGsYc-19Q37o",
+      "fromNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "id": "conn-keyframes-batch02-v03-K04-result",
+      "toNodeId": "image-Op3ZDTt3aKk1uFIXllzpC",
+      "fromNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "id": "conn-keyframes-batch02-v03-K05-result",
+      "toNodeId": "image-rOculKEZEAYUJ1XmRbdKU",
+      "fromNodeId": "config-film-workflow-v01-K05-image"
+    },
+    {
+      "id": "conn-realism-v04-K03",
+      "toNodeId": "image-vChyah9O7g1kAKTtbT2qJ",
+      "fromNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "id": "conn-realism-v04-K04",
+      "toNodeId": "image-Wx-BMUs0ZXzFLQgJjulVw",
+      "fromNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "id": "conn-stairs-local-v05-K03",
+      "toNodeId": "image-ehhM_bUYbJPYHkGoUVOP2",
+      "fromNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "id": "conn-stairs-local-v05-K04",
+      "toNodeId": "image-Bd9QlbTknrq9LkLolPxRC",
+      "fromNodeId": "config-film-workflow-v01-K04-image"
+    },
+    {
+      "id": "conn-stairs-restored-v07-K03",
+      "toNodeId": "image-i11Al8VXuvapmlePn8GwZ",
+      "fromNodeId": "config-film-workflow-v01-K03-image"
+    },
+    {
+      "id": "conn-stairs-restored-v07-K04",
+      "toNodeId": "image-Qj7gqlJUadn5P_FLDtJkd",
+      "fromNodeId": "config-film-workflow-v01-K04-image"
+    }
+  ],
+  "protectedNodes": [
+    {
+      "id": "image-7zy37CGE6VQJoAeJbTk7L",
+      "type": "image",
+      "title": "CHR01_男主_master_v01.png"
+    },
+    {
+      "id": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "type": "image",
+      "title": "CHR02_小美_master_v01.png"
+    },
+    {
+      "id": "image-d9KrIBHWeVLaV8nCikGNi",
+      "type": "image",
+      "title": "CHR03_小胖_master_v01.png"
+    },
+    {
+      "id": "image-cEQZxmRh81W9uU8XVMBm4",
+      "type": "image",
+      "title": "CHR04_女老师_master_v01.png"
+    },
+    {
+      "id": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "type": "image",
+      "title": "ENV01_四楼走廊_master_v01.png"
+    },
+    {
+      "id": "image-G1WtNKS9cJmwQY8A8DaRp",
+      "type": "image",
+      "title": "ENV02_亡师教室_master_v01.png"
+    },
+    {
+      "id": "image-tFGd1LegTupCOaPk6-Laf",
+      "type": "image",
+      "title": "ENV03_校门小卖部_master_v01.png"
+    },
+    {
+      "id": "image-H-qoZi2K9Pa8gbxUEP3z4",
+      "type": "image",
+      "title": "PRP01_手机_master_v01.png"
+    },
+    {
+      "id": "text-JfR_MPGNV1HXLmApnTtUa",
+      "type": "text",
+      "title": "Note"
+    },
+    {
+      "id": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+      "type": "image",
+      "title": "K01_教学楼入口_master_v01.png"
+    },
+    {
+      "id": "image-UveBHtZUAlonTR9P5spVV",
+      "type": "image",
+      "title": "K02_楼梯劝阻_master_v01.png"
+    },
+    {
+      "id": "image-AduMtLfgd2iD7YbSeM3gL",
+      "type": "image",
+      "title": "K06_正常课堂_master_v01.png"
+    },
+    {
+      "id": "text-lb9mjPMXyNE18MH-lJhz-",
+      "type": "text",
+      "title": "Note"
+    },
+    {
+      "id": "text-film-workflow-v01-guide",
+      "type": "text",
+      "title": "工作流 v01｜使用顺序"
+    },
+    {
+      "id": "text-film-workflow-v01-K03",
+      "type": "text",
+      "title": "K03｜男主与小美意外牵手 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K03-image",
+      "type": "config",
+      "title": "K03｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K04",
+      "type": "text",
+      "title": "K04｜换手后的三人链 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K04-image",
+      "type": "config",
+      "title": "K04｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K05",
+      "type": "text",
+      "title": "K05｜四楼后门与窥课 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K05-image",
+      "type": "config",
+      "title": "K05｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K07",
+      "type": "text",
+      "title": "K07｜两轮同步书写 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K07-image",
+      "type": "config",
+      "title": "K07｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K08",
+      "type": "text",
+      "title": "K08｜小胖失神与老师逼近 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K08-image",
+      "type": "config",
+      "title": "K08｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K09",
+      "type": "text",
+      "title": "K09｜倒椅、扶人和后门 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K09-image",
+      "type": "config",
+      "title": "K09｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K10",
+      "type": "text",
+      "title": "K10｜全班回头同笑 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K10-image",
+      "type": "config",
+      "title": "K10｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K11",
+      "type": "text",
+      "title": "K11｜四楼电梯等待 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K11-image",
+      "type": "config",
+      "title": "K11｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K12",
+      "type": "text",
+      "title": "K12｜一楼门厅逃出 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K12-image",
+      "type": "config",
+      "title": "K12｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K13",
+      "type": "text",
+      "title": "K13｜蚂蚁涌出砖缝 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K13-image",
+      "type": "config",
+      "title": "K13｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K14",
+      "type": "text",
+      "title": "K14｜暖光、人群与重逢 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K14-image",
+      "type": "config",
+      "title": "K14｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K15",
+      "type": "text",
+      "title": "K15｜第二次牵手与返回选择 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K15-image",
+      "type": "config",
+      "title": "K15｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K16",
+      "type": "text",
+      "title": "K16｜返走正常背面与握紧 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K16-image",
+      "type": "config",
+      "title": "K16｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-K17",
+      "type": "text",
+      "title": "K17｜转头完成的异常终态 · 待制作"
+    },
+    {
+      "id": "config-film-workflow-v01-K17-image",
+      "type": "config",
+      "title": "待 K16 图片｜K17｜关键帧图片"
+    },
+    {
+      "id": "text-film-workflow-v01-01-01-video",
+      "type": "text",
+      "title": "01-01｜视频镜头要求"
+    },
+    {
+      "id": "text-film-workflow-v01-01-01-image",
+      "type": "text",
+      "title": "01-01｜先派生首帧"
+    },
+    {
+      "id": "config-film-workflow-v01-01-01-image",
+      "type": "config",
+      "title": "01-01｜镜头首帧图片"
+    },
+    {
+      "id": "config-film-workflow-v01-01-01-video",
+      "type": "config",
+      "title": "01-01｜视频 · 待首帧"
+    },
+    {
+      "id": "text-film-workflow-v01-02-02-video",
+      "type": "text",
+      "title": "02-02｜视频镜头要求"
+    },
+    {
+      "id": "text-film-workflow-v01-02-02-ready",
+      "type": "text",
+      "title": "02-02｜首帧已选"
+    },
+    {
+      "id": "config-film-workflow-v01-02-02-video",
+      "type": "config",
+      "title": "02-02｜视频 · 首帧已选"
+    },
+    {
+      "id": "text-film-workflow-v01-05-03-video",
+      "type": "text",
+      "title": "05-03｜视频镜头要求"
+    },
+    {
+      "id": "text-film-workflow-v01-05-03-image",
+      "type": "text",
+      "title": "05-03｜先派生首帧"
+    },
+    {
+      "id": "config-film-workflow-v01-05-03-image",
+      "type": "config",
+      "title": "05-03｜镜头首帧图片"
+    },
+    {
+      "id": "config-film-workflow-v01-05-03-video",
+      "type": "config",
+      "title": "05-03｜视频 · 待首帧"
+    },
+    {
+      "id": "image-6Q-o_9eq9iFot_1XaGEhR",
+      "type": "image",
+      "title": "K05_教室门外窥课_master_v02.png"
+    },
+    {
+      "id": "image-EA4ttbdWalhfbQNXB_TTy",
+      "type": "image",
+      "title": "ENV04_折返楼梯_用户背景_v01.png"
+    },
+    {
+      "id": "image-U2wvrmmTpiqkeXHmwadZb",
+      "type": "image",
+      "title": "K03_初次牵手_master_v04.png"
+    },
+    {
+      "id": "image-PIxsEiaPNbxJllhuyMM72",
+      "type": "image",
+      "title": "K04_三人牵手链_master_v05.png"
+    },
+    {
+      "id": "text-background-fixed-v08",
+      "type": "text",
+      "title": "固定背景替换v08｜待人工确认"
+    }
+  ],
+  "protectedConnectionIds": [
+    "conn-film-workflow-v01-001",
+    "conn-film-workflow-v01-002",
+    "conn-film-workflow-v01-003",
+    "conn-film-workflow-v01-004",
+    "conn-film-workflow-v01-005",
+    "conn-film-workflow-v01-006",
+    "conn-film-workflow-v01-007",
+    "conn-film-workflow-v01-008",
+    "conn-film-workflow-v01-009",
+    "conn-film-workflow-v01-010",
+    "conn-film-workflow-v01-011",
+    "conn-film-workflow-v01-012",
+    "conn-film-workflow-v01-013",
+    "conn-film-workflow-v01-014",
+    "conn-film-workflow-v01-015",
+    "conn-film-workflow-v01-016",
+    "conn-film-workflow-v01-017",
+    "conn-film-workflow-v01-018",
+    "conn-film-workflow-v01-019",
+    "conn-film-workflow-v01-020",
+    "conn-film-workflow-v01-021",
+    "conn-film-workflow-v01-022",
+    "conn-film-workflow-v01-023",
+    "conn-film-workflow-v01-024",
+    "conn-film-workflow-v01-025",
+    "conn-film-workflow-v01-026",
+    "conn-film-workflow-v01-027",
+    "conn-film-workflow-v01-028",
+    "conn-film-workflow-v01-029",
+    "conn-film-workflow-v01-030",
+    "conn-film-workflow-v01-031",
+    "conn-film-workflow-v01-032",
+    "conn-film-workflow-v01-033",
+    "conn-film-workflow-v01-034",
+    "conn-film-workflow-v01-035",
+    "conn-film-workflow-v01-036",
+    "conn-film-workflow-v01-037",
+    "conn-film-workflow-v01-038",
+    "conn-film-workflow-v01-039",
+    "conn-film-workflow-v01-040",
+    "conn-film-workflow-v01-041",
+    "conn-film-workflow-v01-042",
+    "conn-film-workflow-v01-043",
+    "conn-film-workflow-v01-044",
+    "conn-film-workflow-v01-045",
+    "conn-film-workflow-v01-046",
+    "conn-film-workflow-v01-047",
+    "conn-film-workflow-v01-048",
+    "conn-film-workflow-v01-049",
+    "conn-film-workflow-v01-050",
+    "conn-film-workflow-v01-051",
+    "conn-film-workflow-v01-052",
+    "conn-film-workflow-v01-053",
+    "conn-film-workflow-v01-054",
+    "conn-film-workflow-v01-055",
+    "conn-film-workflow-v01-056",
+    "conn-film-workflow-v01-057",
+    "conn-film-workflow-v01-058",
+    "conn-film-workflow-v01-059",
+    "conn-film-workflow-v01-060",
+    "conn-film-workflow-v01-061",
+    "conn-film-workflow-v01-062",
+    "conn-film-workflow-v01-063",
+    "conn-film-workflow-v01-064",
+    "conn-film-workflow-v01-065",
+    "conn-film-workflow-v01-066",
+    "conn-film-workflow-v01-067",
+    "conn-film-workflow-v01-068",
+    "conn-film-workflow-v01-069",
+    "conn-film-workflow-v01-070",
+    "conn-realism-v04-K05",
+    "conn-background-fixed-v08-K03",
+    "conn-background-fixed-v08-K04"
+  ],
+  "preserveLiveNoteId": "text-background-fixed-v08",
+  "newSources": {
+    "K07": "config-film-workflow-v01-K07-image",
+    "K08": "config-film-workflow-v01-K08-image",
+    "K09": "config-film-workflow-v01-K09-image"
+  },
+  "defaultNewNoteId": "text-classroom-keyframes-v09",
+  "expectedAfterCleanup": {
+    "nodes": 58,
+    "connections": 73,
+    "images": 15,
+    "configs": 19,
+    "texts": 24,
+    "videos": 0
+  },
+  "expectedComplete": {
+    "nodes": 62,
+    "connections": 76,
+    "images": 18,
+    "configs": 19,
+    "texts": 25,
+    "videos": 0
+  }
+}

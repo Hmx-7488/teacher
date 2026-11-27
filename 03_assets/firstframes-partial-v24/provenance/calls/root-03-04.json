@@ -1,0 +1,11 @@
+{
+  "shotId": "03-04",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-aa440e8c-4756-423e-80b0-b41714a95eaf.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_03-04_v01.png",
+  "prompt": "制作03-04换手开始前的独立起始画面，一张照片级真实电影剧照。图片一仅锁定同三人校服、体型和平台背景，图片二锁黑色手机。机位拍三人腰部到大腿中段的手部近景，左到右仍小美、小胖、男主；背景为同一折返楼梯平台，三分法构图。此刻三人还未构成牵手链：小美本人左手悬在小胖前方，手掌自然放松；小胖本人右手握唯一黑色手机，正停在自己上衣右侧衣兜口外，手机尚未完全收进，右手因持手机尚未接小美的手；小胖本人左手自然垂下空着；男主本人右手在小美左手旁轻抬、准备引导交手但尚未接触，小美本人右手和男主本人左手均自然垂下。明确展示各袖口连续到各自手腕，六只手各归各身、手指数量正确，没有任何握住状态。人物真实皮肤与校服织纹，冷白原壁灯照明，宽幅16:9高清，整个手机和关键手完整入画。",
+  "refs": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v05.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/PRP01_手机_master_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate"
+}

@@ -1,0 +1,11 @@
+{
+  "shotId": "04-04",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-130e8077-e354-412f-96de-67eb5692e142.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_04-04_v01.png",
+  "prompt": "为04-04制作挡门动作开始前的一张专用首帧。以第一张图锁定男主刚退开的位置，以第二张已确认图锁同一后门、手链、冷走廊和正常暖课堂。保持原机位，画面左到右为男主、小胖、小美；男主在左边稍退半步、尚未回到两人身旁，表情犹豫。小胖靠近原后门，空着的本人左手抬到门框附近但尚未触门或推门，本人右手仍轻握小美本人左手；小美左手尚未松开，自己的右手停在胸前准备抬去挡小胖的推门手、尚未接触。原唯一黑手机在小胖衣兜内不露出。后门维持原窄暖光缝隙，老师同学正常上课；原墙漆、门牌、左楼梯及远电梯结构完整不翻转。关键手腕和门框完整同框，合理接触与遮挡，真实演员皮肤布料自然表情，三分法构图，横幅16:9尽可能高清，单张摄影剧照。",
+  "refs": [
+    "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_04-03_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K05_教室门外窥课_master_v02.png"
+  ],
+  "reviewStatus": "reviewed_candidate"
+}

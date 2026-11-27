@@ -1,0 +1,16 @@
+{
+  "navigationPerformed": true,
+  "navigationPerformedAt": "2026-10-14T09:06:26.548Z",
+  "navigationMethod": "reload",
+  "canonicalURL": "http://localhost:3002/canvas/canvas-WDJgOmkLjskTb1IL1TzNW",
+  "rootReportedActualReopen": true,
+  "pass": true,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "saveProofSHA256": "17ED145869DF57757AC9182865A672BBABE810CDD5DF7C31D7DB673173BC4F4F",
+  "readbackResultSHA256": "3A0CBFD6B51C7B21A5EDDFC4153DDAB028A419E2D295B6FB69DD09C2C38C6B66",
+  "finalArchiveSHA256": "685167E86B8F7E8288D4EAE43F0BF585293A69D385E72F475EC19BF003D66DD2",
+  "counts": {
+    "nodes": 254,
+    "connections": 144
+  }
+}

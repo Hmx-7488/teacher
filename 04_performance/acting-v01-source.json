@@ -1,0 +1,80 @@
+{
+  "stage": "07-acting",
+  "status": "待人工确认",
+  "date": "2026-10-13",
+  "userText": "确认继续下一步",
+  "scope": [
+    "11-04"
+  ],
+  "durationSeconds": 7,
+  "professionalOutput": "04_performance/acting-v01.md",
+  "references": [
+    "02_script/screenplay.md",
+    "05_shots/storyboard-v01.md",
+    "03_assets/assets-v01.md",
+    "03_assets/asset-approval-K16-v15.json",
+    "03_assets/asset-approval-K17-v16.json"
+  ],
+  "K17Confirmed": true,
+  "K11Confirmed": false,
+  "videoOutputs": 0,
+  "audioOutputs": 0,
+  "canvasVerification": {
+    "pass": true,
+    "verifiedAt": "2026-10-13T08:55:35.828Z",
+    "exportZip": "04_performance/canvas-acting-v16.zip",
+    "report": "04_performance/canvas-acting-v16-verification.json",
+    "screenshot": "04_performance/canvas-acting-v16.png",
+    "counts": {
+      "nodes": 80,
+      "connections": 89,
+      "images": 29,
+      "configs": 19,
+      "texts": 32,
+      "videos": 0,
+      "successImages": 27,
+      "reviewImages": 1,
+      "errorImages": 1,
+      "idleConfigs": 18,
+      "errorConfigs": 1
+    },
+    "mediaHashes": 27,
+    "liveGraphMatchesExport": true,
+    "protectedCurrentNodes": 79,
+    "protectedCurrentEdges": 87,
+    "retainedPriorDrift": true,
+    "K17Confirmed": true,
+    "K11Confirmed": false,
+    "actingReviewStatus": "待确认"
+  },
+  "documentSHA256": "19664705A0D23EDBC9E8398DB4B9E3DAE56E03280EDD16BE1BE9D2AC128C3335",
+  "review": {
+    "pass": true,
+    "scope": "11-04 7秒文稿语义与节拍，待人工确认",
+    "continuousBeats": [
+      [
+        0,
+        0.8
+      ],
+      [
+        0.8,
+        3.8
+      ],
+      [
+        3.8,
+        4.4
+      ],
+      [
+        4.4,
+        6.2
+      ],
+      [
+        6.2,
+        7
+      ]
+    ],
+    "extraHandWithdrawal": false,
+    "lipMovementDuringDialogue": true,
+    "videoMovementVerified": false
+  }
+}

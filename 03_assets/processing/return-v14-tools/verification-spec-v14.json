@@ -1,0 +1,22 @@
+{
+  "images": {
+    "K16": {
+      "id": "image-pKmbKXQUcHMCl8zL1bEA0",
+      "title": "K16_返走正常背面_master_v01.png",
+      "sha256": "248016227EBF14C8C18912EC34B66F3A60FAD6B78F4A52A8D630B2B6B749372A",
+      "naturalWidth": 1620,
+      "naturalHeight": 971,
+      "width": 960,
+      "height": 575.4074074074074,
+      "x": 3200,
+      "y": 11300
+    }
+  },
+  "note": {
+    "id": "text-return-keyframe-v14",
+    "x": 3200,
+    "y": 11000,
+    "width": 960,
+    "height": 240
+  }
+}

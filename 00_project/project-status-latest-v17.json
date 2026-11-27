@@ -1,0 +1,19 @@
+{
+  "stage": "07-acting",
+  "status": "11-04表演v01已确认",
+  "userText": "确认，下一步做什么",
+  "approvedActingShots": [
+    "11-04"
+  ],
+  "pendingMotherTasks": [
+    "K11"
+  ],
+  "K17Confirmed": true,
+  "nextSuggestedStage": "08-cinedance",
+  "nextScope": "11-04",
+  "nextStageExecuted": false,
+  "videoOutputs": 0,
+  "audioOutputs": 0,
+  "confirmationFile": "04_performance/acting-approval-v01-v17.json",
+  "canvasChangedThisTurn": false
+}

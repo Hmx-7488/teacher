@@ -1,0 +1,91 @@
+{
+  "sourceFile": "E:/develop/AIGC/VOZEB/.tmp-film-video-test-v20/canvas-video-test-v20-snapshot.json",
+  "sourceCounts": {
+    "nodes": 82,
+    "connections": 91
+  },
+  "actualCounts": {
+    "nodes": 83,
+    "connections": 91,
+    "images": 30,
+    "texts": 32,
+    "configs": 20,
+    "videos": 1
+  },
+  "actualSHA256": "27f47665c0e59c570ebe80da8d0eabe573f84735fab7cf3e32624a9b92da7231",
+  "allActual83NodesFrozen": true,
+  "allActual91EdgesFrozen": true,
+  "nativeMediaEvidence": {
+    "fileSHA256": "92B7B083149A46C1ED29FBB56EEDF7F44740DC45A923CF1F0126CA2C2AF790B5",
+    "archiveSHA256": "2B217C74C9C3CDC52CC8C3F21BA5FCBAF1F13009C07768B3B3F29F75810F438E",
+    "images": {
+      "image-UveBHtZUAlonTR9P5spVV": {
+        "nodeId": "image-UveBHtZUAlonTR9P5spVV",
+        "title": "K02_楼梯劝阻_master_v01.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022032-0dd2996b-a1c0-450d-83f8-34bb5bcae848.png",
+        "mimeType": "image/png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "A2ECC5BBA878D2DBEA8A8D4EC1FE1CD80AE8920E5EA40D867F616446D832D01A",
+        "bytes": 1978124
+      },
+      "image-U2wvrmmTpiqkeXHmwadZb": {
+        "nodeId": "image-U2wvrmmTpiqkeXHmwadZb",
+        "title": "K03_初次牵手_master_v04.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173612-745065fe-ebb8-48d6-97d9-fa0fa97444fc.png",
+        "mimeType": "image/png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "4315F1B691531CF6B4F4D5B5003ED2159C377CFE310E0F2A7EBA0DBB18E582D3",
+        "bytes": 3276268
+      },
+      "image-PIxsEiaPNbxJllhuyMM72": {
+        "nodeId": "image-PIxsEiaPNbxJllhuyMM72",
+        "title": "K04_三人牵手链_master_v05.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-173647-8b986543-b7d4-4063-851d-eff234fe35c2.png",
+        "mimeType": "image/png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "7073092138880201E8EEEACEF3F4DFC8812F71DB51519CB2044AA9F660927007",
+        "bytes": 3141545
+      },
+      "image-6Q-o_9eq9iFot_1XaGEhR": {
+        "nodeId": "image-6Q-o_9eq9iFot_1XaGEhR",
+        "title": "K05_教室门外窥课_master_v02.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-142315-22b9af4c-5226-48ab-8e31-873a3498e096.png",
+        "mimeType": "image/png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "2C467C88C7689BFF45E1ADDC5B813C1C752ABE3E59234EF7F91EF08C9073B620",
+        "bytes": 1949250
+      },
+      "image-AduMtLfgd2iD7YbSeM3gL": {
+        "nodeId": "image-AduMtLfgd2iD7YbSeM3gL",
+        "title": "K06_正常课堂_master_v01.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022156-d6cd0231-1942-4fc4-b4eb-6bde34cb6ee5.png",
+        "mimeType": "image/png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "783CADFC426B57F6053F44D73369E909F1BE99A1E864ED2A36740EDB0BC190BE",
+        "bytes": 2038021
+      },
+      "image-8Y9LPfxOD0tkjJd_XlDbZ": {
+        "nodeId": "image-8Y9LPfxOD0tkjJd_XlDbZ",
+        "title": "K01_教学楼入口_master_v01.png",
+        "storageKey": "permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+        "serverUrl": "/api/reference-assets/permanent/2026/10/12/images/20261012-022239-fdd68269-a405-4f74-9341-e67e48cf9b00.png",
+        "mimeType": "image/png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "A3B8FF4A163CB0CCC84B643E27B5107ED7208F3634ED5789E7B04091F6152935",
+        "bytes": 2175020
+      }
+    }
+  },
+  "noGenerationRequested": true
+}

@@ -1,0 +1,230 @@
+{
+  "version": "prompt-polish-v28",
+  "stage": "08-cinedance",
+  "status": "52镜提示词已逐镜精修并同步；动态待逐镜验收，K11五镜继续待确认",
+  "lastAction": "同步52个视频配置的prompt/composerContent、52个shot文本及索引追加；所有原结果和连线保留",
+  "canvasChangedThisTurn": true,
+  "approvedActingShots": [
+    "11-04"
+  ],
+  "K17Confirmed": true,
+  "K11Confirmed": false,
+  "selectionPending": 5,
+  "selectionPendingShotIds": [
+    "07-02",
+    "08-01",
+    "08-02",
+    "08-03",
+    "08-04"
+  ],
+  "allShotsReady": false,
+  "overallProjectComplete": false,
+  "noGenerationRequested": true,
+  "newVideoOutputs": 0,
+  "historicalStatus": {
+    "sourceFile": "00_project/project-status-latest-prompt-fill-v26.json",
+    "archivedFullSnapshot": "07_video/canvas-prompts-polished-v28/preceding-status-full-v26.json",
+    "sha256": "28863A7B2D8B3FF1AF5B32E7C11B814B5E47AD87886525AAB56C74D6A98004AC",
+    "historicalCountsAreNotCurrentTotals": true
+  },
+  "promptPolishV28": {
+    "refinedShots": 52,
+    "promptFile": "06_prompts/video-prompts-polished-v28.json",
+    "promptFileSHA256": "E67EEF6A57DB746E3B089ED50846278F26C8CEFB53AC1B0861A05C663DBC345E",
+    "document": "06_prompts/cinedance-polished-v28.md",
+    "creativeReview": "06_prompts/creative-review-v28.json",
+    "textRefined": true,
+    "dynamicAcceptancePending": true,
+    "originalV25PromptFileUnchanged": true,
+    "user01_01OutwardMovementPreserved": true
+  },
+  "canvasFinal": {
+    "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+    "nodes": 256,
+    "connections": 147,
+    "updatedVideoConfigs": 52,
+    "updatedShotTexts": 52,
+    "updatedIndexNodes": 1,
+    "totalUpdatedNodes": 105,
+    "selectedFirstFrames": 47,
+    "selectedTailFrames": 1,
+    "mediaFiles": 78,
+    "videoNodes": 7,
+    "videoMediaFiles": 3,
+    "sourceGraphSHA256": "ddde620114cdc658f47212ceeb99fb690854edf4c6261a4756d4f81186d85df6",
+    "finalGraphSHA256": "264b12ed5d4c6aec6c062b8831b165ead632aa296ffc5fac6a69e560da41fc9d",
+    "sourceArchive": "07_video/canvas-prompts-polished-v28/source-native-v28.zip",
+    "archive": "07_video/canvas-prompts-polished-v28/canvas-prompts-polished-v28.zip",
+    "verification": "07_video/canvas-prompts-polished-v28/verification-v28.json",
+    "liveGraphMatchesExport": true,
+    "applyCallbackEvidence": {
+      "mode": "known-apply-callback-header-anomaly-with-independent-persistence-verification",
+      "requestId": "3f3ef4f8-ac70-4972-b6c6-0d4e274152a4",
+      "originalCallbackFileSHA256": "83DE1B5701BFE2ED12836100C3A44A4FDF80E6152B35CCCF8821C93F1C133AF0",
+      "originalCallbackError": "Actual apply callback failed protection: Project title and image-size setting are protected",
+      "originalCallbackBytesPreserved": true,
+      "headerProtectionPassed": false,
+      "observedCallbackHeader": {
+        "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+        "title": "未命名画布",
+        "imageSize": "1:1"
+      },
+      "expectedHeader": {
+        "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+        "title": "亡师课堂｜角色与场景参考",
+        "imageSize": "auto"
+      },
+      "applyGraphOnlyAudit": {
+        "pass": true,
+        "scope": "nodes-and-connections-only",
+        "headerProtectionPassed": false,
+        "originalCallbackErrorRetained": true,
+        "counts": {
+          "nodes": 256,
+          "connections": 147
+        },
+        "appliedTargetNodes": 105,
+        "updatedNodes": 105,
+        "protectedNodesUnchanged": 151,
+        "protectedEdgesUnchanged": 147,
+        "noGenerationRequested": true
+      },
+      "independentNativeReadHeader": {
+        "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+        "title": "亡师课堂｜角色与场景参考",
+        "imageSize": "auto"
+      },
+      "independentNativeReadAudit": {
+        "pass": true,
+        "syncComplete": true,
+        "counts": {
+          "nodes": 256,
+          "connections": 147,
+          "images": 78,
+          "texts": 98,
+          "configs": 73,
+          "videos": 7
+        },
+        "baselineSHA256": "9b87dd7b36bb55906a72001643acd3dc843e3d8a1877dbafdafb4a1e0502e3c7",
+        "snapshotSHA256": "ac630bbbd006f8e674a26f6d045ede6f4b06c5b2182016e20f02a7ef547439eb",
+        "planSHA256": "4dfb4187d7b7ef09fe0407676b647f4497da8ac444a2b680a3a302e0f4914aa6",
+        "promptFileSHA256": "E67EEF6A57DB746E3B089ED50846278F26C8CEFB53AC1B0861A05C663DBC345E",
+        "updatedNodes": 105,
+        "appliedTargetNodes": 105,
+        "updatedVideoConfigs": 52,
+        "updatedShotTexts": 52,
+        "indexContentAppended": true,
+        "protectedNodesUnchanged": 151,
+        "protectedEdgesUnchanged": 147,
+        "selectedFirstFrames": 47,
+        "selectedTailFrames": 1,
+        "K11Confirmed": false,
+        "blockedConfigIds": [
+          "workflow-v21-video-07-02",
+          "workflow-v21-video-08-01",
+          "workflow-v21-video-08-02",
+          "workflow-v21-video-08-03",
+          "workflow-v21-video-08-04"
+        ],
+        "allMediaAndVideoHistoryUnchanged": true,
+        "allConfigStatusesAndParametersUnchanged": true,
+        "noGenerationRequested": true
+      },
+      "finalNativeZIPHeader": {
+        "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+        "title": "亡师课堂｜角色与场景参考",
+        "imageSizePresent": false
+      },
+      "independentReadAndZIPVerified": true,
+      "hardReopenAndSaveProofRequiredAtArchive": true
+    },
+    "independentHardReopenAndSaveProofVerified": true,
+    "allSourceVideoNodesAndStatusesPreserved": true,
+    "allSourceMediaBytesPreserved": true,
+    "allSourceConnectionsPreserved": true
+  },
+  "currentVideoState": {
+    "scope": "实际原生画布video节点与媒体清单；不据此推断已生成片数或扣费",
+    "videoNodes": [
+      {
+        "id": "F3TXZ3qs03AaF12cSxaip",
+        "title": "夜间学校楼梯，一镜到底。完全沿用所选首帧中的四名高中生、脸、体型",
+        "status": "error",
+        "storageKey": null,
+        "nodeSHA256": "77620febcd0ba80d08afee412ebbddffa8012905499cc810714a29137ce34d79",
+        "promptSHA256": "B919851994AD47183EE15E7A476E9B56176D23E751BCF8F88F8A3581B9ED8765"
+      },
+      {
+        "id": "JxPjxaBI9y0kyagffh7jV",
+        "title": "夜间学校楼梯，一镜到底。完全沿用所选首帧中的四名高中生、脸、体型",
+        "status": "success",
+        "storageKey": "permanent/2026/10/13/videos/20261013-230341-ba800b86-1bce-496f-b2eb-49f6d9b5adda.mp4",
+        "nodeSHA256": "557d634bb643ce476b5ce174a31ce951cb0f2800114cd882a3d065154d95b063",
+        "promptSHA256": "B919851994AD47183EE15E7A476E9B56176D23E751BCF8F88F8A3581B9ED8765"
+      },
+      {
+        "id": "lZfTMxT1o5PZwhe4k2-X9",
+        "title": "夜间学校楼梯，一镜到底。完全沿用所选首帧中的四名高中生、脸、体型",
+        "status": "error",
+        "storageKey": null,
+        "nodeSHA256": "83f47cbe56526601bb6efec93865c6aaa96173f1b5ac462935c47703a825dd6b",
+        "promptSHA256": "B919851994AD47183EE15E7A476E9B56176D23E751BCF8F88F8A3581B9ED8765"
+      },
+      {
+        "id": "MNN55800sb0H228LbwWX_",
+        "title": "写实校园恐怖，接近真人实拍。完全匹配所选首帧的可见人物身份、体型",
+        "status": "needs_review",
+        "storageKey": null,
+        "nodeSHA256": "5181d0aaf39c0565c870186bf1eb727504b5fb787539389788aebce6fe5fff6c",
+        "promptSHA256": "16E2395A66C40112888BD81EBA824C0BF2567B4122F68D9BC0AED3227C9E9E62"
+      },
+      {
+        "id": "OT2jbWVG4WJ0XSI9_cDEL",
+        "title": "写实校园恐怖，接近真人实拍。完全匹配所选首帧的可见人物身份、体型",
+        "status": "needs_review",
+        "storageKey": null,
+        "nodeSHA256": "e0419d2dfa217ea4b211a940a01371fc031a9440cb90439d5295b3bcb0ccf682",
+        "promptSHA256": "F31F21D0B33E08389C647FD4EB36FCCCB87E7F19A38A92F9F0F0D1DB219F2940"
+      },
+      {
+        "id": "p9YsoJ4K58qxCDBS_tLjf",
+        "title": "写实校园恐怖，接近真人实拍。完全匹配所选首帧的可见人物身份、体型",
+        "status": "success",
+        "storageKey": "permanent/2026/10/14/videos/20261014-190943-d6e7250e-db6f-434f-ba2c-dd824b43427b.mp4",
+        "nodeSHA256": "65c677e212756070729fa203eefc82387d748e61b69cf8ffb44483bce5ce2a29",
+        "promptSHA256": "36B7FCEE4461B54C9284AC6FE2D33ECC1B33DE755100F709ED7C796D8DBBA806"
+      },
+      {
+        "id": "video-_Bk5INxq9R-9PYfQZAUq2",
+        "title": "02-02_K02_2K_16x9_v01.mp4",
+        "status": "success",
+        "storageKey": "permanent/2026/10/13/videos/20261013-231026-2e70a019-59ee-4bed-89f2-4b50405400b0.mp4",
+        "nodeSHA256": "3348ec25aa2853429a5df5a0864a8309d7949fcda83606eaee29a6f5c0b04141",
+        "promptSHA256": null
+      }
+    ],
+    "videoMediaFiles": [
+      {
+        "storageKey": "permanent/2026/10/13/videos/20261013-230341-ba800b86-1bce-496f-b2eb-49f6d9b5adda.mp4",
+        "bytes": 8155148,
+        "sha256": "726AE489D441B5056EBD9747B60C0BC58B4C4905E79774DA64C39DD2302FA7BE"
+      },
+      {
+        "storageKey": "permanent/2026/10/13/videos/20261013-231026-2e70a019-59ee-4bed-89f2-4b50405400b0.mp4",
+        "bytes": 8154509,
+        "sha256": "0501A06D2BB1F65BF7B9FF45CB7FF73A5E26AD4F3536CB99AEAC5DA8623C5667"
+      },
+      {
+        "storageKey": "permanent/2026/10/14/videos/20261014-190943-d6e7250e-db6f-434f-ba2c-dd824b43427b.mp4",
+        "bytes": 6341032,
+        "sha256": "7305302499BB70FD2F4DBD2ED3FEC94C212725F40430FD9C7CC22D66038352F4"
+      }
+    ]
+  },
+  "archiveCommit": {
+    "receipt": "07_video/canvas-prompts-polished-v28/archive-receipt-v28.json",
+    "completionRequiresExistingReceiptWithPassTrue": true,
+    "overallProjectComplete": false,
+    "note": "回执证明文字精修同步和真实画布证据归档；不代表动态验收完成或K11确认。"
+  }
+}

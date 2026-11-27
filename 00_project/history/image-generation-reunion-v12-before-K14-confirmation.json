@@ -1,0 +1,160 @@
+{
+  "version": "v12",
+  "stage": "06-assets",
+  "status": "待人工确认",
+  "mode": "内置图像工具",
+  "K05Approval": {
+    "version": "v12-K05-confirmation",
+    "date": "2026-10-13",
+    "timezone": "Asia/Shanghai",
+    "userText": "k5确认，然后继续下一步，k11暂时还不确认",
+    "scope": [
+      "K05"
+    ],
+    "notConfirmed": [
+      "K11"
+    ],
+    "asset": {
+      "id": "K05",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K05_教室门外窥课_master_v02.png",
+      "status": "已确认",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1949250,
+      "sha256": "2C467C88C7689BFF45E1ADDC5B813C1C752ABE3E59234EF7F91EF08C9073B620",
+      "format": "PNG"
+    },
+    "pixelsChanged": false
+  },
+  "K14A": {
+    "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-a5952e8f-49a5-4dc5-b954-51f3e8de49b9.png",
+    "file": "K14A_男主独自到小卖部_master_v01.png",
+    "calls": [
+      "K14A-call-v12.json"
+    ],
+    "width": 1620,
+    "height": 971,
+    "bytes": 2071459,
+    "sha256": "69A015C3EFBB609871A39F1431074D11418C94B9E0526789E48875DC2AEF50E0",
+    "format": "PNG",
+    "savedPath": "E:/develop/AIGC/亡师课堂/03_assets/images/K14A_男主独自到小卖部_master_v01.png",
+    "status": "待人工确认",
+    "additionalLocalPixelEdits": false,
+    "callRecords": [
+      {
+        "file": "K14A-call-v12.json",
+        "referenced_image_paths": [
+          "E:/develop/AIGC/亡师课堂/03_assets/images/ENV03_校门小卖部_master_v01.png",
+          "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png"
+        ],
+        "transparent_background": false,
+        "prompt": "制作单幅真人校园恐怖电影剧照，三分法构图，横向画面。第一张照片锁定同一校门小卖部：左侧暖黄色店灯、旧招牌、零食架与原两位普通成年顾客，右后方校门和同一四层教学楼，只有原来的四楼窗户亮暖光，夜间树影、旧湿铺地和冷暗夜色保持连贯。摄影机在原道路同一侧稍靠近店门，拍男主膝盖以上的中景，场景布局沿用第一张照片。第二张照片只锁定同一个瘦高男学生的真人面孔、黑色碎发、蓝白运动校服和深蓝裤。男主独自站在画面中部偏左的小卖部暖光边缘，刚停步喘息，肩膀略绷紧，嘴微张，额头有轻微汗光，眉间收紧；头偏向画面右后方的教学楼，眼睛抬向四楼亮窗，三分之二侧脸可辨，仍在害怕，表情自然克制。两只手都空着，右手松弛垂在身侧，左手轻按自己的下腹。原两位成年顾客仍在左后方自然购物，眼神和动作各不相同。画面右侧留出通向校门的道路空间，近处只有男主一个学生。店灯暖光落在人物脸部与校服一侧，另一侧是柔和的夜间冷光，真实皮肤、衣服褶皱和湿地反光，像现场拍摄的电影剧照。"
+      }
+    ]
+  },
+  "K14B": {
+    "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-69cb4c66-17f4-463e-8aa2-6a200059d1ae.png",
+    "file": "K14B_小卖部三人重逢_master_v01.png",
+    "calls": [
+      "K14B-call-v12.json",
+      "K14B-call-attempt02-v12.json",
+      "K14B-call-attempt03-v12.json"
+    ],
+    "width": 1620,
+    "height": 971,
+    "bytes": 1940291,
+    "sha256": "26C7B707D6EA9BB8B68BFEECF932A08A2CC6E84845305AE3D77F1C6A9EF630B5",
+    "format": "PNG",
+    "savedPath": "E:/develop/AIGC/亡师课堂/03_assets/images/K14B_小卖部三人重逢_master_v01.png",
+    "status": "待人工确认",
+    "additionalLocalPixelEdits": false,
+    "callRecords": [
+      {
+        "file": "K14B-call-v12.json",
+        "referenced_image_paths": [
+          "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-a5952e8f-49a5-4dc5-b954-51f3e8de49b9.png",
+          "E:/develop/AIGC/亡师课堂/03_assets/images/CHR02_小美_master_v01.png",
+          "E:/develop/AIGC/亡师课堂/03_assets/images/CHR03_小胖_master_v01.png",
+          "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png"
+        ],
+        "transparent_background": false,
+        "prompt": "以第一张照片为底图，派生同一机位的小卖部暖光区三人重逢剧照，三分法构图。第二张照片锁定小美同一张脸、长马尾、蓝白校服；第三张照片锁定小胖同一张圆脸、短发、黑框眼镜、明显较胖体型与同款校服；第四张照片只加强男主原来的身份。输出一张完整写实电影剧照。\n【更改】近处学生从一个男主变为三人正常重逢，画面从左到右依次小美、男主、小胖。男主身体中心与原站位保持，右手仍空着垂下，头稍转向身旁的小胖，眉间松开，带惊喜、终于松一口气的自然微笑，嘴微张像在确认同伴是否安全；男主左手可以轻扶小胖靠近自己的右前臂。小胖站在男主右侧、靠近画面中部，身体略向前弯腰喘息，本人右手自然搭在男主本人左肩，本人左手撑自己的左膝，三分之二正脸可见，嘴张开急喘，眼睛看男主，表情疲惫但庆幸。小美在男主左侧靠店灯的前景，侧身朝向男主，本人左手只抓住男主本人右小臂的校服袖布，抓袖的指尖和男主垂下的裸露右手清楚可辨；右手轻放自己胸前，肩膀仍绷紧，眼圈略红、嘴唇轻抿，像刚跑到还在平复呼吸。她与小胖的头肩姿态、表情和呼吸状态明显不同。三个人的脸、体型与发型各自独立，手臂连接自然，主角各自两只手只承担上述动作，手中都空着。当前小美抓的是衣袖，男主右手仍自由下垂，下一次牵手留待后续画面。\n【精确保留】原摄影机、画面边界、男主身体中心和原面孔身份、小卖部招牌与商品架、原左后方两位成年顾客及其原位置、校门、教学楼、唯一四楼暖窗、树影、湿润铺地和原冷暖照明保持第一张照片。此刻三人都是正常学生，只有日常喘息、担心与庆幸的真实表情。"
+      },
+      {
+        "file": "K14B-call-attempt02-v12.json",
+        "referenced_image_paths": [
+          "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-42573aba-1e35-4e5e-bba7-c721b1867a05.png"
+        ],
+        "transparent_background": false,
+        "prompt": "局部修正重逢照片中小美的左手抓袖位置，三分法构图。\n【更改】只修改画面左侧女生伸向男主的本人左前臂与左手。将这只手从男主白色腹部衣身处移开，沿自然放低的肘腕姿态，抓住男主本人右小臂下端、右手腕正上方的深蓝色校服袖布。抓握发生在画面中下方、男主空着垂下的裸露右手上方，小美左手手指自然捏住一小撮蓝色袖布，布料产生很小的受力褶皱；男主裸右手保持自由下垂并清楚可见。原抓腹部位置恢复男主原白色校服衣身的连续褶皱。\n【精确保留】三人的脸、头发、表情、头和眼睛朝向、身体中心、校服、小胖搭肩的右手和撑膝左手、男主左手按腹部和本人垂下的右手、小美自己的右手在胸前、所有背景顾客、商店、校门、教学楼四楼亮窗、地面、摄影机、原冷暖光完全保持当前照片。唯一改变是小美本人左手改为抓男主本人右小臂的蓝色衣袖。"
+      },
+      {
+        "file": "K14B-call-attempt03-v12.json",
+        "referenced_image_paths": [
+          "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-b492c51d-2a2c-4641-b504-5503b2deb1a5.png",
+          "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png"
+        ],
+        "transparent_background": false,
+        "prompt": "局部调整第一张重逢照片中间男主的头部与目光，三分法构图。第二张照片只锁定同一个男主的真实面孔身份。\n【更改】只让中间男主略低下头，将脸和眼神由右上远处转向自己身旁正在弯腰的小胖，与小胖直接对视。脸维持三分之二侧面、朝画面右下方，眉间舒展，嘴微张带自然放松的微笑，像看到同伴安全后真正松了一口气，眼神专注在小胖的眼睛上。头部与脖颈连接自然，保持同一个演员的五官、肤质与碎发。\n【精确保留】男主身体、校服、双手位置，小美左手抓男主右小臂蓝色袖布、小美右手在胸前，小胖右手搭男主左肩和左手撑膝、两个同伴完整人像和所有表情；背景商店、顾客、校门、教学楼、唯一四楼亮窗、树影、地面、摄影机和原冷暖照明都保持第一张照片。只改变男主头部朝向与对同伴的眼神。"
+      }
+    ]
+  },
+  "K14BHistory": [
+    {
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-42573aba-1e35-4e5e-bba7-c721b1867a05.png",
+      "reason": "抓衣身位置需改为男主右袖，视线需落在同伴"
+    },
+    {
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-b492c51d-2a2c-4641-b504-5503b2deb1a5.png",
+      "reason": "已修抓袖，仍需修男主头部目光"
+    }
+  ],
+  "visualReview": {
+    "K14A": "静态身份、空手、顾客与四楼窗连续性通过，待人工确认",
+    "K14B": "静态三人身份、小美左抓男主右袖、胖右搭男主左肩/左撑膝、男主看同伴通过，待人工确认",
+    "scope": "仅静态视觉，不声明动作完成或范围外像素完全一致"
+  },
+  "productionCounts": {
+    "motherTasksWithImages": 14,
+    "plannedMotherTasks": 17,
+    "approvedMotherTasks": 12,
+    "pendingMotherTasks": [
+      "K11",
+      "K14"
+    ],
+    "unmadeMotherTasks": [
+      "K15",
+      "K16",
+      "K17"
+    ],
+    "currentKeyframePngFiles": 15,
+    "K14StateImages": [
+      "K14A",
+      "K14B"
+    ],
+    "twoK14ImagesCountAsOneTask": true,
+    "videoOutputs": 0
+  },
+  "canvasVerification": {
+    "pass": true,
+    "report": "03_assets/canvas-reunion-v12-verification.json",
+    "counts": {
+      "nodes": 72,
+      "connections": 83,
+      "images": 25,
+      "configs": 19,
+      "texts": 28,
+      "videos": 0,
+      "successImages": 24,
+      "reviewImages": 1
+    },
+    "exactMediaHashes": 24,
+    "liveGraphMatchesExport": true,
+    "assetsStageComplete": false,
+    "reopenedUi": true,
+    "K05Confirmed": true,
+    "K11Confirmed": false,
+    "protectedNodesUnchanged": 69,
+    "protectedEdgesUnchanged": 81
+  }
+}

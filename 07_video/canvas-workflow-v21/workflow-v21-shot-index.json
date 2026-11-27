@@ -1,0 +1,533 @@
+{
+  "version": "v21",
+  "totalShots": 52,
+  "firstFramesSelected": 6,
+  "pendingStartFrames": 46,
+  "requestedModel": "minimax-h3",
+  "requestedResolution": "1080P",
+  "requestedRatio": "16:9",
+  "originalBudgetSeconds": 270,
+  "requestedClipSeconds": 283,
+  "shots": [
+    {
+      "shotId": "01-01",
+      "textNodeId": "workflow-v21-shot-01-01",
+      "videoConfigId": "workflow-v21-video-01-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K01已是四楼单窗亮的母画面；需派生其他窗口尚未全部熄灭、学生散去的开场远景起始帧。",
+      "originalDurationSec": 3,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "01-02",
+      "textNodeId": "workflow-v21-shot-01-02",
+      "videoConfigId": "workflow-v21-video-01-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "PRP01是手机身份参考；群聊、讣告照片、日期与小胖操作手部的手机特写首帧尚未制作，文字须单独排版。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "01-03",
+      "textNodeId": "workflow-v21-shot-01-03",
+      "videoConfigId": "workflow-v21-video-01-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K01为空间母画面；尚无三人及小胖举手机的入口中景起始帧。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "01-04",
+      "textNodeId": "workflow-v21-shot-01-04",
+      "videoConfigId": "workflow-v21-video-01-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "需从K01派生男主看四楼、尚未入楼的中近景起始帧。",
+      "originalDurationSec": 4,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "02-01",
+      "textNodeId": "workflow-v21-shot-02-01",
+      "videoConfigId": "workflow-v21-video-02-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K02已在劝阻动作中，小胖已踏上上行台阶；保守待派生同学抬手前及三人台阶关系明确的专用起始帧。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "02-02",
+      "textNodeId": "workflow-v21-shot-02-02",
+      "videoConfigId": "workflow-v21-video-02-02",
+      "selectedFirstFrame": "K02",
+      "firstFramePending": false,
+      "gateReason": "首帧已选；视频提示词及动态效果仍需逐镜验收。",
+      "originalDurationSec": 4,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "03-01",
+      "textNodeId": "workflow-v21-shot-03-01",
+      "videoConfigId": "workflow-v21-video-03-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K02保留楼梯与人物参考；男主仰头、小美在旁且尚未牵手的中近景需派生。",
+      "originalDurationSec": 4,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "03-02",
+      "textNodeId": "workflow-v21-shot-03-02",
+      "videoConfigId": "workflow-v21-video-03-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K03已握手并微笑，是动作后的状态；需派生男主右手和小美左手尚未接触的同机位首帧。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "03-03",
+      "textNodeId": "workflow-v21-shot-03-03",
+      "videoConfigId": "workflow-v21-video-03-03",
+      "selectedFirstFrame": "K03",
+      "firstFramePending": false,
+      "gateReason": "首帧已选；视频提示词及动态效果仍需逐镜验收。",
+      "originalDurationSec": 3,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "03-04",
+      "textNodeId": "workflow-v21-shot-03-04",
+      "videoConfigId": "workflow-v21-video-03-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K03可参考交手前关系，K04可参考交手后关系；手机收兜及手部交换的腰部近景起始帧缺失。",
+      "originalDurationSec": 2,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "03-05",
+      "textNodeId": "workflow-v21-shot-03-05",
+      "videoConfigId": "workflow-v21-video-03-05",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K04的完整牵手链已成立；需派生男主尚未握小胖左手的过渡起始帧。",
+      "originalDurationSec": 3,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "03-06",
+      "textNodeId": "workflow-v21-shot-03-06",
+      "videoConfigId": "workflow-v21-video-03-06",
+      "selectedFirstFrame": "K04",
+      "firstFramePending": false,
+      "gateReason": "首帧已选；视频提示词及动态效果仍需逐镜验收。",
+      "originalDurationSec": 3,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "04-01",
+      "textNodeId": "workflow-v21-shot-04-01",
+      "videoConfigId": "workflow-v21-video-04-01",
+      "selectedFirstFrame": "K05",
+      "firstFramePending": false,
+      "gateReason": "首帧已选；视频提示词及动态效果仍需逐镜验收。",
+      "originalDurationSec": 3,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "04-02",
+      "textNodeId": "workflow-v21-shot-04-02",
+      "videoConfigId": "workflow-v21-video-04-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K05仍为门旁三人中景；取手机、手机照片与老师可比对的近景需派生，避免改用已取手机终态作为首帧。",
+      "originalDurationSec": 3,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "04-03",
+      "textNodeId": "workflow-v21-shot-04-03",
+      "videoConfigId": "workflow-v21-video-04-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "需派生男主已松开小胖、准备退向楼梯的侧面中景；K05只作门与人物位置参考。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "04-04",
+      "textNodeId": "workflow-v21-shot-04-04",
+      "videoConfigId": "workflow-v21-video-04-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "需派生小胖准备推门、小美尚未挡手、男主在退开位置的门旁中景，保留回返顺序。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "05-01",
+      "textNodeId": "workflow-v21-shot-05-01",
+      "videoConfigId": "workflow-v21-video-05-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K06中三人已经落座，是入座后的状态；轻入后门、准备落座的广角起始帧缺失。",
+      "originalDurationSec": 4,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "05-02",
+      "textNodeId": "workflow-v21-shot-05-02",
+      "videoConfigId": "workflow-v21-video-05-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "需派生手机尚未竖立/启动录制的后排中近景，桌沿手机状态按PRP01连续性核对。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "05-03",
+      "textNodeId": "workflow-v21-shot-05-03",
+      "videoConfigId": "workflow-v21-video-05-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K06可参考正常课堂；老师位于前排、准备俯身检查作业的中景机位需派生。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "05-04",
+      "textNodeId": "workflow-v21-shot-05-04",
+      "videoConfigId": "workflow-v21-video-05-04",
+      "selectedFirstFrame": "K06",
+      "firstFramePending": false,
+      "gateReason": "首帧已选；视频提示词及动态效果仍需逐镜验收。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "05-05",
+      "textNodeId": "workflow-v21-shot-05-05",
+      "videoConfigId": "workflow-v21-video-05-05",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K07为同步停笔状态；本镜必须从仍在书写的同页同桌近景开始，停与恢复同镜呈现。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "05-06",
+      "textNodeId": "workflow-v21-shot-05-06",
+      "videoConfigId": "workflow-v21-video-05-06",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K08中男主已到后门；本镜男主仍在后排碰小胖胳膊，需另派生两人中近景。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "05-07",
+      "textNodeId": "workflow-v21-shot-05-07",
+      "videoConfigId": "workflow-v21-video-05-07",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K07为停笔状态且以手部为主；需派生多桌学生中景的书写起始帧，完成第二次停与动。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "05-08",
+      "textNodeId": "workflow-v21-shot-05-08",
+      "videoConfigId": "workflow-v21-video-05-08",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K08中男主已到后门；本镜需他在小胖旁拉衣袖的近景，不能直接复用门口状态。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "05-09",
+      "textNodeId": "workflow-v21-shot-05-09",
+      "videoConfigId": "workflow-v21-video-05-09",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K08已有门口半蹲状态，是退到门后的状态；需派生男主尚未起身退门、小美摇头拉人的起始构图。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "05-10",
+      "textNodeId": "workflow-v21-shot-05-10",
+      "videoConfigId": "workflow-v21-video-05-10",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K08只作人物和空间母参考；倒数第二排、男主左扶门框右探身的专用起始构图尚未逐镜确认。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "06-01",
+      "textNodeId": "workflow-v21-shot-06-01",
+      "videoConfigId": "workflow-v21-video-06-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "需从K08派生门边伸右手、拍肩前且椅子仍 upright 的中近景起始帧；K09不可用于拍醒前。",
+      "originalDurationSec": 4,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "06-02",
+      "textNodeId": "workflow-v21-shot-06-02",
+      "videoConfigId": "workflow-v21-video-06-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K09中小胖已倒地、小美已弯腰扶人；冲门尚未被椅腿绊倒的低位首帧缺失。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "06-03",
+      "textNodeId": "workflow-v21-shot-06-03",
+      "videoConfigId": "workflow-v21-video-06-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K09可参考暴露后转头前构图，K10是全班已经回头微笑的终态；先待逐镜核对/派生全班转头前的同机位首帧。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "06-04",
+      "textNodeId": "workflow-v21-shot-06-04",
+      "videoConfigId": "workflow-v21-video-06-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K10可参考全班已回头的状态；需派生男主右手僵住尚未缩回的后门中景，保留扶人者尚在室内。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "07-01",
+      "textNodeId": "workflow-v21-shot-07-01",
+      "videoConfigId": "workflow-v21-video-07-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K05仍含三位同伴门外窥课；跑向电梯必须只留男主，需派生近后门至远电梯的逃跑起始帧。",
+      "originalDurationSec": 7,
+      "requestDurationSec": 7
+    },
+    {
+      "shotId": "07-02",
+      "textNodeId": "workflow-v21-shot-07-02",
+      "videoConfigId": "workflow-v21-video-07-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K11仍待用户确认；且本镜需男主尚未跨入电梯的内部朝走廊机位。",
+      "originalDurationSec": 4,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "08-01",
+      "textNodeId": "workflow-v21-shot-08-01",
+      "videoConfigId": "workflow-v21-video-08-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K11仍待用户确认，不能作为已批准可生成首帧。",
+      "originalDurationSec": 8,
+      "requestDurationSec": 8
+    },
+    {
+      "shotId": "08-02",
+      "textNodeId": "workflow-v21-shot-08-02",
+      "videoConfigId": "workflow-v21-video-08-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K11仍待确认；开门键与持续压住的右手手指特写还需派生。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "08-03",
+      "textNodeId": "workflow-v21-shot-08-03",
+      "videoConfigId": "workflow-v21-video-08-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K11仍待确认且为开门状态；金属门合拢及单人反射起始构图缺失。",
+      "originalDurationSec": 4,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "08-04",
+      "textNodeId": "workflow-v21-shot-08-04",
+      "videoConfigId": "workflow-v21-video-08-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K11仍待确认；楼层数字4切至1的指示特写需单独排版/派生。",
+      "originalDurationSec": 2,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "08-05",
+      "textNodeId": "workflow-v21-shot-08-05",
+      "videoConfigId": "workflow-v21-video-08-05",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K12中男主已到出口；需派生电梯已经开门、男主尚未跑过短门厅的广角首帧。",
+      "originalDurationSec": 2,
+      "requestDurationSec": 4
+    },
+    {
+      "shotId": "09-01",
+      "textNodeId": "workflow-v21-shot-09-01",
+      "videoConfigId": "workflow-v21-video-09-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K14A中男主已在暖光旁；穿过校门进入小卖部的全景起始构图需派生。",
+      "originalDurationSec": 7,
+      "requestDurationSec": 7
+    },
+    {
+      "shotId": "09-02",
+      "textNodeId": "workflow-v21-shot-09-02",
+      "videoConfigId": "workflow-v21-video-09-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K13中蚂蚁群及顾客指尖已出现；手指入画和蚂蚁开始涌出的低位起始状态需派生。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "09-03",
+      "textNodeId": "workflow-v21-shot-09-03",
+      "videoConfigId": "workflow-v21-video-09-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K14A为男主正面母画面；肩后看顾客蹲看、指四楼的中景首帧缺失。",
+      "originalDurationSec": 7,
+      "requestDurationSec": 7
+    },
+    {
+      "shotId": "09-04",
+      "textNodeId": "workflow-v21-shot-09-04",
+      "videoConfigId": "workflow-v21-video-09-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K14A可参考男主独自恐惧的正常状态；嘴唇无声、面向教学楼的专用近景需派生。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "10-01",
+      "textNodeId": "workflow-v21-shot-10-01",
+      "videoConfigId": "workflow-v21-video-10-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K14B中两人已到男主身边；先后跑到、停步的进入动作需从未靠近的起始帧开始，不能以重逢后画面代替。",
+      "originalDurationSec": 8,
+      "requestDurationSec": 8
+    },
+    {
+      "shotId": "10-02",
+      "textNodeId": "workflow-v21-shot-10-02",
+      "videoConfigId": "workflow-v21-video-10-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K14B可参考正常重逢身份与状态；感谢前、检查胳膊和小美脸的三人中近景需逐镜派生。",
+      "originalDurationSec": 7,
+      "requestDurationSec": 7
+    },
+    {
+      "shotId": "10-03",
+      "textNodeId": "workflow-v21-shot-10-03",
+      "videoConfigId": "workflow-v21-video-10-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K14B保留尚未握手的重逢参考，K15为握手后的状态；左手从右袖滑向右手的两人近景起始帧需派生。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "10-04",
+      "textNodeId": "workflow-v21-shot-10-04",
+      "videoConfigId": "workflow-v21-video-10-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K15起始状态可用，原图为1619×971；需派生16:9首帧后选择。",
+      "originalDurationSec": 9,
+      "requestDurationSec": 9
+    },
+    {
+      "shotId": "10-05",
+      "textNodeId": "workflow-v21-shot-10-05",
+      "videoConfigId": "workflow-v21-video-10-05",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K15为正面母画面；男主左手拦返回、退半步的侧面中景起始构图需派生。",
+      "originalDurationSec": 7,
+      "requestDurationSec": 7
+    },
+    {
+      "shotId": "10-06",
+      "textNodeId": "workflow-v21-shot-10-06",
+      "videoConfigId": "workflow-v21-video-10-06",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "需派生暖光边缘两人等候、男主尚未放下拦人的左手及迈步的起始帧；K16是已开始返回的后续状态。",
+      "originalDurationSec": 8,
+      "requestDurationSec": 8
+    },
+    {
+      "shotId": "11-01",
+      "textNodeId": "workflow-v21-shot-11-01",
+      "videoConfigId": "workflow-v21-video-11-01",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K16起始状态可用，原图为1620×971；需派生16:9首帧后选择。",
+      "originalDurationSec": 8,
+      "requestDurationSec": 8
+    },
+    {
+      "shotId": "11-02",
+      "textNodeId": "workflow-v21-shot-11-02",
+      "videoConfigId": "workflow-v21-video-11-02",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K16起始状态可用，原图为1620×971；需派生16:9首帧后选择。",
+      "originalDurationSec": 6,
+      "requestDurationSec": 6
+    },
+    {
+      "shotId": "11-03",
+      "textNodeId": "workflow-v21-shot-11-03",
+      "videoConfigId": "workflow-v21-video-11-03",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K16是背面中景母画面；牵手侧面近景及第一次抽手前的受力状态需派生。",
+      "originalDurationSec": 5,
+      "requestDurationSec": 5
+    },
+    {
+      "shotId": "11-04",
+      "textNodeId": "workflow-v21-shot-11-04",
+      "videoConfigId": "workflow-v21-video-11-04",
+      "selectedFirstFrame": null,
+      "firstFramePending": true,
+      "gateReason": "K16起始状态可用，原图为1620×971；需派生16:9首帧后选择。",
+      "originalDurationSec": 7,
+      "requestDurationSec": 7
+    },
+    {
+      "shotId": "12-01",
+      "textNodeId": "workflow-v21-shot-12-01",
+      "videoConfigId": "workflow-v21-video-12-01",
+      "selectedFirstFrame": "K01",
+      "firstFramePending": false,
+      "gateReason": "首帧已选；视频提示词及动态效果仍需逐镜验收。",
+      "originalDurationSec": 3,
+      "requestDurationSec": 4
+    }
+  ]
+}

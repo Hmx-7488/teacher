@@ -1,0 +1,11 @@
+{
+  "shotId": "04-02",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-382c2148-9736-47ee-b37e-725e6d3e7ffb.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_04-02_v01.png",
+  "prompt": "用第一张已确认门外窥课照片制作04-02开始取手机之前的专用首帧，第二张仅锁女老师真实面孔。沿同一原机位稍靠近，取三人胸部至大腿上段的中近景，完整手链可见，背景暖光中老师的同一面孔和黑板仍可辨。左到右保持男主、小胖、小美，三人此刻尚在窥课：男主本人右手仍握小胖本人左手，小胖本人右手仍握小美本人左手；小胖那只左手还没抽出，原黑手机完全在上衣兜中，画面没有露出的手机。小胖看向讲台女人，正常疑惑，小美和男主克制紧张；老师和同学仍正常上课尚未鬼笑。精确保留原后门门框、门缝、门牌、冷走廊纵深、远处电梯及楼梯位置，不镜像翻转背景。人物身份校服肤色和原冷暖实景光线保持，三分法构图，单张16:9横幅高清真实剧照。",
+  "refs": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K05_教室门外窥课_master_v02.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/CHR04_女老师_master_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate"
+}

@@ -1,0 +1,76 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-QCgFXTuXnks2_FSVOgzqz",
+        "patch": {
+          "position": {
+            "x": 3200,
+            "y": 9350
+          },
+          "width": 640,
+          "height": 383.60493827160496,
+          "metadata": {
+            "naturalWidth": 1620,
+            "naturalHeight": 971
+          }
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "image-ID0tJye_1iUk04i3qXA14",
+        "patch": {
+          "position": {
+            "x": 3900,
+            "y": 9350
+          },
+          "width": 640,
+          "height": 383.60493827160496,
+          "metadata": {
+            "naturalWidth": 1620,
+            "naturalHeight": 971
+          }
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "text-reunion-keyframes-v12",
+        "nodeType": "text",
+        "title": "小卖部重逢关键帧 v12 · 待人工确认",
+        "position": {
+          "x": 3200,
+          "y": 9050
+        },
+        "width": 1340,
+        "height": 240,
+        "metadata": {
+          "content": "小卖部重逢关键帧 v12 · 待人工确认\n左：K14A 男主独自站在人群暖光旁｜右：K14B 同场景小胖、小美重逢\n两张共属 K14 一项母图任务；静态关键帧待人工确认，动作随后制作。\nK05 v02、K12/K13 已确认，K11 明确继续待确认。现有14项母图任务，12项已确认，K11/K14待确认；K15-K17尚未制作。\n原19个配置保持 idle，原VOZEB未决编辑仍 needs_review，任务元数据与历史保留；不重试、不运行生成配置，无视频输出。",
+          "fontSize": 20,
+          "status": "success"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-reunion-v12-K14A-result",
+        "fromNodeId": "config-film-workflow-v01-K14-image",
+        "toNodeId": "image-QCgFXTuXnks2_FSVOgzqz"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-reunion-v12-K14B-result",
+        "fromNodeId": "config-film-workflow-v01-K14-image",
+        "toNodeId": "image-ID0tJye_1iUk04i3qXA14"
+      },
+      {
+        "type": "set_viewport",
+        "viewport": {
+          "x": -1230,
+          "y": -3560,
+          "k": 0.4
+        }
+      }
+    ]
+  }
+}

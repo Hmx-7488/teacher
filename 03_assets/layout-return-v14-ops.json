@@ -1,0 +1,54 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-pKmbKXQUcHMCl8zL1bEA0",
+        "patch": {
+          "position": {
+            "x": 3200,
+            "y": 11300
+          },
+          "width": 960,
+          "height": 575.4074074074074,
+          "metadata": {
+            "naturalWidth": 1620,
+            "naturalHeight": 971
+          }
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "text-return-keyframe-v14",
+        "nodeType": "text",
+        "title": "返走背面关键帧 v14 · 待人工确认",
+        "position": {
+          "x": 3200,
+          "y": 11000
+        },
+        "width": 960,
+        "height": 240,
+        "metadata": {
+          "content": "返走背面关键帧 v14 · 待人工确认\nK16：沿用已确认K15人物与牵手关系，三人朝教学楼返走的正常背面静态母图。此图待人工确认，握紧及同步动作后续制作。\n小胖和小美在前，男主在小美左后半步；男主右手—小美左手相握，头与肩膀均正常朝前。\nK15已确认；K11继续待确认，K17本轮未制作。\n现有16项母图任务：14项已确认，K11/K16待确认，K17尚未制作；当前关键帧PNG17张。\n原19个配置保持idle，VOZEB未决编辑仍needs_review，任务元数据与历史保留；无视频输出。",
+          "fontSize": 20,
+          "status": "success"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-return-v14-K16-result",
+        "fromNodeId": "config-film-workflow-v01-K16-image",
+        "toNodeId": "image-pKmbKXQUcHMCl8zL1bEA0"
+      },
+      {
+        "type": "set_viewport",
+        "viewport": {
+          "x": -1870,
+          "y": -6540,
+          "k": 0.6
+        }
+      }
+    ]
+  }
+}

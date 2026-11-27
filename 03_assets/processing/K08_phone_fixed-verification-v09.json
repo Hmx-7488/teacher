@@ -1,0 +1,98 @@
+{
+  "version": "stairs-local-pixel-restoration-v01",
+  "name": "K08-phone-only-v09",
+  "createdAt": "2026-10-12T11:15:49.496Z",
+  "original": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-09bcc0cb-60d0-4e45-84ae-b02e67456f37.png",
+  "candidate": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-aff38476-0038-41a4-9504-e7310bd092f6.png",
+  "output": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-classroom\\K08_phone_fixed.png",
+  "width": 1672,
+  "height": 941,
+  "channels": 4,
+  "sharpVersion": "0.35.3",
+  "originalSHA256": "6c6da35d8914e93902326355a6afa57a18d6b9742cbcb0653afe9654ca6bd9a3",
+  "candidateSHA256": "7322afc787cb4c2e40bbbc9a292241cd075b3d149c36c14869e21090586d0770",
+  "outputSHA256": "a740264ff1f5e7a627e811414cec2728dbcfb468549bed5d1d487a82b2c2ab23",
+  "roiPolygons": [
+    [
+      [
+        764,
+        459
+      ],
+      [
+        816,
+        459
+      ],
+      [
+        816,
+        552
+      ],
+      [
+        764,
+        552
+      ]
+    ],
+    [
+      [
+        730,
+        534
+      ],
+      [
+        803,
+        534
+      ],
+      [
+        803,
+        641
+      ],
+      [
+        730,
+        641
+      ]
+    ]
+  ],
+  "protectedPolygons": [],
+  "unprotectPolygons": [],
+  "featherPixels": 5,
+  "polygonSampling": "pixel center; boundary included",
+  "protectionRule": "inside protectedPolygons AND NOT inside unprotectPolygons; unprotect can only edit inside ROI",
+  "featherRule": "inward-only smoothstep; mask is exactly zero outside ROI and inside effective protection",
+  "roiPixelCount": 11945,
+  "protectedPixelCount": 0,
+  "protectedInsideROIPixelCount": 0,
+  "unprotectedInsideROIPixelCount": 0,
+  "actualMask": {
+    "nonZeroPixelCount": 11945,
+    "bounds": {
+      "left": 730,
+      "top": 459,
+      "right": 815,
+      "bottom": 640,
+      "width": 86,
+      "height": 182
+    },
+    "bboxConvention": "right/bottom inclusive",
+    "maskSHA256": "a5c2d4cca847dce04852e128a7c60db8d2020bb782c2e0e9ae883b03bdbe34b4"
+  },
+  "actualChanges": {
+    "changedPixelCount": 11281,
+    "bounds": {
+      "left": 730,
+      "top": 460,
+      "right": 815,
+      "bottom": 640,
+      "width": 86,
+      "height": 181
+    },
+    "unprotectedBandChangedPixels": 0
+  },
+  "differences": {
+    "outsideROIPixelDifferences": 0,
+    "protectedPixelDifferences": 0,
+    "zeroMaskPixelDifferences": 0
+  },
+  "originalHadICCProfile": false,
+  "outputHadICCProfile": false,
+  "sameDimensions": true,
+  "pass": true,
+  "maskOutput": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-classroom\\K08_phone_fixed-mask.png"
+}

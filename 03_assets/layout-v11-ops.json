@@ -1,0 +1,76 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-JU1OV522crt74noW980rM",
+        "patch": {
+          "position": {
+            "x": 3200,
+            "y": 8500
+          },
+          "width": 640,
+          "height": 360.1913875598086,
+          "metadata": {
+            "naturalWidth": 1672,
+            "naturalHeight": 941
+          }
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "image-CFEvlMEPjJj3rNj6a3uWP",
+        "patch": {
+          "position": {
+            "x": 3900,
+            "y": 8500
+          },
+          "width": 640,
+          "height": 383.8418777022854,
+          "metadata": {
+            "naturalWidth": 1619,
+            "naturalHeight": 971
+          }
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "text-aftermath-keyframes-v11",
+        "nodeType": "text",
+        "title": "校门前段关键帧 v11 · 待人工确认",
+        "position": {
+          "x": 3200,
+          "y": 8200
+        },
+        "width": 1340,
+        "height": 240,
+        "metadata": {
+          "content": "校门前段关键帧 v11 · 待人工确认\n从左到右：K12 一楼门厅逃出｜K13 蚂蚁涌出砖缝\n两张为实际图片资产，待人工确认；动作随后制作。K10 已采用并确认，K11/K05 仍待确认。\n保留原 VOZEB 未决编辑记录，不重试或运行任何生成配置，无视频输出。",
+          "fontSize": 20,
+          "status": "success"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-aftermath-v11-K12-result",
+        "fromNodeId": "config-film-workflow-v01-K12-image",
+        "toNodeId": "image-JU1OV522crt74noW980rM"
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-aftermath-v11-K13-result",
+        "fromNodeId": "config-film-workflow-v01-K13-image",
+        "toNodeId": "image-CFEvlMEPjJj3rNj6a3uWP"
+      },
+      {
+        "type": "set_viewport",
+        "viewport": {
+          "x": -1230,
+          "y": -3220,
+          "k": 0.4
+        }
+      }
+    ]
+  }
+}

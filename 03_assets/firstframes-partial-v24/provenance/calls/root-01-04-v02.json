@@ -1,0 +1,15 @@
+{
+  "shotId": "01-04",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-0e2511d7-39f2-4ed5-ab6a-dab4b705c43f.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-04_v02.png",
+  "prompt": "只修正这张电影剧照中小胖多出来的手机。左后景戴眼镜小胖的本人左手垂在身侧：移除左手里那一部黑色矩形手机，恢复自然放松空手与五指。小胖本人右手在身体前方拿着的一部手机原样保留，整张只出现这一部手机。精确保留三人的面孔、发型、服装、身形、男主仰看、小美看男主、所有人物站位、整栋教学楼、四楼暖窗、树、灯光、地砖、机位与画幅，其他区域不改。真实摄影质感自然接触阴影。",
+  "refs": [
+    "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-04_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate",
+  "supersedes": "FF_01-04_v01.png",
+  "visualChecks": [
+    "局部修正小胖左手多出手机，保留右手唯一手机",
+    "男主仰看未迈步，既定灯光楼体保留"
+  ]
+}

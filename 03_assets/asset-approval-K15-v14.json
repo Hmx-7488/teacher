@@ -1,0 +1,30 @@
+{
+  "version": "v14-K15-confirmation",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "userText": "确认，继续下一步",
+  "scope": [
+    "K15"
+  ],
+  "confirmedStates": [
+    "K15静态牵手"
+  ],
+  "notIncluded": [
+    "K11",
+    "K16",
+    "K17",
+    "动作或视频"
+  ],
+  "selectedAssets": [
+    {
+      "id": "K15",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K15_第二次牵手_master_v01.png",
+      "width": 1619,
+      "height": 971,
+      "bytes": 1961453,
+      "sha256": "0FBA1D57FD84D599C5366137EC613D8BF07309B983B2436AE9B8F4E06862E9BD",
+      "status": "已确认"
+    }
+  ],
+  "pixelsChanged": false
+}

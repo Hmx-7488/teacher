@@ -1,0 +1,37 @@
+{
+  "pass": true,
+  "batchLayoutComplete": true,
+  "assetsStageComplete": false,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "baselineSHA256": "04326c89c9e832e54ac38e262e7c60e4e2fee2f97a98556f2a189f00a1550de4",
+  "snapshotSHA256": "1aaae714d9f9c04d4184a0d83502549146e73744ad6d095325df7fc7c4d56b65",
+  "counts": {
+    "nodes": 74,
+    "connections": 84,
+    "images": 26,
+    "configs": 19,
+    "texts": 29,
+    "videos": 0,
+    "successImages": 25,
+    "reviewImages": 1
+  },
+  "protectedNodesUnchanged": 72,
+  "protectedEdgesUnchanged": 83,
+  "K14Confirmed": true,
+  "K11Confirmed": false,
+  "oldEditTaskStatus": "needs_review",
+  "newImageReviewStatus": "待人工确认",
+  "addedNodeIds": [
+    "image-grBam7fzzY_DC3ByRhqZD",
+    "text-handhold-keyframe-v13"
+  ],
+  "addedEdgeIds": [
+    "conn-handhold-v13-K15-result"
+  ],
+  "plan": {
+    "newImages": {
+      "K15": "image-grBam7fzzY_DC3ByRhqZD"
+    },
+    "noteId": "text-handhold-keyframe-v13"
+  }
+}

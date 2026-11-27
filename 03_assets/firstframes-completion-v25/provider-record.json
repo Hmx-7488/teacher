@@ -1,0 +1,53 @@
+{
+  "kind": "actual-provider-output-recovered-without-regeneration",
+  "shotId": "06-04",
+  "provider": "智核AI-超市",
+  "providerPageUrl": "https://akc.kk0606.com/api/wode",
+  "providerTaskId": "172945274",
+  "providerStatus": "success",
+  "submittedAt": "2026-10-14T15:41:37+08:00",
+  "completedAt": "2026-10-14T15:42:19+08:00",
+  "durationSeconds": 42,
+  "cost": 0.0337,
+  "costUnit": null,
+  "costUnitNote": "页面未标明货币或积分单位，保留原值",
+  "route": "XT2",
+  "supplierLabel": "大厂直供",
+  "localTaskId": "fef3bff1-e32d-4308-9cd7-bf46fcb9873b",
+  "localTaskNodeId": "eGcRaALMaGT8bzDcVjsjE",
+  "localTaskStatus": "needs_review",
+  "localTaskMarkedSuccessful": false,
+  "params": {
+    "model": "tt-image-2",
+    "size": "1920x1088",
+    "quality": "high",
+    "count": 1,
+    "generationType": "edit"
+  },
+  "actualPromptAvailable": true,
+  "actualPrompt": "Reference images: 图片1. Use the reference image as real visual input, not as a text description. If a reference image contains a person or character, keep the same identity/character, face proportions, hairstyle, body shape, clothing, and main pose as much as possible. Only change the scene, style, background, or details requested by the user. Do not replace the referenced person with a new person.\n\n参考图片编号：图片1。如果参考图中包含人物或角色，请保持同一人物/角色、五官比例、发型、体型、服饰和主要姿态，只按用户要求修改场景、风格、背景或细节，不要换成新人物。\n\n编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，只输出一张接近真人实拍的横向电影照片。\n保留K10同一机位、后门、全班各自面孔与已经回头的诡异微笑、老师位置、黑板3x＋2＝8、左侧夜窗、灯光、课桌椅和原手机；不重新设计背景，不改人物身份，不加人，不强化或提前其他剧情。在原座位中间偏远处的一名学生臀部刚离椅、仅半起身，尚未迈步；其余学生桌位不变。这只承接已确认06-03末段有人开始站起，不改群演脸或新增离座走动。\n仅把画面最右侧门边男主本人右前臂和右手，调整为刚拍过小胖肩膀后仍伸向室内、因看见回头的脸而僵停的瞬间；手掌与小胖肩膀之间留有空隙，尚未缩手，尚未转身逃跑。男主本人左手仍扶原门框。保持男主的头、肩膀和身体在原门边位置，手臂从他的右肩经右肘到右手连续、五指自然，不多手、不改成左手。\n小美仍弯腰扶住小胖的上臂，小胖仍在原倒椅旁以本人右掌撑地、尚未完全站起；两人留在室内，不能已到门口或走廊。桌沿黑手机原位录制，不拿走、不复制。\n这是男主缩回右手和冲出后门之前的起始帧。保持原人物真实表情、自然皮肤与衣料纹理，接触与透视合理；单张横幅，尽量清晰高清。无字幕、水印、拼图、黑边或新增道具。",
+  "localPrompt": "编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，只输出一张接近真人实拍的横向电影照片。\n保留K10同一机位、后门、全班各自面孔与已经回头的诡异微笑、老师位置、黑板3x＋2＝8、左侧夜窗、灯光、课桌椅和原手机；不重新设计背景，不改人物身份，不加人，不强化或提前其他剧情。在原座位中间偏远处的一名学生臀部刚离椅、仅半起身，尚未迈步；其余学生桌位不变。这只承接已确认06-03末段有人开始站起，不改群演脸或新增离座走动。\n仅把画面最右侧门边男主本人右前臂和右手，调整为刚拍过小胖肩膀后仍伸向室内、因看见回头的脸而僵停的瞬间；手掌与小胖肩膀之间留有空隙，尚未缩手，尚未转身逃跑。男主本人左手仍扶原门框。保持男主的头、肩膀和身体在原门边位置，手臂从他的右肩经右肘到右手连续、五指自然，不多手、不改成左手。\n小美仍弯腰扶住小胖的上臂，小胖仍在原倒椅旁以本人右掌撑地、尚未完全站起；两人留在室内，不能已到门口或走廊。桌沿黑手机原位录制，不拿走、不复制。\n这是男主缩回右手和冲出后门之前的起始帧。保持原人物真实表情、自然皮肤与衣料纹理，接触与透视合理；单张横幅，尽量清晰高清。无字幕、水印、拼图、黑边或新增道具。",
+  "promptMatchesLocal": true,
+  "referenceStorageKeys": [
+    "permanent/2026/10/12/images/20261012-214132-021565c2-d01a-4fa7-8403-ec10114c19f6.png"
+  ],
+  "output": {
+    "url": "https://tos.lingkeai.vip/uploads/2026.10/14/20261014154217_18de55866d85f1d199a9.png",
+    "file": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\FF_06-04_TT_172945274.png",
+    "sha256": "7c57f3a1b9c2fc83ba63a1fdd528fccc431afdecc7b32a621243e261581cca80",
+    "width": 1920,
+    "height": 1088,
+    "bytes": 4623407,
+    "mimeType": "image/png",
+    "pixelsUnmodified": true
+  },
+  "evidence": {
+    "nativeNodeFile": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\06-04-task-node-native.json",
+    "providerUIFile": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\provider-task-172945274-ui.txt",
+    "providerUISHA256": "5632ed6627305d9ca1bd26fab5db4b85988a7c06a80b6d5ca13f34c2dfc38224",
+    "userScreenshotFile": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\completion-v25\\provider-task-172945274-user-screenshot.png",
+    "userScreenshotSHA256": "be8acd9e3a52f060c1c2b1c1b811b9259f9b6cefe1a1413a04c0cff2fc1cf5e5"
+  },
+  "newGenerationSubmitted": false,
+  "recoveryMethod": "原生中转站任务产物预览取得真实URL；下载该既有PNG文件，无API密钥、无生成提交"
+}

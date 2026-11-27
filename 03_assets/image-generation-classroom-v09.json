@@ -1,0 +1,62 @@
+{
+  "version": "v09",
+  "status": "待人工确认",
+  "tool": "内置 image_gen.imagegen",
+  "records": [
+    {
+      "id": "K07",
+      "source": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-11adbb2d-6481-407e-b81c-de82125c6cc8.png",
+      "selected": "K07_同步停笔_master_v01.png",
+      "promptRecord": "原调用全文未落盘；资产说明列可复现规格，不作为逐字调用记录。",
+      "outputPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K07_同步停笔_master_v01.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1879716,
+      "sha256": "0706044379F7B5019BBF0BBEAF9CA24CC10AF20CEC6D4107104B50FE3DFA5DD5",
+      "visualReview": "静态母图视觉复核通过；待用户确认。"
+    },
+    {
+      "id": "K08",
+      "attempts": [
+        {
+          "source": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-3a88883c-56ca-4974-adbc-3b23adcddc44.png",
+          "reason": "男主原座未留空且手机位于两人之间，未采用"
+        },
+        {
+          "source": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-09bcc0cb-60d0-4e45-84ae-b02e67456f37.png",
+          "reason": "座位修正，手机仍在前一排，作为局部像素修订基底"
+        },
+        {
+          "source": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-aff38476-0038-41a4-9504-e7310bd092f6.png",
+          "reason": "内置图像工具局部编辑手机与原位置填补。仅将两个指定区域像素合入上一稿，区外恢复原像素"
+        }
+      ],
+      "selected": "K08_小胖失神与老师逼近_master_v01.png",
+      "pixelReport": "processing/K08_phone_fixed-verification-v09.json",
+      "promptRecord": "原调用全文未落盘；资产说明列可复现规格。",
+      "outputPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K08_小胖失神与老师逼近_master_v01.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3361889,
+      "sha256": "A740264FF1F5E7A627E811414CEC2728DBCFB468549BED5D1D487A82B2C2AB23",
+      "visualReview": "静态母图视觉复核通过；待用户确认。"
+    },
+    {
+      "id": "K09",
+      "source": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-ad611eb2-ce44-44d4-a315-3d78bb2e660e.png",
+      "selected": "K09_倒椅后扶人_master_v01.png",
+      "promptExact": true,
+      "prompt": "以第一张教室照片为同机位场景依据，制作下一瞬间“倒椅后扶人”的电影级静态剧照。第二张照片只提供三位学生的同一演员身份：戴黑框眼镜的圆脸小胖、马尾小美、瘦高短发男主。三分法构图，真实校园、真人皮肤与自然紧张表情。\n【更改】最后一排中席的小胖已站起绊倒，在原座与画面近处右侧后门之间的短通路上，一膝和一掌落地，惊醒后抬头；体型仍明显偏胖。仅他的中席木椅向后翻倒，椅腿绊在脚旁。小美已离开右席，弯腰用双手扶住小胖右臂，焦急而克制。男主仍只出现在最靠近镜头的右侧后门框处，半蹲起身、身体转向门外，回头看向室内；三人的出口距离清楚。女老师在原来的倒数第二排停下，手持作业本看向声响。学生停笔，仍朝黑板，不出现回头微笑。\n【精确保留】第一张照片的机位、门窗、墙面、日光灯、桌排、夜景、黑板“3x＋2＝8”、普通学生身份与座位。原最后一排从过道到右墙依次是男主左席、小胖中席、小美右席：男主左席的空椅保持直立，小美右席的空椅也直立，只有中席椅子倒下。唯一手机仍竖立在这张最后一排桌沿、小胖原座左侧与男主空位之间，屏幕镜头朝向讲台，位置与第一张完全一致。保持老师灰色开衫、米色衬衫、盘发与各位蓝白校服；自然光线、色彩、材质和背景透视连续，落地手指、扶人双手、椅腿与身体互不穿插。单张完整摄影画面。",
+      "referencedImagePaths": [
+        "E:/develop/AIGC/VOZEB/.tmp-film-classroom/K08_phone_fixed.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v05.png"
+      ],
+      "outputPath": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K09_倒椅后扶人_master_v01.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2099899,
+      "sha256": "740C796C82C066E6DD8D4128BCEDF1971304CBDBFECC96DA150A7C0B61AA2E05",
+      "visualReview": "静态母图视觉复核通过；待用户确认。"
+    }
+  ]
+}

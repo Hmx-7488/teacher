@@ -1,0 +1,66 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-4z5Fs7E1MkUOvayuLEUsv",
+        "patch": {
+          "position": {
+            "x": 9660,
+            "y": 5780
+          },
+          "width": 340,
+          "height": 192.66666666666666
+        },
+        "metadata": {
+          "naturalWidth": 1920,
+          "naturalHeight": 1088,
+          "filmShotId": "06-04",
+          "filmAssetRole": "first",
+          "filmReviewStatus": "ready"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-06-04",
+        "patch": {
+          "title": "06-04｜视频 · 首帧已接入"
+        },
+        "metadata": {
+          "videoFirstFrame": {
+            "nodeId": "image-4z5Fs7E1MkUOvayuLEUsv",
+            "title": "FF_06-04_TT_172945274.png",
+            "source": "permanent/2026/10/14/images/20261014-160859-6e080022-31d4-4e48-b875-f9027f303fc7.png",
+            "previewUrl": "/api/reference-assets/permanent/2026/10/14/images/20261014-160859-6e080022-31d4-4e48-b875-f9027f303fc7.png",
+            "storageKey": "permanent/2026/10/14/images/20261014-160859-6e080022-31d4-4e48-b875-f9027f303fc7.png",
+            "serverUrl": "/api/reference-assets/permanent/2026/10/14/images/20261014-160859-6e080022-31d4-4e48-b875-f9027f303fc7.png",
+            "mimeType": "image/png",
+            "width": 1920,
+            "height": 1088
+          }
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-workflow-completion-v25-06-04-first",
+        "fromNodeId": "image-4z5Fs7E1MkUOvayuLEUsv",
+        "toNodeId": "workflow-v21-video-06-04"
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-shot-06-03",
+        "metadata": {
+          "content": "写实校园恐怖，接近真人实拍。完全匹配所选首帧的可见人物身份、体型、发型、白色藏蓝校服、场景几何和光线；表情用细微目光、呼吸和停顿表现，不增添角色或道具。\n\n起幅与调度：从后门方向看原教室的中远景。小胖已在倒椅旁以一掌撑地，小美弯腰扶住他的上臂，男主留在后门边。全班学生仍朝前，笔和身体刚停住，神情尚无微笑；同一桌位和已有学生面孔保持。女老师持教本停在倒数第二排。桌沿同一手机仍原位录制。\n\n摄影机：固定从后门看学生的中远景，保留学生肩膀、面孔和桌位，老师位置不跳到讲台。 一镜到底，动作常速，不自行剪辑。\n\n0 至 1 秒：全班保持朝前的骤停状态。\n1 至 2.6 秒：所有学生同时转头，看向后门处的男主和最后一排。\n2.6 至 4.2 秒：各张不同的脸嘴角以同样幅度缓慢扬起，眼睛固定望着后门。\n4.2 至 6 秒：保持笑意，座位间少数学生缓慢站起，桌位不变。\n\n声音：只保留轻微起身和椅子摩擦声，教室没有讲课或写字声；不加突然尖叫或大音效。 无配乐、旁白或字幕；说话者口型仅随各自指定台词变化。\n\n保持首帧的灯光方向、真实皮肤与衣料纹理，接触和重心符合动作；正常阶段人物各自眨眼、呼吸有先后，指定的同步异常严格执行。"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-index",
+        "metadata": {
+          "content": "《四楼还在上课》｜52镜视频制作 completion-v25\n47份专用素材已核对源字节：46张首帧＋11-04一张尾帧。本次06-04采用用户原生提交的TT Image2真实产物，供应商任务172945274；独立原生上传后选入，不把原本地needs_review任务伪改为成功。\n当前47/52镜首帧已选，11-04首尾帧保留。K11关联07-02、08-01～08-04五镜仍待确认、首槽留空，暂不运行。\n52镜视频正文保持已核对内容，仅06-03“以右掌撑地”改为“以一掌撑地”，与K10及06-04可见支撑姿态一致；没有更改已发生的TT实际提交提示词。每镜仅从相连shot文本读正文；H3、2K、16:9和既定时长保留。\n实际PNG尺寸按原文件记录：多数1672×941，04-04为1671×941，06-04为1920×1088，均为近16:9宽幅；未重采样像素。03-05眼线仍须动态复核，06-03沿用已确认K09原字节。\nK02既有试片、旧素材、额外01.jpg及本地TT待核节点均保留。本轮新视频0。后续由用户在VOZEB按已确认镜头提交视频生成。"
+        }
+      }
+    ]
+  }
+}

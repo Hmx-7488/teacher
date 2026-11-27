@@ -1,0 +1,21 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "select_nodes",
+        "ids": [
+          "config-workflow-partial-v24-06-04-image"
+        ]
+      },
+      {
+        "type": "set_viewport",
+        "viewport": {
+          "x": -7604.16,
+          "y": -4784.95,
+          "k": 0.822
+        }
+      }
+    ]
+  }
+}

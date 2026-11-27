@@ -1,0 +1,62 @@
+{
+  "id": "K10",
+  "state": "VOZEB提交结果待核查；K10无合格最终修脸输出",
+  "userRevision": "全班回头的表情不够诡异，另外，好多同学长得一摸一样",
+  "builtinCalls": [
+    {
+      "inputFile": "K10-call-v10.json",
+      "outcome": "用户未采用",
+      "sourcePath": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-144e5c51-5484-4200-9f2d-69b5f7906812.png"
+    },
+    {
+      "inputFile": "K10-call-attempt02-v10.json",
+      "outcome": "失败，network error: error sending request，无输出"
+    },
+    {
+      "inputFile": "K10-call-attempt03-v10.json",
+      "outcome": "失败，network error: error sending request，无输出"
+    },
+    {
+      "inputFile": "K10-call-attempt04-v10.json",
+      "outcome": "失败，network error: error sending request，无输出"
+    }
+  ],
+  "fallbackAuthorization": "用户此前明确：图片你能生成的话就由你来生成，不能的话就用VOZEB。",
+  "vozeb": {
+    "sourceNodeId": "image-o0Khtj98haC-kmxyBpnOX",
+    "outputNodeId": "809SHrVFEDdZAwtDpJgQN",
+    "taskId": "a0ec4490-1800-48c0-aef6-768b804a837c",
+    "kind": "edit",
+    "visibleModel": "tt-image-2",
+    "visibleQuotedPoints": 0,
+    "aspectRatio": "16:9",
+    "quality": "智能",
+    "prompt": "局部修改这张全班回头剧照中的普通学生，三分法构图。\n【更改】让每个普通学生有不同的真人面孔。原先相似的四名男生分别改为：中左宽额头细眉；老师右后方椭圆脸短平头；中央远排高颧骨长鼻窄脸；右远排方下颌浓眉短寸头。左侧两名女生分别是圆脸细眼和长脸宽眼，保持各自原发型。其他可见学生也保持各自独立的脸。所有普通学生的嘴角僵硬地同幅度上扬，紧闭的唇停成不自然的微笑，眼睛冷冷盯着后门，眼周不带笑意，像脸上的笑被固定住，五官仍符合真人解剖。头肩回转角度保持。\n【精确保留】男主、小美、小胖、女老师的整个人像与表情、手机和倒椅、其他所有背景、桌位、构图和照明。只改普通学生的脸与诡异微笑。",
+    "submittedOnce": true,
+    "loadingSnapshot": "00_project/history/canvas-K10-vozeb-loading-v10.json",
+    "status": "needs_review",
+    "statusCheckedOnce": true,
+    "finalContentAvailable": false,
+    "afterCheckSnapshot": "00_project/history/canvas-K10-vozeb-after-status-check-v10.json",
+    "displayedReason": "上游提交结果不确定，未取得可查询的任务 ID；为避免重复生成和扣费，系统已停止自动重试。"
+  },
+  "externalEditHandoff": {
+    "userRequest": "把提示词给我，我去另一个窗口修改那张全班回头的照片",
+    "status": "等待用户外部修图候选",
+    "noNewSubmission": true,
+    "promptFile": "03_assets/processing/K10_全班回头_外部修图提示词_v10.txt",
+    "receivedCandidate": false
+  },
+  "latestUserAdoption": {
+    "userText": "我决定不改了，就用这张回头的照片，继续下一步",
+    "scope": [
+      "K10"
+    ],
+    "acceptedSource": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\processing\\K10_edit-input_unapproved-v10.png",
+    "acceptedFile": "E:/develop/AIGC/亡师课堂/03_assets/images/K10_全班回头同笑_master_v01.png",
+    "sha256": "B5C21A65E0F861FCD9400AEC0A0547384E090141755CBDFEEA0A528FCE651852",
+    "pixelsChanged": false,
+    "externalRevisionCancelled": true,
+    "oldTaskRetained": true
+  }
+}

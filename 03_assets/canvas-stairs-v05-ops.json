@@ -1,0 +1,82 @@
+{
+  "requestId": "stairs-direction-v05",
+  "expectedNodeCount": 63,
+  "expectedConnectionCount": 76,
+  "mutableNodeIds": [
+    "image-ehhM_bUYbJPYHkGoUVOP2",
+    "image-Bd9QlbTknrq9LkLolPxRC"
+  ],
+  "ops": [
+    {
+      "type": "update_node",
+      "id": "image-ehhM_bUYbJPYHkGoUVOP2",
+      "patch": {
+        "position": {
+          "x": 3200,
+          "y": 4700
+        },
+        "width": 640,
+        "height": 360.1913875598086
+      },
+      "metadata": {
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "sourcePrompt": "仅在这张原图上局部修图，修正画面左侧楼梯和扶手的上楼走向，整幅画面不重新设计。\n【唯一更改区域】左侧金属扶手、它旁边的踏步与小胖脚下相连的梯段。把原本产生下行感的坡向改成上行：沿小胖当前前进方向朝画面深处，踏步一级比一级高，前进方向上的高阶位于小胖前方，扶手沿这一上行梯段连续抬升，近端较低、远端较高。踏面与立面、栏杆竖杆、平台衔接符合真实学校楼梯结构，保留原来的水磨石和不锈钢材质，金属反光与现有壁灯一致。遮挡关系以原人物为前景，楼梯不能覆盖人物轮廓。\n【精确保留】三个人的原脸、原体型、原发型、原站位、原动作、原视线与表情，男主右手握小美左手的原姿势，小胖右手的原黑色手机，全部衣服、画幅、原机位景别和三分法构图。窗户、夜景、右墙壁灯、墙面颜色与纹理、整体光线和真实摄影质感保持原样。原人物像素区域不作重绘；仅对必要的楼梯连接区域修补，不改成全身画面、不转动人物、不增加物件、文字或红圈。"
+      }
+    },
+    {
+      "type": "update_node",
+      "id": "image-Bd9QlbTknrq9LkLolPxRC",
+      "patch": {
+        "position": {
+          "x": 3900,
+          "y": 4700
+        },
+        "width": 640,
+        "height": 360.1913875598086
+      },
+      "metadata": {
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "sourcePrompt": "仅在这张原图上局部修图，修正画面左侧楼梯和扶手的上楼走向，整幅画面不重新设计。\n【唯一更改区域】左侧不锈钢扶手、它旁边可见的水磨石踏步和相连梯段。把产生下行感的坡向修成向楼上延伸的正常学校梯段：沿画面深处的上行前路，台阶逐级抬升，远端高阶和前方平台高于近端，扶手沿同一上行坡向连续升高。踏面、立面、栏杆竖杆与平台连接合理，材质、金属反光和阴影匹配原画面。人物遮挡楼梯的位置按原图保留，楼梯不能盖住人物轮廓。\n【精确保留】小美、小胖、男主的原脸、原体型、原发型、原站位、原姿势、原视线与表情；从左到右仍为小美、小胖、男主，小美左手握小胖右手、小胖左手握男主右手的两处原握手保持原样，手机仍已收兜。全部校服、窗户、夜景、右侧墙面壁灯、墙面纹理、画幅、原机位景别、三分法构图、原有光线和真实摄影质感都保持原样。原人物像素区域不作重绘；只对必要的楼梯连接处修补，不转动人物、不改全身构图、不添加物件或文字。"
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "text-stairs-local-v05",
+      "nodeType": "text",
+      "title": "楼梯走向局部修订 v05｜待人工确认",
+      "position": {
+        "x": 3200,
+        "y": 4400
+      },
+      "width": 1340,
+      "height": 230,
+      "metadata": {
+        "status": "success",
+        "fontSize": 18,
+        "content": "楼梯走向局部修订 v05 · 待人工确认\n左：K03 v03（初次牵手）｜右：K04 v04（三人手链）；K05沿用v02。\n依用户要求：沿用原构图、人物、表情、姿势与窗墙灯，只修左侧台阶和扶手。\n修补区域外已恢复原PNG像素，差异0；接缝复核通过。旧K03/K04仅留档，宽景草稿未导入。\n本排为当前局部候选。已上传真实原图，原生成配置未运行，无视频输出。"
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-stairs-local-v05-K03",
+      "fromNodeId": "config-film-workflow-v01-K03-image",
+      "toNodeId": "image-ehhM_bUYbJPYHkGoUVOP2"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-stairs-local-v05-K04",
+      "fromNodeId": "config-film-workflow-v01-K04-image",
+      "toNodeId": "image-Bd9QlbTknrq9LkLolPxRC"
+    },
+    {
+      "type": "set_viewport",
+      "viewport": {
+        "x": -2110,
+        "y": -2930,
+        "k": 0.7
+      }
+    }
+  ]
+}

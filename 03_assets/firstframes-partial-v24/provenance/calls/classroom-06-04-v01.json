@@ -1,0 +1,15 @@
+{
+  "shotId": "06-04",
+  "role": "first",
+  "references": [
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K09_倒椅后扶人_master_v01.png",
+    "E:/develop/AIGC/亡师课堂/03_assets/images/K10_全班回头同笑_master_v01.png"
+  ],
+  "tool": "built-in imagegen",
+  "status": "failed_no_output",
+  "attempts": 2,
+  "errors": ["image generation failed: network error: error sending request", "image generation failed: network error: error sending request"],
+  "sourcePath": null,
+  "localPath": null,
+  "actualPromptAvailable": true
+}

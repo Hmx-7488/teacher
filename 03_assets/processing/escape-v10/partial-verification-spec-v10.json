@@ -1,0 +1,57 @@
+{
+  "nodes": {
+    "K11": {
+      "id": "image-ofmEpTPoCdFvhWz_Y3eGp",
+      "x": 3200,
+      "y": 7700,
+      "width": 640,
+      "height": 426.6666666666667
+    },
+    "raw": {
+      "id": "image-o0Khtj98haC-kmxyBpnOX",
+      "x": 5300,
+      "y": 7700.095693779905,
+      "width": 640,
+      "height": 360
+    },
+    "pending": {
+      "id": "809SHrVFEDdZAwtDpJgQN",
+      "x": 3900,
+      "y": 7700,
+      "width": 340,
+      "height": 240
+    }
+  },
+  "note": {
+    "id": "text-classroom-escape-v10-partial",
+    "x": 3200,
+    "y": 7400,
+    "width": 1340,
+    "height": 240
+  },
+  "K11": {
+    "id": "image-ofmEpTPoCdFvhWz_Y3eGp",
+    "title": "K11_四楼电梯等待_master_v01.png",
+    "sha256": "E4A5DB8D1D05D6EB26FE404403C5A245073338F5A9DEC9D9EE0FA76AE8A4E853"
+  },
+  "rawInput": {
+    "id": "image-o0Khtj98haC-kmxyBpnOX",
+    "file": "E:/develop/AIGC/亡师课堂/03_assets/processing/K10_edit-input_unapproved-v10.png",
+    "sha256": "B5C21A65E0F861FCD9400AEC0A0547384E090141755CBDFEEA0A528FCE651852"
+  },
+  "rawGeometryNormalization": {
+    "reason": "VOZEB按保留的1600x900 metadata归一图片外框并保持中心；该节点仅为未采用编辑输入",
+    "requested": {
+      "x": 5300,
+      "y": 7700,
+      "width": 640,
+      "height": 360.1913875598086
+    },
+    "persisted": {
+      "x": 5300,
+      "y": 7700.095693779905,
+      "width": 640,
+      "height": 360
+    }
+  }
+}

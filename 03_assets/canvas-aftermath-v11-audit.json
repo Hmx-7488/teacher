@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "batchLayoutComplete": true,
+  "assetsStageComplete": false,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "baselineSHA256": "60a6f4204cb3fac5e5a2b0e97ccac13b07c955e3153896a9fd786f7b4bc1208a",
+  "snapshotSHA256": "39b7fcf79c9e4cb914e5f28ad432d41780e0bf472e85e11c516ef256c11d02a7",
+  "counts": {
+    "nodes": 69,
+    "connections": 81,
+    "images": 23,
+    "configs": 19,
+    "texts": 27,
+    "videos": 0,
+    "successImages": 22,
+    "reviewImages": 1
+  },
+  "protectedNodesUnchanged": 66,
+  "protectedEdgesUnchanged": 79,
+  "K10Adopted": true,
+  "K11Confirmed": false,
+  "oldEditTaskStatus": "needs_review",
+  "newImageReviewStatus": "待人工确认",
+  "addedNodeIds": [
+    "image-JU1OV522crt74noW980rM",
+    "image-CFEvlMEPjJj3rNj6a3uWP",
+    "text-aftermath-keyframes-v11"
+  ],
+  "addedEdgeIds": [
+    "conn-aftermath-v11-K12-result",
+    "conn-aftermath-v11-K13-result"
+  ],
+  "plan": {
+    "newImages": {
+      "K12": "image-JU1OV522crt74noW980rM",
+      "K13": "image-CFEvlMEPjJj3rNj6a3uWP"
+    },
+    "noteId": "text-aftermath-keyframes-v11"
+  }
+}

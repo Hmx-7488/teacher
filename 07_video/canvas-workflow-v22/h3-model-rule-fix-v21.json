@@ -1,0 +1,20 @@
+{
+  "version": "v21",
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "providerDocumentation": "https://akc.kk0606.com/apidoc#model/minimax-h3",
+  "pricingPage": "https://akc.kk0606.com/api/pricing?model=206",
+  "model": "minimax-h3",
+  "rootCause": "Model-specific referenceRule overrides corrected channel fallback; prior UI omitted this field",
+  "modelRuleBefore": "content 多模态数组：first_frame / last_frame 不与 reference_image / reference_video / reference_audio 混用；图片最多 9 张，视频与音频分别最多 3 条。图片和音频支持公网 URL 或 data URI；视频须公网 URL。",
+  "persistedModelRule": "图片支持 data: 内联；content 多模态数组：first_frame / last_frame 不与 reference_image / reference_video / reference_audio 混用；图片最多 9 张，视频与音频分别最多 3 条。图片和音频支持公网 URL 或 data URI；视频须公网 URL。",
+  "persistedReadbackAfterReloadAndServiceRestart": true,
+  "providerDocsSupportInlineImages": true,
+  "providerDocsSupport1080P": true,
+  "providerDocsSupport4SecondDuration": true,
+  "credentialsChanged": false,
+  "upstreamTestSucceeded": false,
+  "userClickedTrialNodeId": "F3TXZ3qs03AaF12cSxaip",
+  "userTrialError": "当前渠道无法读取站内参考素材，请联系管理员检查站点部署地址",
+  "userTrialUpstreamTaskId": null,
+  "actualChargeAmount": null
+}

@@ -1,0 +1,127 @@
+{
+  "version": "v01",
+  "state": "generated_saved_imported_user_confirmed",
+  "date": "2026-10-11",
+  "projectRoot": "E:/develop/AIGC/亡师课堂/",
+  "canvas": {
+    "url": "http://localhost:3002/canvas/canvas-WDJgOmkLjskTb1IL1TzNW",
+    "name": "亡师课堂｜角色与场景参考",
+    "imageNodeCount": 8,
+    "legendNodeId": "text-JfR_MPGNV1HXLmApnTtUa",
+    "verification": "刷新后8张图片已加载，资产编号索引保留",
+    "confirmedScreenshot": "canvas-v01-confirmed.jpg"
+  },
+  "imageGenerator": "本会话内置图像生成",
+  "assets": [
+    {
+      "id": "CHR01",
+      "name": "男主",
+      "group": "角色",
+      "file": "images/CHR01_男主_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-6ffae1bf-0aaf-4b0a-8743-82475bfb75cd.png",
+      "basis": "已确认梗概中的男主；外貌为本轮已确认视觉设计。",
+      "prompt": "三张同一个人的影棚级摄影照片并排组成电影角色设定图：左侧全身正面，中间全身背面，右侧头肩近照。一名十七岁的中国男学生，瘦高体型，偏窄的椭圆脸，浓眉，黑色短发与自然碎刘海，气质内敛。穿白色与深蓝色拼接的拉链运动校服、深蓝长裤和白灰运动鞋，服装表面纯净无品牌。所有画面保持同一张脸、体型、发型和服装。人物自然站立，双手放松，表情平静。中灰影棚背景，一侧柔和定向光，真实皮肤和布料细节，清晰自然的电影摄影质感。",
+      "canvasNodeId": "image-7zy37CGE6VQJoAeJbTk7L",
+      "sha256": "8D3C2EDC79A755986B0FBDC0B771D32F7E68B2AD301263193774BB59C753BED8",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "CHR02",
+      "name": "小美",
+      "group": "角色",
+      "file": "images/CHR02_小美_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-3c1bb58b-d0f3-4593-8684-cce41f1ad3ff.png",
+      "basis": "已确认梗概中的小美；外貌为本轮已确认视觉设计。",
+      "prompt": "三张同一个人的影棚级摄影照片并排组成电影角色设定图：左侧全身正面，中间全身背面，右侧头肩近照。一名十七岁的中国女学生，体型匀称，鹅蛋脸，清秀自然的五官，黑色长发扎低马尾，额前少量碎发，气质温和。穿白色与深蓝色拼接的拉链运动校服、深蓝长裤和白灰运动鞋，服装表面纯净无品牌。所有画面保持同一张脸、体型、发型和服装。人物自然站立，双手放松，表情平静。中灰影棚背景，一侧柔和定向光，真实皮肤和布料细节，清晰自然的电影摄影质感。",
+      "canvasNodeId": "image-d2iVM0dbO9BIpNo-U4gH0",
+      "sha256": "311C89E1A3EFE802ADCA6BA20237C226DF30E8CF06337A7EDA8CC6C6DE7AC73C",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "CHR03",
+      "name": "小胖",
+      "group": "角色",
+      "file": "images/CHR03_小胖_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-b7ffaad1-108b-49be-a054-95877b5c8fcf.png",
+      "basis": "已确认梗概中的小胖；体型来自用户素材，其余外貌为本轮已确认视觉设计。",
+      "prompt": "三张同一个人的影棚级摄影照片并排组成电影角色设定图：左侧全身正面，中间全身背面，右侧头肩近照。一名十七岁的中国男学生，圆润结实的体型，圆脸，黑色短寸发，戴细黑框矩形眼镜，气质活泼，外形自然。穿白色与深蓝色拼接的拉链运动校服、深蓝长裤和白灰运动鞋，服装表面纯净无品牌。所有画面保持同一张脸、体型、发型和服装。人物自然站立，双手放松，表情平静。中灰影棚背景，一侧柔和定向光，真实皮肤和布料细节，清晰自然的电影摄影质感。",
+      "canvasNodeId": "image-d9KrIBHWeVLaV8nCikGNi",
+      "sha256": "F1A01EBDAFB1FEEC8EB63B5654003DAB64A5E5A4805D11541AB2F27AD828282E",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "CHR04",
+      "name": "女老师",
+      "group": "角色",
+      "file": "images/CHR04_女老师_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-f59001a2-8f3e-4f00-b75f-121da438af7f.png",
+      "basis": "已确认梗概中的女老师；先建立正常授课时的身份。",
+      "prompt": "三张同一个人的影棚级摄影照片并排组成电影角色设定图：左侧全身正面，中间全身背面，右侧头肩近照。一名三十六岁左右的中国女教师，身材清瘦，长椭圆脸，黑色头发扎成低发髻，五官端正，眼神平静克制。穿灰色针织开衫、米白色衬衫、黑色长裤和深色低跟鞋，衣着朴素整洁。所有画面保持同一张脸、体型、发型和服装。人物自然站立，双手放松，表情平静。中灰影棚背景，一侧柔和定向光，真实皮肤和布料细节，清晰自然的电影摄影质感。",
+      "canvasNodeId": "image-cEQZxmRh81W9uU8XVMBm4",
+      "sha256": "7E739C8A841FBD62DFA515A76C7988E37B1345B0FC2DA7ED99F3320597B17649",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "ENV01",
+      "name": "四楼走廊",
+      "group": "场景",
+      "file": "images/ENV01_四楼走廊_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-5be622ad-e24a-4c73-83da-2f837db7d726.png",
+      "basis": "已确认梗概中的四楼教室出口与电梯；空间布局为本轮已确认视觉设计。",
+      "prompt": "夜晚中国中学教学楼四楼的空走廊，横向宽幅电影级静态剧照，三分法构图。浅灰水磨石地面，墙面下半部淡绿色、上半部米白色，右侧近处是深棕木框教室后门，门缝透出暖白光；走廊尽头是一部拉丝金属电梯，左侧可见楼梯入口。冷白顶灯逐渐暗下去，空间纵深清楚，材质真实，气氛安静不安。",
+      "canvasNodeId": "image-Hm9qg4eRaUgCWheYKcAxk",
+      "sha256": "8D7876922B0BE0B214A2348C0DD9845A4D6CC3EFBE587EA27E6D66D65FFDDED5",
+      "width": 1916,
+      "height": 821
+    },
+    {
+      "id": "ENV02",
+      "name": "亡师教室",
+      "group": "场景",
+      "file": "images/ENV02_亡师教室_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-314ae9d2-70b0-49b3-8e66-905c42a84093.png",
+      "basis": "已确认梗概的课堂、最后一排与后门；先建立空教室空间。",
+      "prompt": "中国中学普通教室的空室内，横向宽幅电影级静态剧照，三分法构图。从右后方门口朝前方讲台观看，前景是靠后门的最后一排木色课桌与金属腿椅子，中间留出清晰过道，前方是绿色黑板和教师讲桌，左侧整排玻璃窗映着夜色，右侧墙面下半部淡绿、上半部米白。暖白荧光灯照亮陈旧却整洁的教室，黑板上留有淡淡粉笔擦痕，真实材质与克制的电影质感。",
+      "canvasNodeId": "image-G1WtNKS9cJmwQY8A8DaRp",
+      "sha256": "245459FFDF71FABF42C23ED240AECD47C52CD5861F969A5A4608A36111936443",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "id": "ENV03",
+      "name": "校门小卖部",
+      "group": "场景",
+      "file": "images/ENV03_校门小卖部_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-793d60a7-a5e5-4fe8-a664-16bdceeec6ee.png",
+      "basis": "已确认梗概中男主逃出后的有灯、有人的小卖部门口。",
+      "prompt": "夜晚中国中学校门附近的小卖部门口，横向宽幅电影级静态剧照，三分法构图。暖色灯光从店内照到旧砖铺地上，两名普通成年人在远处买东西，近处地面砖缝清楚可见。校门和四层教学楼在背景中，教学楼其余窗户昏暗，四楼只有一扇窗亮着。近处日常温暖，远处冷暗安静，空间关系清楚，自然写实的电影摄影质感。",
+      "canvasNodeId": "image-tFGd1LegTupCOaPk6-Laf",
+      "sha256": "F215AF4CCAD701F92292CB6B331A3C1940F0F17478438207A888720BB8D59C4C",
+      "width": 1619,
+      "height": 971
+    },
+    {
+      "id": "PRP01",
+      "name": "小胖的手机",
+      "group": "道具",
+      "file": "images/PRP01_手机_master_v01.png",
+      "source": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-bd865d76-a41a-4dd8-b580-9baf517a4177.png",
+      "basis": "已确认梗概中小胖放在课桌上录制并遗落的手机。",
+      "prompt": "一部普通黑色智能手机的照片级写实产品摄影，两张照片并排展示同一部手机的正面和背面，三分法构图。手机套为纯黑哑光材质，背面双摄镜头，正面屏幕关闭，玻璃上有自然微弱反光。放在中灰色细纹桌面上，柔和定向光照出边缘和材质，外形简洁无品牌，细节清晰。",
+      "canvasNodeId": "image-H-qoZi2K9Pa8gbxUEP3z4",
+      "sha256": "C79FB35AAE3384C5576800221B407E49D6C9E2EE2E1467A7D4D75F31F589A575",
+      "width": 1536,
+      "height": 1024
+    }
+  ],
+  "confirmation": {
+    "date": "2026-10-11",
+    "timezone": "Asia/Shanghai",
+    "userMessage": "确认",
+    "assetVersion": "v01"
+  }
+}

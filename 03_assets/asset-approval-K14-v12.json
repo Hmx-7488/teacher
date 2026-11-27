@@ -1,0 +1,37 @@
+{
+  "version": "v12-K14-confirmation",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "userText": "k14确认",
+  "scope": [
+    "K14"
+  ],
+  "confirmedStates": [
+    "K14A",
+    "K14B"
+  ],
+  "notIncluded": [
+    "K11"
+  ],
+  "selectedAssets": [
+    {
+      "id": "K14A",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K14A_男主独自到小卖部_master_v01.png",
+      "width": 1620,
+      "height": 971,
+      "bytes": 2071459,
+      "sha256": "69A015C3EFBB609871A39F1431074D11418C94B9E0526789E48875DC2AEF50E0",
+      "status": "已确认"
+    },
+    {
+      "id": "K14B",
+      "file": "E:/develop/AIGC/亡师课堂/03_assets/images/K14B_小卖部三人重逢_master_v01.png",
+      "width": 1620,
+      "height": 971,
+      "bytes": 1940291,
+      "sha256": "26C7B707D6EA9BB8B68BFEECF932A08A2CC6E84845305AE3D77F1C6A9EF630B5",
+      "status": "已确认"
+    }
+  ],
+  "pixelsChanged": false
+}

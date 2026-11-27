@@ -1,0 +1,100 @@
+{
+  "requestId": "background-fixed-v08",
+  "expectedNodeCount": 70,
+  "expectedConnectionCount": 80,
+  "mutableNodeIds": [
+    "image-U2wvrmmTpiqkeXHmwadZb",
+    "image-PIxsEiaPNbxJllhuyMM72",
+    "image-EA4ttbdWalhfbQNXB_TTy"
+  ],
+  "ops": [
+    {
+      "type": "update_node",
+      "id": "image-U2wvrmmTpiqkeXHmwadZb",
+      "patch": {
+        "position": {
+          "x": 3200,
+          "y": 6100
+        },
+        "width": 640,
+        "height": 360.1913875598086
+      },
+      "metadata": {
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "sourcePrompt": "用户固定背景ENV04 v01 + 恢复的原版人物像素，透明人物遮罩合成；保持原身份、表情、牵手，楼梯结构不重生成。"
+      }
+    },
+    {
+      "type": "update_node",
+      "id": "image-PIxsEiaPNbxJllhuyMM72",
+      "patch": {
+        "position": {
+          "x": 3900,
+          "y": 6100
+        },
+        "width": 640,
+        "height": 360.1913875598086
+      },
+      "metadata": {
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "sourcePrompt": "用户固定背景ENV04 v01 + 恢复的原版人物像素，透明人物遮罩合成；保持原身份、表情、牵手，楼梯结构不重生成。"
+      }
+    },
+    {
+      "type": "update_node",
+      "id": "image-EA4ttbdWalhfbQNXB_TTy",
+      "patch": {
+        "position": {
+          "x": 4600,
+          "y": 6100
+        },
+        "width": 640,
+        "height": 360.1913875598086
+      },
+      "metadata": {
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "sourcePrompt": "用户提供的固定背景原图。楼梯、扶手、平台、窗墙灯位置固定。"
+      }
+    },
+    {
+      "type": "add_node",
+      "id": "text-background-fixed-v08",
+      "nodeType": "text",
+      "title": "固定背景替换v08｜待人工确认",
+      "position": {
+        "x": 3200,
+        "y": 5800
+      },
+      "width": 1340,
+      "height": 230,
+      "metadata": {
+        "content": "固定背景替换 v08 · 待人工确认\n左：K03 v04 初次牵手｜中：K04 v05 三人手链｜右：用户固定背景 ENV04 v01。\n沿用原人物合成，背景保持用户原图；K03只补旧栏杆遮挡的裤腿及薄接触阴影。\n人物与必要阴影之外的背景像素差异0。K05沿用v02；旧楼梯修订撤回。\n图像已真实上传并关联原配置，配置未运行，无视频输出。",
+        "status": "success",
+        "fontSize": 20
+      }
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-background-fixed-v08-K03",
+      "fromNodeId": "config-film-workflow-v01-K03-image",
+      "toNodeId": "image-U2wvrmmTpiqkeXHmwadZb"
+    },
+    {
+      "type": "connect_nodes",
+      "id": "conn-background-fixed-v08-K04",
+      "fromNodeId": "config-film-workflow-v01-K04-image",
+      "toNodeId": "image-PIxsEiaPNbxJllhuyMM72"
+    },
+    {
+      "type": "set_viewport",
+      "viewport": {
+        "x": -1255,
+        "y": -2090,
+        "k": 0.4
+      }
+    }
+  ]
+}

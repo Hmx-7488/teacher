@@ -1,0 +1,279 @@
+Browser tab: 1324792918, Title: "我的 - 智核AI-超市", URL: "https://akc.kk0606.com/api/wode".
+0 AXWebArea 我的 - 智核AI-超市, URL: akc.kk0606.com/api/wode
+	156 container app
+		157 link Description: 跳到主内容, Value: akc.kk0606.com/api/wode#content
+		158 container
+			159 button 切换侧边栏
+				160 image
+				161 text 切换侧边栏
+			162 link Description: 返回主页, Value: akc.kk0606.com/api
+			163 button 搜索
+				164 text 搜索
+				165 container
+					166 text ⌘ K
+			167 button 在线客服
+			168 pop up button (collapsed) 中文 更改语言, Secondary Actions: Expand
+			169 pop up button (collapsed) Description: 打开主题设置, Secondary Actions: Expand
+			170 pop up button (collapsed) 海绵蟹, ID: reka-dropdown-menu-trigger-v-41, Secondary Actions: Expand
+				171 image 海绵蟹
+		172 container
+			173 container
+				174 text 常规
+				175 content list
+					176 link Description: 概览, Value: akc.kk0606.com/api/console
+					177 link Description: 数据看板, Value: akc.kk0606.com/api/console/dashboard
+					178 link Description: API 密钥, Value: akc.kk0606.com/api/console/keys
+					179 link Description: 使用日志, Value: akc.kk0606.com/api/console/usage
+					180 link Description: 任务日志, Value: akc.kk0606.com/api/console/task
+			181 container
+				182 text 账户
+				183 content list
+					184 link Description: 我的, Value: akc.kk0606.com/api/wode
+					185 button 充值
+						186 image
+						187 text 充值
+			188 container
+				189 text 站点
+				190 content list
+					191 link Description: 首页, Value: akc.kk0606.com/api
+					192 link Description: 模型广场, Value: akc.kk0606.com/api/pricing
+					193 link Description: 模型排行, Value: akc.kk0606.com/api/rankings
+					194 link Description: Skill 接入, Value: akc.kk0606.com/api/console/skill
+					195 link Description: API 文档, Help: 在新标签页中打开, Value: akc.kk0606.com/apidoc?theme=light
+			196 content list
+				197 link Description: 大模型, Help: 在新标签页中打开, Value: akc.kk0606.com/home?menu=all
+				198 link Description: 智能体, Help: 在新标签页中打开, Value: akc.kk0606.com/home?menu=zhinengti
+				199 link Description: 灵感广场, Help: 在新标签页中打开, Value: akc.kk0606.com/home?menu=linggan
+			200 button 切换侧边栏
+		201 container
+			202 container 更换头像
+				203 image 海绵蟹
+				204 button 更换头像
+			205 heading 海绵蟹, Value: 2
+				206 text 海绵蟹
+			207 button 编辑
+				208 image
+			209 text 普通用户
+			210 button ID: 10892118, Help: 点击复制
+				211 text ID: 10892118
+				212 image
+			213 text 注册于 2026-09-29
+			214 button 在线客服
+				215 image
+				216 text 在线客服
+			217 button 充值
+				218 image
+				219 text 充值
+			220 text 我的余额
+			221 text 1.5809
+			222 button API 密钥 1
+				223 text API 密钥
+				224 text 1
+			225 text 账号安全 登录方式、密码与登录设备
+			226 content list
+				227 container
+					228 text 手机号 未绑定
+					229 button 绑定
+				230 container
+					231 text 邮箱 未绑定
+					232 button 绑定
+				233 container
+					234 text 微信 已绑定
+					235 button 解绑
+					236 button 更换绑定
+				237 container
+					238 text 登录密码 未设置
+					239 button 设置密码
+				240 container
+					241 text 登录设备 管理已登录本账号的设备
+					242 button 管理
+			243 text 账单与记录 支付、消费、收益与发票
+			244 content list
+				245 button 支付记录 查看充值支付明细
+					246 text 支付记录
+					247 text 查看充值支付明细
+				248 button 消费记录 查看消费记录
+					249 text 消费记录
+					250 text 查看消费记录
+				251 button 收益记录 查看收益明细
+					252 text 收益记录
+					253 text 查看收益明细
+				254 button 分享奖励 邀请好友获得奖励
+					255 text 分享奖励
+					256 text 邀请好友获得奖励
+				257 button 我的发票 查看与申请电子发票
+					258 text 我的发票
+					259 text 查看与申请电子发票
+			260 button 注销账号, Help: 永久删除您的帐户和所有数据
+		261 container
+			262 heading 命令面板, Value: 2
+				263 text 命令面板
+			264 text 搜索要执行的命令...
+		265 container 通知 alt+T
+			266 content list
+	3 container
+		4 button 关闭
+			5 image
+		6 image
+		7 heading 消费记录, Value: 2
+			8 text 消费记录
+		9 text 查看您的模型使用消费明细
+		10 button AI应用平台
+		11 button API开放平台
+		12 button 其他扣费
+		13 text 消耗
+		14 text 0.0337
+		15 text 调用次数
+		16 text 1
+		17 text 成功
+		18 text 1
+		19 text 失败
+		20 text 0
+		21 tab group
+			22 tab (selected, settable, boolean) 全部, Value: 1, ID: reka-tabs-v-1-0-trigger-all
+			23 tab (selectable, settable, boolean) 聊天, Value: 0, ID: reka-tabs-v-1-0-trigger-chat
+			24 tab (selectable, settable, boolean) 图片, Value: 0, ID: reka-tabs-v-1-0-trigger-image
+			25 tab (selectable, settable, boolean) 视频, Value: 0, ID: reka-tabs-v-1-0-trigger-video
+			26 tab (selectable, settable, boolean) 音频, Value: 0, ID: reka-tabs-v-1-0-trigger-audio
+		27 button 今天
+		28 button 昨天
+		29 button 7 天
+		30 button 30 天
+		31 button 自定义
+		32 combo box (collapsed) Value: 全部密钥, Secondary Actions: Expand
+			33 text 全部密钥
+		34 combo box (collapsed) Value: 所有模型, Secondary Actions: Expand
+			35 text 所有模型
+		36 combo box (collapsed) Value: 所有状态, Secondary Actions: Expand
+			37 text 所有状态
+		38 button 刷新
+			39 image
+		40 button 隐藏
+			41 image
+		42 button (disabled) 重置
+		43 pop up button (collapsed) Description: 查看, ID: reka-dropdown-menu-trigger-v-1-11, Secondary Actions: Expand
+		44 table
+			45 row
+				46 cell
+					47 button 模型
+						48 text 模型
+						49 image
+				50 cell
+					51 button 类型
+						52 text 类型
+						53 image
+				54 cell
+					55 button 状态
+						56 text 状态
+						57 image
+				58 cell
+					59 button 密钥
+						60 text 密钥
+						61 image
+				62 cell
+					63 button Token
+						64 text Token
+						65 image
+				66 cell
+					67 button 消耗
+						68 text 消耗
+						69 image
+				70 cell
+					71 button 耗时
+						72 text 耗时
+						73 image
+				74 cell
+					75 button 时间
+						76 text 时间
+						77 image
+			78 row (expanded) Secondary Actions: Collapse
+				79 cell
+					80 image
+					81 text tt-image-2
+				82 cell
+					83 text 图片
+				84 cell
+					85 text 消费
+				86 cell
+					87 container
+						88 image
+						89 text h3
+				90 cell
+					91 text —
+				92 cell
+					93 text 0.0337
+				94 cell
+					95 text 42s
+				96 cell
+					97 text 15:41:37
+			98 row
+				99 cell
+					100 container
+						101 text 详情
+						102 button 放大
+							103 image
+						104 button 任务日志
+						105 definition list
+							106 container 任务 ID
+								107 text 任务 ID
+							108 container
+								109 text 172945274
+								110 button 复制到剪贴板
+									111 image
+							112 container 状态
+								113 text 状态
+							114 text 已完成
+							115 container 进度
+								116 text 进度
+							117 text 100%
+							118 container 提交时间
+								119 text 提交时间
+							120 text 2026-10-14 15:41:37
+							121 container 完成时间
+								122 text 完成时间
+							123 text 2026-10-14 15:42:19
+							124 container 消耗
+								125 text 消耗
+							126 text 0.0337
+							127 container 计费方式
+								128 text 计费方式
+							129 text 按次计费
+							130 container 渠道策略
+								131 text 渠道策略
+							132 text 综合最优
+							133 container 线路
+								134 text 线路
+							135 text XT2
+							136 container 密钥
+								137 text 密钥
+							138 text h3
+							139 container 供应商
+								140 text 供应商
+							141 text 大厂直供
+						142 container
+							143 text 提示词
+							144 button 复制到剪贴板
+								145 image
+						146 text Reference images: 图片1. Use the reference image as real visual input, not as a text description. If a reference image contains a person or character, keep the same identity/character, face proportions, hairstyle, body shape, clothing, and main pose as much as possible. Only change the scene, style, background, or details requested by the user. Do not replace the referenced person with a new person.
+
+参考图片编号：图片1。如果参考图中包含人物或角色，请保持同一人物/角色、五官比例、发型、体型、服饰和主要姿态，只按用户要求修改场景、风格、背景或细节，不要换成新人物。
+
+编辑唯一连接的已确认K10课堂图片，制作06-04视频独立首帧，只输出一张接近真人实拍的横向电影照片。
+保留K10同一机位、后门、全班各自面孔与已经回头的诡异微笑、老师位置、黑板3x＋2＝8、左侧夜窗、灯光、课桌椅和原手机；不重新设计背景，不改人物身份，不加人，不强化或提前其他剧情。在原座位中间偏远处的一名学生臀部刚离椅、仅半起身，尚未迈步；其余学生桌位不变。这只承接已确认06-03末段有人开始站起，不改群演脸或新增离座走动。
+仅把画面最右侧门边男主本人右前臂和右手，调整为刚拍过小胖肩膀后仍伸向室内、因看见回头的脸而僵停的瞬间；手掌与小胖肩膀之间留有空隙，尚未缩手，尚未转身逃跑。男主本人左手仍扶原门框。保持男主的头、肩膀和身体在原门边位置，手臂从他的右肩经右肘到右手连续、五指自然，不多手、不改成左手。
+小美仍弯腰扶住小胖的上臂，小胖仍在原倒椅旁以本人右掌撑地、尚未完全站起；两人留在室内，不能已到门口或走廊。桌沿黑手机原位录制，不拿走、不复制。
+这是男主缩回右手和冲出后门之前的起始帧。保持原人物真实表情、自然皮肤与衣料纹理，接触与透视合理；单张横幅，尽量清晰高清。无字幕、水印、拼图、黑边或新增道具。
+						147 text 输入文件
+						148 button 预览
+						149 text 产物
+						150 button 预览
+						151 container
+							152 text 请求参数
+							153 button 复制到剪贴板
+								154 image
+						155 text {
+  "quality": "high",
+  "size": "1920x1088"
+}
+
+The focused UI element is 150 button 预览

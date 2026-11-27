@@ -1,0 +1,11 @@
+{
+  "shotId": "01-02",
+  "sourcePath": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-0d7b1303-785d-4680-a756-b8f2020f9040.png",
+  "localPath": "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-02_v02.png",
+  "prompt": "保留这张手机特写原教学楼夜景、同一黑色手机、清楚的屏幕布局、老师肖像、所有文字、机位和真实照明。只修正持握左右，符合后面镜头小胖始终用右手持手机的连续性：小胖本人右手从画面右下方稳稳托住手机，右手拇指在机身右边缘自然扶住；小胖本人左手从画面左下方伸入，左手食指悬在播放三角按钮前一两厘米，尚未点击。两只手袖口仍原白色藏蓝校服，完整自然的手腕和指头、正确掌背和拇指方位，只有一部手机。屏幕逐字保持“同学群”“讣告”“去世：前日”“讲课录音”“录制：昨晚”，黑白女老师照片原样；屏幕不被手指遮住关键信息。单张宽幅16:9摄影剧照，三分法构图，尽量高清。",
+  "refs": [
+    "E:/develop/AIGC/VOZEB/.tmp-film-firstframes-v24/images/FF_01-02_v01.png"
+  ],
+  "reviewStatus": "reviewed_candidate",
+  "supersedes": "FF_01-02_v01.png"
+}

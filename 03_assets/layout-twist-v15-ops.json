@@ -1,0 +1,54 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "image-KgWryDUCYZ71ZWT7kB9gV",
+        "patch": {
+          "position": {
+            "x": 3200,
+            "y": 12400
+          },
+          "width": 960,
+          "height": 575.762816553428,
+          "metadata": {
+            "naturalWidth": 1619,
+            "naturalHeight": 971
+          }
+        }
+      },
+      {
+        "type": "add_node",
+        "id": "text-twist-keyframe-v15",
+        "nodeType": "text",
+        "title": "转头异常终态 v15 · 待人工确认",
+        "position": {
+          "x": 3200,
+          "y": 12100
+        },
+        "width": 960,
+        "height": 280,
+        "metadata": {
+          "content": "转头异常终态 v15 · 待人工确认\nK17：以已确认K16同机位背面母图派生。小美和小胖肩膀、身体仍朝教学楼，仅头后转180°，露出异常微笑；男主右手—小美左手牵手保持。\n此图为转头完成的静态终态，转动过程、握紧和同步动作后续制作。\nK16已确认；K11继续待确认，K17待人工确认。\n17项母图任务均有图：15项已确认，K11/K17待确认；当前关键帧PNG18张。\n原19个配置保持idle，VOZEB未决编辑仍needs_review，任务元数据与历史保留；无视频输出。",
+          "fontSize": 20,
+          "status": "success"
+        }
+      },
+      {
+        "type": "connect_nodes",
+        "id": "conn-twist-v15-K17-result",
+        "fromNodeId": "config-film-workflow-v01-K17-image",
+        "toNodeId": "image-KgWryDUCYZ71ZWT7kB9gV"
+      },
+      {
+        "type": "set_viewport",
+        "viewport": {
+          "x": -1870,
+          "y": -7200,
+          "k": 0.6
+        }
+      }
+    ]
+  }
+}

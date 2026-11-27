@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-12",
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "nodeCount": 53,
+  "connectionCount": 70,
+  "addedNodes": 40,
+  "originalImageNodesUnchanged": 11,
+  "approvedLegendOnlyChanges": 2,
+  "imageConfigCount": 16,
+  "videoConfigCount": 3,
+  "exactMediaMatches": 11,
+  "allConfigsIdle": true,
+  "upstreamDocumentsUnchanged": true,
+  "pending": {
+    "imageReference": [
+      "K17 requires actual K16 image"
+    ],
+    "videoFirstFrames": [
+      "01-01",
+      "05-03"
+    ],
+    "wholeFilm": "Remaining 49 video branches, complete video prompts, performance, sound and editing are not complete"
+  },
+  "archiveSha256": "5F8791AEFD518F6436C67091B65860A8B652600C6CD7C0B2E0D66A50C5A31E38",
+  "errors": [],
+  "pass": true
+}

@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "K05Confirmed": true,
+  "K11Confirmed": false,
+  "protectedOtherNodesUnchanged": 66,
+  "protectedEdgesUnchanged": 81,
+  "initialSHA256": "2adff0d39c73e1545ec383f9b82a9af365b09bc9dfe585136cacdc5cf8bc7636",
+  "snapshotSHA256": "66ca7cd4ac213bb11646424dbdd85eabe1fcf7537a31e5d5b7f3fd4bf19d4e40",
+  "counts": {
+    "nodes": 69,
+    "connections": 81,
+    "images": 23,
+    "configs": 19,
+    "texts": 27,
+    "videos": 0,
+    "successImages": 22,
+    "reviewImages": 1
+  }
+}

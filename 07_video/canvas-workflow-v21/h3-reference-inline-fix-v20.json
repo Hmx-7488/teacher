@@ -1,0 +1,35 @@
+{
+  "version": "v20",
+  "channel": "智核AI · Minimax H3",
+  "source": "用户提供的智核AI接入文档及本轮明确管理员配置授权",
+  "changedField": "referenceRule",
+  "before": "content 多模态数组：first_frame / last_frame 不与 reference_image / reference_video / reference_audio 混用；图片最多 9 张，视频与音频分别最多 3 条。图片和音频支持公网 URL 或 data URI；视频须公网 URL。",
+  "after": "图片支持 data: 内联；content 多模态数组：first_frame / last_frame 不与 reference_image / reference_video / reference_audio 混用；图片最多 9 张，视频与音频分别最多 3 条。图片和音频支持公网 URL 或 data URI；视频须公网 URL。",
+  "persistedReadBack": true,
+  "requestTemplateUnchanged": "{\"model\":\"{{model}}\",\"content\":\"{{content}}\",\"resolution\":\"{{resolution}}\",\"ratio\":\"{{ratio}}\",\"duration\":\"{{duration}}\"}",
+  "pathsUnchanged": {
+    "create": "/v2/video_generation",
+    "imageToVideo": "/v2/video_generation",
+    "query": "/v2/query/video_generation/:task_id"
+  },
+  "sourceFix": {
+    "ownedSiteImagesToDataOnlyOnExplicitChannelDeclaration": true,
+    "firstFrameRolePreserved": true,
+    "videoUrlsRemainPublicOnly": true,
+    "externalImageUrlsNotReadInternally": true
+  },
+  "verification": {
+    "targetedTests": 100,
+    "fullTestsPassed": 2741,
+    "fullTestsSkipped": 9,
+    "protocolTests": 126,
+    "typecheck": "pass",
+    "lintErrors": 0,
+    "lintWarnings": 1658,
+    "productionBuild": "pass",
+    "buildDirectory": ".next-film-h3-v20",
+    "actualVideoGenerationAfterFix": false,
+    "browserFixtureRegression": "running"
+  },
+  "feeScope": "用户授权仅一条K02楼梯试片，1080P、16:9、4秒；未提交无参考夜景测试。"
+}

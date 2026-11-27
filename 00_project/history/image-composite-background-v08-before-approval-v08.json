@@ -1,0 +1,72 @@
+{
+  "version": "image-composite-background-v08",
+  "status": "待人工确认",
+  "fixedBackground": {
+    "file": "03_assets/images/ENV04_折返楼梯_用户背景_v01.png",
+    "input": "C:/Users/21599/AppData/Local/Temp/codex-clipboard-293f65b7-8b74-4afa-88f4-bc8eaad59c96.png",
+    "sha256": "600E62FE3E9504AA872006A1DFFD71B50AF01344D26CABEEA05FBBD407780790",
+    "width": 1672,
+    "height": 941
+  },
+  "sourceCharacters": [
+    "03_assets/images/K03_初次牵手_master_v02.png",
+    "03_assets/images/K04_三人牵手链_master_v03.png"
+  ],
+  "toolCalls": [
+    {
+      "type": "scene-composite-attempt",
+      "prompt": "第一张是用户指定的固定背景，必须原样沿用它的整个双跑折返楼梯、扶手、窗户、楼板、平台、墙、壁灯、夜景与画幅，不能重新解释或改造背景。第二张只是K03三个演员的原版人物参考。将第二张三个人物放入第一张场景，保留第二张的脸、发型、体型、校服、原尺寸、原站位、表情、姿势、牵手和手机，不复制第二张的旧楼梯背景。\n具体：横幅1672x941，男主仍在前景右侧约x900-1390，原紧张抬头看楼上，小美仍在前景中央约x460-900，低头看牵手而克制微笑；男主右手握小美左手，手指自然完整，握手处原位置约x900,y800。两人在第一张右侧上行梯段朝镜头高平台走，保持原半身裁切。小胖仍在左后景约x130-410，背向镜头沿第一张左跑继续上楼，右手拿原黑色手机，原眼镜、校服和体型，原步态。微调脚底接触仅为贴合第一张已有踏面，不能改变人物构图或挪动楼梯。所有人皮肤衣料和现有冷壁灯匹配，光影自然，人物像真实演员在第一张实地拍摄。\n极其重要：三人是唯一新增内容，第一张建筑和所有栏杆保持原位置和几何，尤其左跑向左上抬升、中央柱约x400、右跑到窗前低平台；不移动窗或灯、不改变台阶走向，不复制第二张旧向下斜扶手。第一张栏杆按真实位置与人物相互遮挡，小胖在左跑走，两人在右跑，只有实际在前面的栏杆才遮人物。输出单张写实电影静帧，不加文字。",
+      "references": [
+        "ENV04 v01",
+        "K03 v02"
+      ],
+      "result": "03_assets/variants/K03_背景替换_未采用场景稿_v08.png",
+      "selected": false
+    },
+    {
+      "type": "transparent-cutout",
+      "prompt": "仅做精确人物抠像，透明背景PNG，原图1672x941画幅保持原大小。把原图三个人物作为一个整体保留在原坐标，绝对不能移动、缩放、重新构图或重绘脸和衣服。保持每个人的原始像素位置、轮廓、表情、发丝、校服、手部、牵手和小胖手机。删除所有楼梯、扶手、窗、灯、墙和地面背景，三人之间空隙也是透明的。保留小美与男主相握的原双手，保留左后景小胖背影、拿手机的手、两只鞋，前景人物腿部仍由原画框切断。旧前景斜扶手和竖杆属于需要移除的背景，不保留在人物抠像里；仅对被旧扶手遮住的少量小胖裤腿补齐自然深蓝校裤，其余人物完全原样。抠像边缘自然，保留细发丝半透明alpha，不带原绿色背景残边，不加阴影、不加任何新物件。输出同一1672x941透明画布上的三个原人物抠像，不重新生成场景。",
+      "references": [
+        "K03 v02"
+      ],
+      "result": "03_assets/variants/K03_人物透明原稿_v08.png",
+      "use": "透明遮罩，小胖原旧栏杆遮挡处补齐"
+    },
+    {
+      "type": "transparent-cutout",
+      "prompt": "仅做原图人物抠像，透明背景PNG，原1672x941画幅和三个人物全部保持原坐标原大小，不移动不缩放。保留原图所有人物真实脸、发型、体型、校服、自然表情与视线、姿势和两组相握双手，人物内部不重绘。三人从左到右小美、小胖、男主，小美左手握小胖右手，小胖左手握男主右手，两组手必须原样完整保留。小胖手机已收起，不添加物件。删除原楼梯、金属扶手、窗户、夜景、墙壁、壁灯、地面等全部背景，三人身体和胳膊之间真实空隙也变透明；人物校服不因深色而变透明。所有人物轮廓与发丝自然、发丝可半透明、不带原绿墙残边、不带原阴影。人物底部仍在原画框边缘裁切，不新增脚，不加阴影、文字或任何场景。输出同一1672x941透明画布的原始三人抠像，尽可能完全沿用原始人物像素。",
+      "references": [
+        "K04 v03"
+      ],
+      "result": "03_assets/variants/K04_人物透明原稿_v08.png",
+      "use": "仅透明遮罩，主体RGB用原版"
+    }
+  ],
+  "selected": [
+    {
+      "file": "03_assets/images/K03_初次牵手_master_v04.png",
+      "sha256": "4315F1B691531CF6B4F4D5B5003ED2159C377CFE310E0F2A7EBA0DBB18E582D3",
+      "report": "03_assets/processing/K03_background-v08-verification.json",
+      "configuration": "03_assets/processing/K03_background-v08-config.json"
+    },
+    {
+      "file": "03_assets/images/K04_三人牵手链_master_v05.png",
+      "sha256": "7073092138880201E8EEEACEF3F4DFC8812F71DB51519CB2044AA9F660927007",
+      "report": "03_assets/processing/K04_background-v08-verification.json",
+      "configuration": "03_assets/processing/K04_background-v08-config.json"
+    }
+  ],
+  "sourceCode": "03_assets/processing/composite-fixed-plate-v08.mjs",
+  "canvas": {
+    "ids": {
+      "K03": "image-U2wvrmmTpiqkeXHmwadZb",
+      "K04": "image-PIxsEiaPNbxJllhuyMM72",
+      "BG": "image-EA4ttbdWalhfbQNXB_TTy"
+    },
+    "ops": "03_assets/canvas-background-v08-ops.json",
+    "targetNodes": 71,
+    "targetEdges": 82
+  },
+  "visualReview": "K04可交付；K03仅补薄接触阴影后复核可交付。",
+  "videoOutputs": 0
+}

@@ -1,0 +1,32 @@
+{
+  "background": "E:/develop/AIGC/亡师课堂/03_assets/images/ENV04_折返楼梯_用户背景_v01.png",
+  "erode": 1,
+  "name": "K04-fixed-background-v08-draft2",
+  "original": "E:/develop/AIGC/亡师课堂/03_assets/images/K04_三人牵手链_master_v03.png",
+  "cutout": "E:/develop/AIGC/亡师课堂/03_assets/variants/K04_人物透明原稿_v08.png",
+  "faceRectangles": [
+    [
+      500,
+      300,
+      540,
+      350
+    ],
+    [
+      770,
+      305,
+      820,
+      350
+    ],
+    [
+      1135,
+      235,
+      1210,
+      295
+    ]
+  ],
+  "output": "E:/develop/AIGC/亡师课堂/03_assets/variants/K04_固定背景_复算_v08.png",
+  "maskOutput": "E:/develop/AIGC/亡师课堂/03_assets/processing/K04_background-v08-rerun-mask.png",
+  "report": "E:/develop/AIGC/亡师课堂/03_assets/processing/K04_background-v08-rerun-verification.json",
+  "opaqueThreshold": 252,
+  "allowMatteResize": true
+}

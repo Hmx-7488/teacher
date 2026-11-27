@@ -1,0 +1,1187 @@
+{
+  "version": "partial-v24-archive-plan",
+  "kind": "actual-partial-production-archive",
+  "pass": true,
+  "batchComplete": false,
+  "productionWritesPerformed": true,
+  "projectId": "canvas-WDJgOmkLjskTb1IL1TzNW",
+  "evidenceReadAt": "2026-10-14T07:24:08.712Z",
+  "counts": {
+    "nodes": 252,
+    "connections": 194,
+    "files": 77,
+    "verifiedDedicatedPNG": 46,
+    "newReadyFirst": 40,
+    "retainedFirst": 6,
+    "readyFirst": 46,
+    "K11Candidates": 5,
+    "missing06_04First": 1,
+    "selectedTail": 1,
+    "reviewedPrompts": 52
+  },
+  "formalV24CompletionDeclared": false,
+  "newVideoOutputs": 0,
+  "K11Confirmed": false,
+  "entries": [
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_01-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_01-01_v01.png",
+      "bytes": 2177280,
+      "sha256": "9FFFCFE82728E627F1D61F9B2FACC2D2A5A055672A253E442589E507E14BF1F3"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_01-02_v02.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_01-02_v02.png",
+      "bytes": 1702700,
+      "sha256": "EA3514FAB06EAFA53E9ADB19494EFA21329C73967BE2379E952C785C1AC39530"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_01-03_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_01-03_v01.png",
+      "bytes": 2059723,
+      "sha256": "5A40B3393D076AF0DB288CF036C75EE96FC1795E26AC3BF3CB83BD0BBCCAEF05"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_01-04_v02.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_01-04_v02.png",
+      "bytes": 1996717,
+      "sha256": "73DB82CCFE6D1227848DDFF96918D518DD2502AB95AC6BC4FEBDCC83EC0D0BE1"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_02-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_02-01_v01.png",
+      "bytes": 1941880,
+      "sha256": "32AF1E1974074B394DB55B7C2205608A7B63DF02D4042E0EA418CA4973B8B7C0"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_03-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_03-01_v01.png",
+      "bytes": 2115947,
+      "sha256": "49C2251DE75FB43670A65B207730B17AF57730FC2822EA2748C48CD8798EF983"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_03-02_v02.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_03-02_v02.png",
+      "bytes": 2256977,
+      "sha256": "499A7B16053CC5357AB0C5E11B28F05D925D8BBDD9F043C1578D639C9CC7C3AA"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_03-04_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_03-04_v01.png",
+      "bytes": 1990582,
+      "sha256": "D925934E8EC8A6F3E2B38156D21E0C03CD09F84BD5EBF2F9DE2A4F83F80C6D53"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_03-05_v03.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_03-05_v03.png",
+      "bytes": 1996781,
+      "sha256": "96C225E842E8DE9934F953236E683FC2B68B0AEFA4427F79AC3B21F83CA480DB"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_04-02_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_04-02_v01.png",
+      "bytes": 2020675,
+      "sha256": "842A891621899E037C3395ED61784A90A0875D6F18415896AB0D91992AC741EF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_04-03_v02.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_04-03_v02.png",
+      "bytes": 1921211,
+      "sha256": "C882831E29B1E42354271CAA544F7202486FE3FADEEC4BD6476A18F3D8CD3DFF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_04-04_v03.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_04-04_v03.png",
+      "bytes": 1879332,
+      "sha256": "67FC3DF5B9489C9E661D86F28A2F8D5A6A2BABFF4F96831CBF7C81BA2C0D5206"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-01_v01.png",
+      "bytes": 2037659,
+      "sha256": "E072E48E399B5698B9E46CEFF8FF90B021958981FA3CA29C04954F5549E06EE2"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-02_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-02_v01.png",
+      "bytes": 2013959,
+      "sha256": "ACA0803354CC385AAC9055665145F31F19DD79B997AFE94CB3928FFDFECD9F03"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-03_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-03_v01.png",
+      "bytes": 1905144,
+      "sha256": "0BB8DC1F27EF6EFD58F5314FC762D261C629CC36BA33E697FADB756C7D40EA97"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-05_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-05_v01.png",
+      "bytes": 1869429,
+      "sha256": "0C35D2A6B50E6EB43D1B1B8586A4C4997A005B302D6EFBB619CF7FB55D634E99"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-06_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-06_v01.png",
+      "bytes": 1954492,
+      "sha256": "07540FDE9D77B45E75B2B954BFFB7164C3A5AB4CFEC5C48D750D3428F873BD1B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-07_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-07_v01.png",
+      "bytes": 2060251,
+      "sha256": "241EAEBC8942461BA0C667223C461DFCB99C1F0365442AAB868EA7C1D1C4F9D1"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-08_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-08_v01.png",
+      "bytes": 1933588,
+      "sha256": "2ED7C0BC4CEB47F18B5B334DE9FCAF71DAE876D7CA6DDC5549CEB3FB69A9963E"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-09_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-09_v01.png",
+      "bytes": 1984471,
+      "sha256": "006524FCFCA4AE303231B62DDA54A607C8D1BF098BF558D727B263E21E9EE8BD"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_05-10_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_05-10_v01.png",
+      "bytes": 1982930,
+      "sha256": "C7EBE36C4FBF92EBB04D2D5DDB4711D79FAFF01FE50119D018B985C74F71CFD7"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_06-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_06-01_v01.png",
+      "bytes": 1966179,
+      "sha256": "BA4484C2C11974CE7F30716D1B50E494808A2D8031772AC587FF58087A51C2E6"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_06-02_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_06-02_v01.png",
+      "bytes": 2129903,
+      "sha256": "BCC746D7FF5EE0D5040F595BDFDCDF7A12725CE5314A9A8F148444D256BD0F95"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_06-03_v02.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_06-03_v02.png",
+      "bytes": 2099899,
+      "sha256": "740C796C82C066E6DD8D4128BCEDF1971304CBDBFECC96DA150A7C0B61AA2E05"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_07-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_07-01_v01.png",
+      "bytes": 2176011,
+      "sha256": "CE6F319B61894A85D76F44D93F53409BA4B514FE9BCE5BE58BD09C738DB96801"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_07-02_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_07-02_v01.png",
+      "bytes": 1899060,
+      "sha256": "6B855A834E8DA5F36B9BDD7C133D2A1FC30E45A1E61A16CCE1EECD545EBED719"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_08-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_08-01_v01.png",
+      "bytes": 1939002,
+      "sha256": "B84A8DF78AEFFAA5CD9C0C0CBF8DEFDCAAB120FB48573932C9760FCCB8D4F5A2"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_08-02_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_08-02_v01.png",
+      "bytes": 1721767,
+      "sha256": "47DD448B72072FB0D8AF066882A80BB690019917733599946B835687724BD9C9"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_08-03_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_08-03_v01.png",
+      "bytes": 1857628,
+      "sha256": "4E56A1424049FDF99DC4EEE79000A8460364E9F8B3193571AE2238098E0B4260"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_08-04_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_08-04_v01.png",
+      "bytes": 1939603,
+      "sha256": "A6315C6B59873D621DD60B717BF55FD23EE425F2EDF35E5DBA6277C8F779AF8F"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_08-05_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_08-05_v01.png",
+      "bytes": 2222575,
+      "sha256": "AF0C58C0F7AB6962010DF4CC59B3EC0DD031684C0A46DFFDB724969BC71773DD"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_09-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_09-01_v01.png",
+      "bytes": 2253135,
+      "sha256": "FEDFAF9655778D13999B626BB7161FCA78DF7BE4D9EFD343E8DDD4583C6DCF63"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_09-02_v02.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_09-02_v02.png",
+      "bytes": 2411901,
+      "sha256": "C965CCF1379477B33C78868A8118BD5C8C79F85D14CCB844638FBD7A9C322D37"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_09-03_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_09-03_v01.png",
+      "bytes": 2241627,
+      "sha256": "B20BD491F6FD842519F06576B87C1F0CBE1EB8979663086F1F78648C6219D2D1"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_09-04_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_09-04_v01.png",
+      "bytes": 1886299,
+      "sha256": "174E7FC9913B68A8357C6D0CBC8483A0FB07283D8A6D3723AA8660CD2E923F9B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_10-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_10-01_v01.png",
+      "bytes": 2363262,
+      "sha256": "AA3394288408CBB7B28F724B875FD4EE3DA1D9E397128BE50BCA778F8B84BDFA"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_10-02_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_10-02_v01.png",
+      "bytes": 2076432,
+      "sha256": "71446342E79BA8818006A8ADDBB22A09E23D5F42BB245EB13593F2C12E103382"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_10-03_v02.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_10-03_v02.png",
+      "bytes": 2099215,
+      "sha256": "B1F4F245DB28E12F812B924525EA408569F73DB22C3951946A22011EA7A5DAA8"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_10-04_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_10-04_v01.png",
+      "bytes": 2383761,
+      "sha256": "3066AAAE42ECA5C346C448FE1E01CF918A86ABF608647E923AE3A76B26D6BE89"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_10-05_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_10-05_v01.png",
+      "bytes": 2054722,
+      "sha256": "3449A8CAF397AA34CA26739553940F03699040FA689A7334C4B8A329D93FD7C4"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_10-06_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_10-06_v01.png",
+      "bytes": 2080670,
+      "sha256": "7C5126DD48AB8500D15F35D61D5664DB8ADC564E0B30DB19530EE1388D627338"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_11-01_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_11-01_v01.png",
+      "bytes": 2491618,
+      "sha256": "3B2291F3D91FC5EE2D518F10153F5C6037C0D2D14C22E25FB7CE0EBED6E2793B"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_11-02_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_11-02_v01.png",
+      "bytes": 1976255,
+      "sha256": "08447C00A3CF476C58774369BFE0E3EBA9C0840C707D2E6722CBFDD95D4EA5A4"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_11-03_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_11-03_v01.png",
+      "bytes": 1835215,
+      "sha256": "AB488BB7F1BDE0C4064662772C25F46018F50578A7D5D8C1A45830A0DDBC9AAF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\FF_11-04_v04.png",
+      "destination": "03_assets/firstframes-partial-v24/FF_11-04_v04.png",
+      "bytes": 2162902,
+      "sha256": "8AA77E321BB0001F3C0326F343F0F7C4D602014562BDE3D75B334F2A092DB8E1"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\images\\LF_11-04_v01.png",
+      "destination": "03_assets/firstframes-partial-v24/LF_11-04_v01.png",
+      "bytes": 2052726,
+      "sha256": "556A4A9A73FE359C36034D61E4E8DD8DCDF421A8DD6E0DFEA523905CE4BF2AFF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\verified-partial-assets-v24.json",
+      "destination": "03_assets/firstframes-partial-v24/verified-partial-assets-v24.json",
+      "bytes": 187412,
+      "sha256": "5257B9EEA22D446E24ABEF911E9B4ED96B603AE0DF0EE03706D64D7F56546BB3"
+    },
+    {
+      "kind": "content",
+      "destination": "03_assets/firstframes-partial-v24/selected-assets-partial-v24.json",
+      "bytes": 187498,
+      "sha256": "2AF5CD94FCEF30DF96CCD46CC0E78253341E941059CA51F94B34027282272C03"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\classroom-06-04-v01.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/classroom-06-04-v01.json",
+      "bytes": 544,
+      "sha256": "9FBE747CD44C6BA5EA026143D262F2A9925D21BDF0E8542AC8DCB91CDB790089"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-01-02-v02.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-02-v02.json",
+      "bytes": 1262,
+      "sha256": "B5E059083FA4AE24B552DD8FB2333FB62F4D97FB9E47462B21863F5C011B54D7"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-01-03.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-03.json",
+      "bytes": 1702,
+      "sha256": "CD4862611F99AA00317201EB4F7314BE221A6B1CE9A96BBE0B872A75FBB21E4A"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-01-04-v02.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-04-v02.json",
+      "bytes": 1139,
+      "sha256": "08F078DC3BFFE2717B681ABCE575639612AF7FA53E3B82CDAA9DACCB69C788D8"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-01-04.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-04.json",
+      "bytes": 1475,
+      "sha256": "AE27B57E7191BEAB49FAE5E148B96F5315E376427E2A3368A3612F28CDAE8495"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-02-01.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-02-01.json",
+      "bytes": 1387,
+      "sha256": "C9AB4E4BDEA92F3468013B80AB0D3030874193171DF26323494C2686F9CB14C7"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-03-01.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-01.json",
+      "bytes": 1555,
+      "sha256": "671662E344B531F18F84786139A8B9174C164A33DB86C118D284D84EC89649BD"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-03-02.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-02.json",
+      "bytes": 1162,
+      "sha256": "60F6DBBEA5D19F2EFBEEAC98AC36225D6AD6135BF946FFCEF8BECB81C5649B55"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-03-04.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-04.json",
+      "bytes": 1483,
+      "sha256": "E9F9F5E6E269D16C5E103A543F21F8A316DAA37142E62FE8E50A5A1694DB9DDE"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-03-05-v03.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-05-v03.json",
+      "bytes": 1240,
+      "sha256": "CD2D113C8F4FCE994336E98E51F9B8B09D124279F0773FA7F580B5E7AC0FF2C5"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-04-02.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-04-02.json",
+      "bytes": 1396,
+      "sha256": "205C167EAE4300E14F922A50715EDABEC299EC15983A6B74F7100B17C68CC6CA"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-04-03.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-04-03.json",
+      "bytes": 1315,
+      "sha256": "7696D3C27EEF95547B7AD338AAC3B8AB20011C9A3A41AF2CAB3EE0595E4AA97D"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-04-04.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-04-04.json",
+      "bytes": 1403,
+      "sha256": "55EEF5299C74E102E56DF1A4DA19673564E212782285FE4167648BADF851AFEE"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-06-04-failed-v01.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-06-04-failed-v01.json",
+      "bytes": 1913,
+      "sha256": "1E42AF65F6BEFB82116D9CADEF8EBEF9DFBB9FE98DDB3CEE5861017ED2FC3AEF"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-06-04-failed-v02.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-06-04-failed-v02.json",
+      "bytes": 1151,
+      "sha256": "E94C1144AA9E6A6CE5A0CB1468F4C65248F9C2F1D68FB8A46B17EB48D0EB64F1"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\calls\\root-06-04-failed-v03.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-06-04-failed-v03.json",
+      "bytes": 1088,
+      "sha256": "DE029E9CB851D25BB384D0CA24518CB951B66CA0733B138FF4170A95D8FE1D8C"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\continuity-plan.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/continuity-plan.json",
+      "bytes": 63671,
+      "sha256": "B8E2FD05F1AA1102A5178CCB78C0A2430541E9A3CD6478C4F0F50CABBDCE9A77"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\manifest-classroom.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-classroom.json",
+      "bytes": 34807,
+      "sha256": "4C6FA2E109CA6148DD7ABF1362890A832A3FAB4312A84C220253A1BFF384541A"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\manifest-elevator.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-elevator.json",
+      "bytes": 18257,
+      "sha256": "CC41E8789E468F5850A0BE67014BF8578804A2448B6BA33241F5A643283C6EA3"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\manifest-exterior.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-exterior.json",
+      "bytes": 39191,
+      "sha256": "62597A6AC7EC963510BE3728789307519B044A287D9B8069FC95CEA71443193C"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\manifest-handfixes.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-handfixes.json",
+      "bytes": 8055,
+      "sha256": "878F37B52879194DE4072302F7888CE46CD826E1BE6E1D726E7DCED5C5624B5A"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\manifest-root.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-root.json",
+      "bytes": 3088,
+      "sha256": "F04A19D48AF304A4A75B5D7BA757034607A2653BF0EE9A3B64CB586E29F11FBD"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\root-visual-QA-ledger-v24.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/root-visual-QA-ledger-v24.json",
+      "bytes": 2198,
+      "sha256": "D4525B8AB59CBC75C155B1A959777CE53F9C8D332CC1E1330284F2FA72954B4C"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\video-prompts-reviewed.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/video-prompts-reviewed.json",
+      "bytes": 111220,
+      "sha256": "6156398ADF425F714956448447891B7E97456C6CE1478F6C30DAA144811D1811"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\video-prompts-timeline-QA.json",
+      "destination": "03_assets/firstframes-partial-v24/provenance/video-prompts-timeline-QA.json",
+      "bytes": 13390,
+      "sha256": "A1E806A4392E1FC815229E100C6F6E49EB02F89F0C4DB5C39E93B00D7F9D76C9"
+    },
+    {
+      "kind": "content",
+      "destination": "03_assets/assets-firstframes-partial-v24.md",
+      "bytes": 59745,
+      "sha256": "F3B2289120A79568ED31D9E50E6127F5122810CD5813604D8360047074BF6825"
+    },
+    {
+      "kind": "content",
+      "destination": "06_prompts/cinedance-partial-v24.md",
+      "bytes": 69967,
+      "sha256": "F6421FC9B3AA105FAA16498DE2BB8551733C559AF0B63F6BDA8F67566FF29592"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\restored-native-v24.zip",
+      "destination": "07_video/canvas-workflow-partial-v24/source-before-partial-sync-v24.zip",
+      "bytes": 173187751,
+      "sha256": "52074856A6B89570AC56CD1E43EFE2B3BA0D62225CCFA7764703A974497B705A"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-final-native-v24.zip",
+      "destination": "07_video/canvas-workflow-partial-v24/canvas-workflow-partial-v24.zip",
+      "bytes": 173191178,
+      "sha256": "072E3C79AA0BC94FEEFCE5C9C6216676E0D6C66B2F832B942E510D469EA0451D"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-v24\\results\\1c24e203-4346-49f1-8ba9-346e1c0925b5.json",
+      "destination": "07_video/canvas-workflow-partial-v24/apply-result-partial-v24.json",
+      "bytes": 343041,
+      "sha256": "9FC8754B0EADB08557AE626FDC912015D111E6CA884D2547E3CC37395A45D79A"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-v24\\results\\7d16dd11-2487-4ffa-a5fe-3e0757cd3667.json",
+      "destination": "07_video/canvas-workflow-partial-v24/readback-result-partial-v24.json",
+      "bytes": 338485,
+      "sha256": "9F2A189B6170B51E92059836CC85BE3BDAD5D735C7AAB32995952890B46634E6"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-v24\\partial-workflow-final-v24.jpg",
+      "destination": "07_video/canvas-workflow-partial-v24/canvas-partial-v24.jpg",
+      "bytes": 76253,
+      "sha256": "EA629C8EFF8216D1E74CB27A68C62E95D9EC78D2825E1817574F9B311E7B6237"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-v24\\baseline-review.json",
+      "destination": "07_video/canvas-workflow-partial-v24/baseline-review-partial-v24.json",
+      "bytes": 54941,
+      "sha256": "08C42C4AA1E6B4FDE420C5ADFDC176E66A85F1121195C75ED9DF565BF0ED152D"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-v24\\policy.json",
+      "destination": "07_video/canvas-workflow-partial-v24/policy-partial-v24.json",
+      "bytes": 396724,
+      "sha256": "7751A03A418D75C588D90A282E082AD04F3F74F9BC6F369C09691ED30A2D945C"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-v24\\sync-ops-partial-v24.json",
+      "destination": "07_video/canvas-workflow-partial-v24/ops-partial-v24.json",
+      "bytes": 159718,
+      "sha256": "0C4025AD59D4D41E08D6B22127B5A3DAB272A6DCF9EC0FAB7AC3C085B70EEEA7"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\partial-v24\\registered-plan-v24.json",
+      "destination": "07_video/canvas-workflow-partial-v24/registered-plan-partial-v24.json",
+      "bytes": 359169,
+      "sha256": "740B6F3141FEC7D072AE434696B60662D3D009E80BC14F19EBAE4F5CD7FC26FC"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\restore-v24\\results\\51e1732d-32ac-4a75-8fb7-353ff4468913.json",
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/restoration-apply-result.json",
+      "bytes": 341469,
+      "sha256": "A57B846682A186BA9F474FE6CB39A18315E7774EA36428BEE0BB4C3483A49BC8"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\restore-v24\\results\\99f13d8e-b778-4c6a-b037-781e57c74064.json",
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/restoration-reopened-readback.json",
+      "bytes": 338646,
+      "sha256": "DC92D409A5B916BF4E8084018AA2559446D5843D096E86045675F34D6DB830C8"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\restore-v24-server-save-observed.json",
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/restoration-server-save-observed.json",
+      "bytes": 372,
+      "sha256": "D88E1BD77C4E04CADBC9CA4F5980F4D2EC8C432DCE5D99E2DF0C90F860997437"
+    },
+    {
+      "kind": "copy",
+      "source": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-firstframes-v24\\sync-v24-server-save-observed.json",
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/partial-final-server-save-observed.json",
+      "bytes": 374,
+      "sha256": "4F13E95C14D05F81DBC6158D3D8ACCB07182B9070B12C084DFD18D6A5A848301"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/save-boundary-context-partial-v24.json",
+      "bytes": 821,
+      "sha256": "986F8065C31B174C8B1E31438F2494F4BC0F6BD4EE9FCBC02FA612067A623336"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-workflow-partial-v24/final-project-partial-v24.json",
+      "bytes": 324448,
+      "sha256": "DBD1C64471C9B6453760725FB99373BF56451D87EA6E92A77544362212E09BA0"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-workflow-partial-v24/final-live-readback-partial-v24.json",
+      "bytes": 324250,
+      "sha256": "9B0369F51BCF5B107B8CD21AB13E68545A321ECE6465ECCCF3A4D980B87BFC51"
+    },
+    {
+      "kind": "content",
+      "destination": "07_video/canvas-workflow-partial-v24/partial-final-verification-v24.json",
+      "bytes": 158503,
+      "sha256": "AF2E38519B2866E8ECB366A61F6E0E3191774D2A984FB5173F43E11E417A46A9"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/project-status-latest-partial-v24.json",
+      "bytes": 8561,
+      "sha256": "0C9F3CD3190AFE0A9211926782300DA85126048376F040CD440071707E937B21",
+      "commitDependent": true
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/project-status-before-firstframes-partial-v24.md",
+      "bytes": 17758,
+      "sha256": "A6C6FB800DC253D26032E4B43228EAF4098DEBAF00F0F8B69FCE0390F06443F3"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/project-status.md",
+      "bytes": 19263,
+      "sha256": "D021D23ACC953C3A38F2EF1B670650AED1202B6637DA902CA96CE9CE7C1A15EE",
+      "mutable": true,
+      "expectedBeforeSHA256": "A6C6FB800DC253D26032E4B43228EAF4098DEBAF00F0F8B69FCE0390F06443F3"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/history/routing-before-firstframes-partial-v24.md",
+      "bytes": 11021,
+      "sha256": "B42B08A6FF6FA2DFF56678BB06D1604C26C037018066640A68C27733A117532B"
+    },
+    {
+      "kind": "content",
+      "destination": "00_project/routing.md",
+      "bytes": 12526,
+      "sha256": "6CADDC26BA09C6C9CCEF91A4D6338C1A7F45139D53E0C4DC3D1BE5F72CE5CE9A",
+      "mutable": true,
+      "expectedBeforeSHA256": "B42B08A6FF6FA2DFF56678BB06D1604C26C037018066640A68C27733A117532B"
+    }
+  ],
+  "readback": [
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_01-01_v01.png",
+      "bytes": 2177280,
+      "sha256": "9FFFCFE82728E627F1D61F9B2FACC2D2A5A055672A253E442589E507E14BF1F3"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_01-02_v02.png",
+      "bytes": 1702700,
+      "sha256": "EA3514FAB06EAFA53E9ADB19494EFA21329C73967BE2379E952C785C1AC39530"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_01-03_v01.png",
+      "bytes": 2059723,
+      "sha256": "5A40B3393D076AF0DB288CF036C75EE96FC1795E26AC3BF3CB83BD0BBCCAEF05"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_01-04_v02.png",
+      "bytes": 1996717,
+      "sha256": "73DB82CCFE6D1227848DDFF96918D518DD2502AB95AC6BC4FEBDCC83EC0D0BE1"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_02-01_v01.png",
+      "bytes": 1941880,
+      "sha256": "32AF1E1974074B394DB55B7C2205608A7B63DF02D4042E0EA418CA4973B8B7C0"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_03-01_v01.png",
+      "bytes": 2115947,
+      "sha256": "49C2251DE75FB43670A65B207730B17AF57730FC2822EA2748C48CD8798EF983"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_03-02_v02.png",
+      "bytes": 2256977,
+      "sha256": "499A7B16053CC5357AB0C5E11B28F05D925D8BBDD9F043C1578D639C9CC7C3AA"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_03-04_v01.png",
+      "bytes": 1990582,
+      "sha256": "D925934E8EC8A6F3E2B38156D21E0C03CD09F84BD5EBF2F9DE2A4F83F80C6D53"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_03-05_v03.png",
+      "bytes": 1996781,
+      "sha256": "96C225E842E8DE9934F953236E683FC2B68B0AEFA4427F79AC3B21F83CA480DB"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_04-02_v01.png",
+      "bytes": 2020675,
+      "sha256": "842A891621899E037C3395ED61784A90A0875D6F18415896AB0D91992AC741EF"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_04-03_v02.png",
+      "bytes": 1921211,
+      "sha256": "C882831E29B1E42354271CAA544F7202486FE3FADEEC4BD6476A18F3D8CD3DFF"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_04-04_v03.png",
+      "bytes": 1879332,
+      "sha256": "67FC3DF5B9489C9E661D86F28A2F8D5A6A2BABFF4F96831CBF7C81BA2C0D5206"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-01_v01.png",
+      "bytes": 2037659,
+      "sha256": "E072E48E399B5698B9E46CEFF8FF90B021958981FA3CA29C04954F5549E06EE2"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-02_v01.png",
+      "bytes": 2013959,
+      "sha256": "ACA0803354CC385AAC9055665145F31F19DD79B997AFE94CB3928FFDFECD9F03"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-03_v01.png",
+      "bytes": 1905144,
+      "sha256": "0BB8DC1F27EF6EFD58F5314FC762D261C629CC36BA33E697FADB756C7D40EA97"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-05_v01.png",
+      "bytes": 1869429,
+      "sha256": "0C35D2A6B50E6EB43D1B1B8586A4C4997A005B302D6EFBB619CF7FB55D634E99"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-06_v01.png",
+      "bytes": 1954492,
+      "sha256": "07540FDE9D77B45E75B2B954BFFB7164C3A5AB4CFEC5C48D750D3428F873BD1B"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-07_v01.png",
+      "bytes": 2060251,
+      "sha256": "241EAEBC8942461BA0C667223C461DFCB99C1F0365442AAB868EA7C1D1C4F9D1"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-08_v01.png",
+      "bytes": 1933588,
+      "sha256": "2ED7C0BC4CEB47F18B5B334DE9FCAF71DAE876D7CA6DDC5549CEB3FB69A9963E"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-09_v01.png",
+      "bytes": 1984471,
+      "sha256": "006524FCFCA4AE303231B62DDA54A607C8D1BF098BF558D727B263E21E9EE8BD"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_05-10_v01.png",
+      "bytes": 1982930,
+      "sha256": "C7EBE36C4FBF92EBB04D2D5DDB4711D79FAFF01FE50119D018B985C74F71CFD7"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_06-01_v01.png",
+      "bytes": 1966179,
+      "sha256": "BA4484C2C11974CE7F30716D1B50E494808A2D8031772AC587FF58087A51C2E6"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_06-02_v01.png",
+      "bytes": 2129903,
+      "sha256": "BCC746D7FF5EE0D5040F595BDFDCDF7A12725CE5314A9A8F148444D256BD0F95"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_06-03_v02.png",
+      "bytes": 2099899,
+      "sha256": "740C796C82C066E6DD8D4128BCEDF1971304CBDBFECC96DA150A7C0B61AA2E05"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_07-01_v01.png",
+      "bytes": 2176011,
+      "sha256": "CE6F319B61894A85D76F44D93F53409BA4B514FE9BCE5BE58BD09C738DB96801"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_07-02_v01.png",
+      "bytes": 1899060,
+      "sha256": "6B855A834E8DA5F36B9BDD7C133D2A1FC30E45A1E61A16CCE1EECD545EBED719"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_08-01_v01.png",
+      "bytes": 1939002,
+      "sha256": "B84A8DF78AEFFAA5CD9C0C0CBF8DEFDCAAB120FB48573932C9760FCCB8D4F5A2"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_08-02_v01.png",
+      "bytes": 1721767,
+      "sha256": "47DD448B72072FB0D8AF066882A80BB690019917733599946B835687724BD9C9"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_08-03_v01.png",
+      "bytes": 1857628,
+      "sha256": "4E56A1424049FDF99DC4EEE79000A8460364E9F8B3193571AE2238098E0B4260"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_08-04_v01.png",
+      "bytes": 1939603,
+      "sha256": "A6315C6B59873D621DD60B717BF55FD23EE425F2EDF35E5DBA6277C8F779AF8F"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_08-05_v01.png",
+      "bytes": 2222575,
+      "sha256": "AF0C58C0F7AB6962010DF4CC59B3EC0DD031684C0A46DFFDB724969BC71773DD"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_09-01_v01.png",
+      "bytes": 2253135,
+      "sha256": "FEDFAF9655778D13999B626BB7161FCA78DF7BE4D9EFD343E8DDD4583C6DCF63"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_09-02_v02.png",
+      "bytes": 2411901,
+      "sha256": "C965CCF1379477B33C78868A8118BD5C8C79F85D14CCB844638FBD7A9C322D37"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_09-03_v01.png",
+      "bytes": 2241627,
+      "sha256": "B20BD491F6FD842519F06576B87C1F0CBE1EB8979663086F1F78648C6219D2D1"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_09-04_v01.png",
+      "bytes": 1886299,
+      "sha256": "174E7FC9913B68A8357C6D0CBC8483A0FB07283D8A6D3723AA8660CD2E923F9B"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_10-01_v01.png",
+      "bytes": 2363262,
+      "sha256": "AA3394288408CBB7B28F724B875FD4EE3DA1D9E397128BE50BCA778F8B84BDFA"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_10-02_v01.png",
+      "bytes": 2076432,
+      "sha256": "71446342E79BA8818006A8ADDBB22A09E23D5F42BB245EB13593F2C12E103382"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_10-03_v02.png",
+      "bytes": 2099215,
+      "sha256": "B1F4F245DB28E12F812B924525EA408569F73DB22C3951946A22011EA7A5DAA8"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_10-04_v01.png",
+      "bytes": 2383761,
+      "sha256": "3066AAAE42ECA5C346C448FE1E01CF918A86ABF608647E923AE3A76B26D6BE89"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_10-05_v01.png",
+      "bytes": 2054722,
+      "sha256": "3449A8CAF397AA34CA26739553940F03699040FA689A7334C4B8A329D93FD7C4"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_10-06_v01.png",
+      "bytes": 2080670,
+      "sha256": "7C5126DD48AB8500D15F35D61D5664DB8ADC564E0B30DB19530EE1388D627338"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_11-01_v01.png",
+      "bytes": 2491618,
+      "sha256": "3B2291F3D91FC5EE2D518F10153F5C6037C0D2D14C22E25FB7CE0EBED6E2793B"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_11-02_v01.png",
+      "bytes": 1976255,
+      "sha256": "08447C00A3CF476C58774369BFE0E3EBA9C0840C707D2E6722CBFDD95D4EA5A4"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_11-03_v01.png",
+      "bytes": 1835215,
+      "sha256": "AB488BB7F1BDE0C4064662772C25F46018F50578A7D5D8C1A45830A0DDBC9AAF"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/FF_11-04_v04.png",
+      "bytes": 2162902,
+      "sha256": "8AA77E321BB0001F3C0326F343F0F7C4D602014562BDE3D75B334F2A092DB8E1"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/LF_11-04_v01.png",
+      "bytes": 2052726,
+      "sha256": "556A4A9A73FE359C36034D61E4E8DD8DCDF421A8DD6E0DFEA523905CE4BF2AFF"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/verified-partial-assets-v24.json",
+      "bytes": 187412,
+      "sha256": "5257B9EEA22D446E24ABEF911E9B4ED96B603AE0DF0EE03706D64D7F56546BB3"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/selected-assets-partial-v24.json",
+      "bytes": 187498,
+      "sha256": "2AF5CD94FCEF30DF96CCD46CC0E78253341E941059CA51F94B34027282272C03"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/classroom-06-04-v01.json",
+      "bytes": 544,
+      "sha256": "9FBE747CD44C6BA5EA026143D262F2A9925D21BDF0E8542AC8DCB91CDB790089"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-02-v02.json",
+      "bytes": 1262,
+      "sha256": "B5E059083FA4AE24B552DD8FB2333FB62F4D97FB9E47462B21863F5C011B54D7"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-03.json",
+      "bytes": 1702,
+      "sha256": "CD4862611F99AA00317201EB4F7314BE221A6B1CE9A96BBE0B872A75FBB21E4A"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-04-v02.json",
+      "bytes": 1139,
+      "sha256": "08F078DC3BFFE2717B681ABCE575639612AF7FA53E3B82CDAA9DACCB69C788D8"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-01-04.json",
+      "bytes": 1475,
+      "sha256": "AE27B57E7191BEAB49FAE5E148B96F5315E376427E2A3368A3612F28CDAE8495"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-02-01.json",
+      "bytes": 1387,
+      "sha256": "C9AB4E4BDEA92F3468013B80AB0D3030874193171DF26323494C2686F9CB14C7"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-01.json",
+      "bytes": 1555,
+      "sha256": "671662E344B531F18F84786139A8B9174C164A33DB86C118D284D84EC89649BD"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-02.json",
+      "bytes": 1162,
+      "sha256": "60F6DBBEA5D19F2EFBEEAC98AC36225D6AD6135BF946FFCEF8BECB81C5649B55"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-04.json",
+      "bytes": 1483,
+      "sha256": "E9F9F5E6E269D16C5E103A543F21F8A316DAA37142E62FE8E50A5A1694DB9DDE"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-03-05-v03.json",
+      "bytes": 1240,
+      "sha256": "CD2D113C8F4FCE994336E98E51F9B8B09D124279F0773FA7F580B5E7AC0FF2C5"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-04-02.json",
+      "bytes": 1396,
+      "sha256": "205C167EAE4300E14F922A50715EDABEC299EC15983A6B74F7100B17C68CC6CA"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-04-03.json",
+      "bytes": 1315,
+      "sha256": "7696D3C27EEF95547B7AD338AAC3B8AB20011C9A3A41AF2CAB3EE0595E4AA97D"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-04-04.json",
+      "bytes": 1403,
+      "sha256": "55EEF5299C74E102E56DF1A4DA19673564E212782285FE4167648BADF851AFEE"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-06-04-failed-v01.json",
+      "bytes": 1913,
+      "sha256": "1E42AF65F6BEFB82116D9CADEF8EBEF9DFBB9FE98DDB3CEE5861017ED2FC3AEF"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-06-04-failed-v02.json",
+      "bytes": 1151,
+      "sha256": "E94C1144AA9E6A6CE5A0CB1468F4C65248F9C2F1D68FB8A46B17EB48D0EB64F1"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/calls/root-06-04-failed-v03.json",
+      "bytes": 1088,
+      "sha256": "DE029E9CB851D25BB384D0CA24518CB951B66CA0733B138FF4170A95D8FE1D8C"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/continuity-plan.json",
+      "bytes": 63671,
+      "sha256": "B8E2FD05F1AA1102A5178CCB78C0A2430541E9A3CD6478C4F0F50CABBDCE9A77"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-classroom.json",
+      "bytes": 34807,
+      "sha256": "4C6FA2E109CA6148DD7ABF1362890A832A3FAB4312A84C220253A1BFF384541A"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-elevator.json",
+      "bytes": 18257,
+      "sha256": "CC41E8789E468F5850A0BE67014BF8578804A2448B6BA33241F5A643283C6EA3"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-exterior.json",
+      "bytes": 39191,
+      "sha256": "62597A6AC7EC963510BE3728789307519B044A287D9B8069FC95CEA71443193C"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-handfixes.json",
+      "bytes": 8055,
+      "sha256": "878F37B52879194DE4072302F7888CE46CD826E1BE6E1D726E7DCED5C5624B5A"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/manifest-root.json",
+      "bytes": 3088,
+      "sha256": "F04A19D48AF304A4A75B5D7BA757034607A2653BF0EE9A3B64CB586E29F11FBD"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/root-visual-QA-ledger-v24.json",
+      "bytes": 2198,
+      "sha256": "D4525B8AB59CBC75C155B1A959777CE53F9C8D332CC1E1330284F2FA72954B4C"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/video-prompts-reviewed.json",
+      "bytes": 111220,
+      "sha256": "6156398ADF425F714956448447891B7E97456C6CE1478F6C30DAA144811D1811"
+    },
+    {
+      "destination": "03_assets/firstframes-partial-v24/provenance/video-prompts-timeline-QA.json",
+      "bytes": 13390,
+      "sha256": "A1E806A4392E1FC815229E100C6F6E49EB02F89F0C4DB5C39E93B00D7F9D76C9"
+    },
+    {
+      "destination": "03_assets/assets-firstframes-partial-v24.md",
+      "bytes": 59745,
+      "sha256": "F3B2289120A79568ED31D9E50E6127F5122810CD5813604D8360047074BF6825"
+    },
+    {
+      "destination": "06_prompts/cinedance-partial-v24.md",
+      "bytes": 69967,
+      "sha256": "F6421FC9B3AA105FAA16498DE2BB8551733C559AF0B63F6BDA8F67566FF29592"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/source-before-partial-sync-v24.zip",
+      "bytes": 173187751,
+      "sha256": "52074856A6B89570AC56CD1E43EFE2B3BA0D62225CCFA7764703A974497B705A"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/canvas-workflow-partial-v24.zip",
+      "bytes": 173191178,
+      "sha256": "072E3C79AA0BC94FEEFCE5C9C6216676E0D6C66B2F832B942E510D469EA0451D"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/apply-result-partial-v24.json",
+      "bytes": 343041,
+      "sha256": "9FC8754B0EADB08557AE626FDC912015D111E6CA884D2547E3CC37395A45D79A"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/readback-result-partial-v24.json",
+      "bytes": 338485,
+      "sha256": "9F2A189B6170B51E92059836CC85BE3BDAD5D735C7AAB32995952890B46634E6"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/canvas-partial-v24.jpg",
+      "bytes": 76253,
+      "sha256": "EA629C8EFF8216D1E74CB27A68C62E95D9EC78D2825E1817574F9B311E7B6237"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/baseline-review-partial-v24.json",
+      "bytes": 54941,
+      "sha256": "08C42C4AA1E6B4FDE420C5ADFDC176E66A85F1121195C75ED9DF565BF0ED152D"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/policy-partial-v24.json",
+      "bytes": 396724,
+      "sha256": "7751A03A418D75C588D90A282E082AD04F3F74F9BC6F369C09691ED30A2D945C"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/ops-partial-v24.json",
+      "bytes": 159718,
+      "sha256": "0C4025AD59D4D41E08D6B22127B5A3DAB272A6DCF9EC0FAB7AC3C085B70EEEA7"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/registered-plan-partial-v24.json",
+      "bytes": 359169,
+      "sha256": "740B6F3141FEC7D072AE434696B60662D3D009E80BC14F19EBAE4F5CD7FC26FC"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/restoration-apply-result.json",
+      "bytes": 341469,
+      "sha256": "A57B846682A186BA9F474FE6CB39A18315E7774EA36428BEE0BB4C3483A49BC8"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/restoration-reopened-readback.json",
+      "bytes": 338646,
+      "sha256": "DC92D409A5B916BF4E8084018AA2559446D5843D096E86045675F34D6DB830C8"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/restoration-server-save-observed.json",
+      "bytes": 372,
+      "sha256": "D88E1BD77C4E04CADBC9CA4F5980F4D2EC8C432DCE5D99E2DF0C90F860997437"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/partial-final-server-save-observed.json",
+      "bytes": 374,
+      "sha256": "4F13E95C14D05F81DBC6158D3D8ACCB07182B9070B12C084DFD18D6A5A848301"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/persistence/save-boundary-context-partial-v24.json",
+      "bytes": 821,
+      "sha256": "986F8065C31B174C8B1E31438F2494F4BC0F6BD4EE9FCBC02FA612067A623336"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/final-project-partial-v24.json",
+      "bytes": 324448,
+      "sha256": "DBD1C64471C9B6453760725FB99373BF56451D87EA6E92A77544362212E09BA0"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/final-live-readback-partial-v24.json",
+      "bytes": 324250,
+      "sha256": "9B0369F51BCF5B107B8CD21AB13E68545A321ECE6465ECCCF3A4D980B87BFC51"
+    },
+    {
+      "destination": "07_video/canvas-workflow-partial-v24/partial-final-verification-v24.json",
+      "bytes": 158503,
+      "sha256": "AF2E38519B2866E8ECB366A61F6E0E3191774D2A984FB5173F43E11E417A46A9"
+    },
+    {
+      "destination": "00_project/project-status-latest-partial-v24.json",
+      "bytes": 8561,
+      "sha256": "0C9F3CD3190AFE0A9211926782300DA85126048376F040CD440071707E937B21"
+    },
+    {
+      "destination": "00_project/history/project-status-before-firstframes-partial-v24.md",
+      "bytes": 17758,
+      "sha256": "A6C6FB800DC253D26032E4B43228EAF4098DEBAF00F0F8B69FCE0390F06443F3"
+    },
+    {
+      "destination": "00_project/project-status.md",
+      "bytes": 19263,
+      "sha256": "D021D23ACC953C3A38F2EF1B670650AED1202B6637DA902CA96CE9CE7C1A15EE"
+    },
+    {
+      "destination": "00_project/history/routing-before-firstframes-partial-v24.md",
+      "bytes": 11021,
+      "sha256": "B42B08A6FF6FA2DFF56678BB06D1604C26C037018066640A68C27733A117532B"
+    },
+    {
+      "destination": "00_project/routing.md",
+      "bytes": 12526,
+      "sha256": "6CADDC26BA09C6C9CCEF91A4D6338C1A7F45139D53E0C4DC3D1BE5F72CE5CE9A"
+    }
+  ],
+  "noVideoGenerationRequested": true
+}

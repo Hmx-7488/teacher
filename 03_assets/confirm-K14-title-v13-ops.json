@@ -1,0 +1,14 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "text-reunion-keyframes-v12",
+        "patch": {
+          "title": "小卖部重逢关键帧 v12 · 已确认"
+        }
+      }
+    ]
+  }
+}

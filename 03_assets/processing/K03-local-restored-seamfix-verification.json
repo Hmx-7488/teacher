@@ -1,0 +1,148 @@
+{
+  "version": "stairs-local-pixel-restoration-v01",
+  "name": "K03",
+  "createdAt": "2026-10-12T07:30:25.387Z",
+  "original": "E:\\develop\\AIGC\\亡师课堂\\03_assets\\images\\K03_初次牵手_master_v02.png",
+  "candidate": "C:\\Users\\21599\\.codex\\generated_images\\01a12ab0-1e64-7223-bf74-9445671faefa\\exec-e93a6b0a-8042-42ba-b98a-32c57f396af1.png",
+  "output": "E:\\develop\\AIGC\\VOZEB\\.tmp-film-stairs\\K03-local-restored-seamfix.png",
+  "width": 1672,
+  "height": 941,
+  "channels": 4,
+  "sharpVersion": "0.35.3",
+  "originalSHA256": "ec375e4f5547d3c58bc6556a035c33de9d68f546d7642b12e599742a6512f5c2",
+  "candidateSHA256": "b7a37fe00face54dd39ce54aa146b34e80d88b93a5d5a01999a8d7d9b5aac40a",
+  "outputSHA256": "f257b4268aefe3b37731bb5b24e30275ff2e37e4ea541c89cdac32d317fe8fcd",
+  "roiPolygons": [
+    [
+      [
+        0,
+        115
+      ],
+      [
+        466,
+        110
+      ],
+      [
+        575,
+        245
+      ],
+      [
+        565,
+        350
+      ],
+      [
+        550,
+        430
+      ],
+      [
+        510,
+        600
+      ],
+      [
+        487,
+        735
+      ],
+      [
+        485,
+        865
+      ],
+      [
+        530,
+        941
+      ],
+      [
+        0,
+        941
+      ]
+    ]
+  ],
+  "protectedPolygons": [
+    [
+      [
+        130,
+        0
+      ],
+      [
+        410,
+        0
+      ],
+      [
+        410,
+        115
+      ],
+      [
+        130,
+        115
+      ]
+    ],
+    [
+      [
+        343,
+        303
+      ],
+      [
+        386,
+        310
+      ],
+      [
+        408,
+        337
+      ],
+      [
+        402,
+        371
+      ],
+      [
+        378,
+        362
+      ],
+      [
+        350,
+        347
+      ]
+    ]
+  ],
+  "unprotectPolygons": [],
+  "featherPixels": 8,
+  "polygonSampling": "pixel center; boundary included",
+  "protectionRule": "inside protectedPolygons AND NOT inside unprotectPolygons; unprotect can only edit inside ROI",
+  "featherRule": "inward-only smoothstep; mask is exactly zero outside ROI and inside effective protection",
+  "roiPixelCount": 432702,
+  "protectedPixelCount": 35026,
+  "protectedInsideROIPixelCount": 3637,
+  "unprotectedInsideROIPixelCount": 0,
+  "actualMask": {
+    "nonZeroPixelCount": 428840,
+    "bounds": {
+      "left": 0,
+      "top": 110,
+      "right": 574,
+      "bottom": 940,
+      "width": 575,
+      "height": 831
+    },
+    "bboxConvention": "right/bottom inclusive",
+    "maskSHA256": "85e4ceda372b614d09714a786c958cd189b77b68eea85f05a618a86408005944"
+  },
+  "actualChanges": {
+    "changedPixelCount": 423116,
+    "bounds": {
+      "left": 0,
+      "top": 112,
+      "right": 572,
+      "bottom": 940,
+      "width": 573,
+      "height": 829
+    },
+    "unprotectedBandChangedPixels": 0
+  },
+  "differences": {
+    "outsideROIPixelDifferences": 0,
+    "protectedPixelDifferences": 0,
+    "zeroMaskPixelDifferences": 0
+  },
+  "originalHadICCProfile": false,
+  "outputHadICCProfile": false,
+  "sameDimensions": true,
+  "pass": true
+}

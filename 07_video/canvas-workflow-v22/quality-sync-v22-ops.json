@@ -1,0 +1,371 @@
+{
+  "name": "canvas_apply_ops",
+  "input": {
+    "ops": [
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-01-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-01-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-01-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-01-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-02-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-03-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-03-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-03-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-03-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-03-05",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-03-06",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-04-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-04-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-04-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-04-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-05",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-06",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-07",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-08",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-09",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-05-10",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-06-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-06-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-06-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-06-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-07-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-07-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-08-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-08-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-08-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-08-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-08-05",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-09-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-09-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-09-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-09-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-10-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-10-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-10-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-10-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-10-05",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-10-06",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-11-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-11-02",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-11-03",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-11-04",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-video-12-01",
+        "metadata": {
+          "vquality": "2K"
+        }
+      },
+      {
+        "type": "update_node",
+        "id": "workflow-v21-index",
+        "metadata": {
+          "content": "《四楼还在上课》｜52镜视频制作 v21\n按场景从左到右、从上到下排列。H3 · 2K · 16:9 · 单条生成。\n6镜已选择合格起始图；46镜待补首帧、画幅派生或确认。先补图并逐镜核对提示词，再运行该镜配置。\n全片原预算270秒；受H3最短4秒限制，单镜素材合计请求283秒，剪辑时按原分镜回切。\nK11继续待确认；K17仅用于11-04终态。母图与历史任务保留在左侧。"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "version": "v13",
+  "stage": "06-assets",
+  "status": "待人工确认",
+  "mode": "内置图像工具",
+  "authorization": {
+    "date": "2026-10-13",
+    "userText": "继续下一步",
+    "scope": [
+      "K15静态牵手母图"
+    ],
+    "K11Confirmed": false
+  },
+  "K15": {
+    "id": "K15",
+    "source": "C:/Users/21599/.codex/generated_images/01a12ab0-1e64-7223-bf74-9445671faefa/exec-03147981-1e73-4155-b547-4afe48765750.png",
+    "file": "K15_第二次牵手_master_v01.png",
+    "savedPath": "E:/develop/AIGC/亡师课堂/03_assets/images/K15_第二次牵手_master_v01.png",
+    "width": 1619,
+    "height": 971,
+    "bytes": 1961453,
+    "sha256": "0FBA1D57FD84D599C5366137EC613D8BF07309B983B2436AE9B8F4E06862E9BD",
+    "format": "PNG",
+    "status": "待人工确认",
+    "additionalLocalPixelEdits": false,
+    "canvasNodeId": "image-grBam7fzzY_DC3ByRhqZD",
+    "canvasStorageKey": "permanent/2026/10/13/images/20261013-131841-9d2ef623-f255-45b5-af46-d172529c2269.png"
+  },
+  "calls": [
+    {
+      "file": "K15-call-v13.json",
+      "referenced_image_paths": [
+        "E:/develop/AIGC/亡师课堂/03_assets/images/K14B_小卖部三人重逢_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR01_男主_master_v01.png",
+        "E:/develop/AIGC/亡师课堂/03_assets/images/CHR02_小美_master_v01.png"
+      ],
+      "transparent_background": false,
+      "prompt": "在第一张已确认的三人重逢照片上，局部派生小美与男主第二次牵手的静态电影剧照，三分法构图。第二、三张照片只锁定男主和小美同一个演员的面孔身份。\n【更改】原左侧小美抓男主右袖的本人左手沿自然放低的左前臂移到袖口下方，改为握住男主本人右手，男主原自由下垂的右手自然回握。相握手位于画面中下部偏左、男主本人右袖口下方，两人的手腕和各自衣袖连接清楚，形成放松自然的包握，手指数量与关节、皮肤接触真实。原来抓袖的位置恢复连续的蓝色袖布，男主右手只出现于相握处。男主轻低头，脸与目光朝画面左下方看两人相握的手，眉间松开，嘴角有克制的安心；保持原男主的碎发、五官和真人皮肤质感。小美仍轻侧身朝男主，保留她的担心与刚平复喘息的自然表情。\n【精确保留】三个角色身体中心、站位、体型、校服，以及小美自己的右手放胸前、男主本人左手按自己腹部、小胖右手搭男主左肩与左手撑左膝、小胖弯腰姿态和完整面孔均保持第一张照片。原摄影机与画面边界、背景商店与顾客、校门、同一教学楼和唯一四楼暖窗、树影、湿地与全部冷暖照明保持原图。三人都是正常学生，仍在原暖光区域；手机已遗落教室，手中只发生这次两人牵手。"
+    }
+  ],
+  "approvedInput": {
+    "K14B": "03_assets/images/K14B_小卖部三人重逢_master_v01.png",
+    "approval": "03_assets/asset-approval-K14-v12.json"
+  },
+  "visualReview": {
+    "outcome": "静态相握为女左男右、手腕衣袖连接、男主看手、原其余手部姿态/身份与场景通过，待人工确认",
+    "scope": "仅10-03静态状态，未验证动作过程或范围外像素完全一致"
+  },
+  "productionCounts": {
+    "motherTasksWithImages": 15,
+    "plannedMotherTasks": 17,
+    "approvedMotherTasks": 13,
+    "pendingMotherTasks": [
+      "K11",
+      "K15"
+    ],
+    "unmadeMotherTasks": [
+      "K16",
+      "K17"
+    ],
+    "currentSelectedKeyframePngFiles": 16,
+    "videoOutputs": 0
+  },
+  "canvasVerification": {
+    "pass": true,
+    "verifiedAt": "2026-10-13T05:24:14.234Z",
+    "exportZip": "03_assets/canvas-handhold-v13.zip",
+    "proofScreenshot": "03_assets/canvas-handhold-v13.png",
+    "report": "03_assets/canvas-handhold-v13-verification.json",
+    "exactMediaHashes": 25,
+    "liveGraphMatchesExport": true,
+    "counts": {
+      "nodes": 74,
+      "connections": 84,
+      "images": 26,
+      "configs": 19,
+      "texts": 29,
+      "videos": 0,
+      "successImages": 25,
+      "reviewImages": 1
+    },
+    "protectedNodesUnchanged": 72,
+    "protectedEdgesUnchanged": 83,
+    "K14ContentPreserved": true,
+    "K11Confirmed": false,
+    "assetsStageComplete": false
+  }
+}

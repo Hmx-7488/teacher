@@ -1,0 +1,54 @@
+{
+  "stage": "07-acting",
+  "version": "acting-v01",
+  "status": "11-04表演动作方案待人工确认",
+  "scope": [
+    "11-04"
+  ],
+  "durationSeconds": 7,
+  "K17Confirmed": true,
+  "K11Confirmed": false,
+  "productionCounts": {
+    "motherTasks": 17,
+    "confirmedMotherTasks": 16,
+    "pendingMotherTasks": [
+      "K11"
+    ],
+    "currentSelectedKeyframePngFiles": 18,
+    "actingDraftShots": [
+      "11-04"
+    ],
+    "confirmedActingShots": [],
+    "videoOutputs": 0,
+    "audioOutputs": 0
+  },
+  "canvasVerification": {
+    "pass": true,
+    "verifiedAt": "2026-10-13T08:55:35.828Z",
+    "exportZip": "04_performance/canvas-acting-v16.zip",
+    "report": "04_performance/canvas-acting-v16-verification.json",
+    "screenshot": "04_performance/canvas-acting-v16.png",
+    "counts": {
+      "nodes": 80,
+      "connections": 89,
+      "images": 29,
+      "configs": 19,
+      "texts": 32,
+      "videos": 0,
+      "successImages": 27,
+      "reviewImages": 1,
+      "errorImages": 1,
+      "idleConfigs": 18,
+      "errorConfigs": 1
+    },
+    "mediaHashes": 27,
+    "liveGraphMatchesExport": true,
+    "protectedCurrentNodes": 79,
+    "protectedCurrentEdges": 87,
+    "retainedPriorDrift": true,
+    "K17Confirmed": true,
+    "K11Confirmed": false,
+    "actingReviewStatus": "待确认"
+  },
+  "historyPreserved": true
+}

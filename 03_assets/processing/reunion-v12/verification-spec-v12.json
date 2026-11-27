@@ -1,0 +1,33 @@
+{
+  "images": {
+    "K14A": {
+      "id": "image-QCgFXTuXnks2_FSVOgzqz",
+      "title": "K14A_男主独自到小卖部_master_v01.png",
+      "sha256": "69A015C3EFBB609871A39F1431074D11418C94B9E0526789E48875DC2AEF50E0",
+      "naturalWidth": 1620,
+      "naturalHeight": 971,
+      "width": 640,
+      "height": 383.60493827160496,
+      "x": 3200,
+      "y": 9350
+    },
+    "K14B": {
+      "id": "image-ID0tJye_1iUk04i3qXA14",
+      "title": "K14B_小卖部三人重逢_master_v01.png",
+      "sha256": "26C7B707D6EA9BB8B68BFEECF932A08A2CC6E84845305AE3D77F1C6A9EF630B5",
+      "naturalWidth": 1620,
+      "naturalHeight": 971,
+      "width": 640,
+      "height": 383.60493827160496,
+      "x": 3900,
+      "y": 9350
+    }
+  },
+  "note": {
+    "id": "text-reunion-keyframes-v12",
+    "x": 3200,
+    "y": 9050,
+    "width": 1340,
+    "height": 240
+  }
+}
